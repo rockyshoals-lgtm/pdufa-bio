@@ -4060,6 +4060,188 @@
    "was": "Pfizer's MEVPRO-2 readout (mevrometostat with enzalutamide, mCRPC) was listed for 2027, the whole year.",
    "now": "It is listed for Q4 2027, Pfizer's own corrected statement on its Q3 2026 call: “Just to correct, MEVPRO-2 is actually Q4 2027”.",
    "source": "https://s206.q4cdn.com/795948973/files/content_files/PFE-USQ_Transcript_2026-11-03.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/SNY-2025-02-14",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's February 14, 2025 approval of Merilog (Sanofi), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved Merilog (insulin aspart-szjj) as a biosimilar to Novolog (insulin aspart), the first rapid-acting insulin biosimilar on February 14, 2025 (BLA 761325 original application); FDA press announcement, February 14, 2025. The decision has its own page at /fda-decision/SNY-2025-02-14 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761325Orig1s000ltr.pdf; FDA press announcement, February 14, 2025: https://www.fda.gov/news-events/press-announcements/fda-approves-first-rapid-acting-insulin-biosimilar-product-treatment-diabetes"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/ONC-2025-03-04",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 3, 2025 approval of Tevimbra (BeOne Medicines), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved TEVIMBRA (tislelizumab-jsgr) with platinum-containing chemotherapy for the first-line treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma whose tumors express PD-L1 (1 or more) on March 3, 2025 (BLA 761380 original application, a new indication filed as its own BLA); BeiGene (now BeOne) release, March 4, 2025, 6:00 AM ET. The decision has its own page at /fda-decision/ONC-2025-03-04 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761380Orig1s000ltr.pdf; BeiGene (now BeOne) release, March 4, 2025, 6:00 AM ET: https://ir.beonemedicines.com/news/tevimbra-approved-in-u-s-for-first-line-treatment-of-advanced-esophageal-squamous-cell-carcinoma-in-combination/8379a7c3-35ce-45af-82d3-164c64ecf37c"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/MRK-2025-03-19",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 19, 2025 approval of Keytruda (Merck & Co., Inc.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA granted traditional approval to pembrolizumab (KEYTRUDA) with trastuzumab and fluoropyrimidine- and platinum-containing chemotherapy for the first-line treatment of adults with HER2-positive gastric or gastroesophageal junction adenocarcinoma whose tumors express PD-L1 (CPS 1 or more) on March 19, 2025 (BLA 125514 supplement 170); FDA, March 19, 2025. The decision has its own page at /fda-decision/MRK-2025-03-19 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125514Orig1s170correctedltr.pdf; FDA, March 19, 2025: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-pembrolizumab-her2-positive-gastric-or-gastroesophageal-junction-adenocarcinoma"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/BAYRY-2025-04-10",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's April 9, 2025 approval of Vitrakvi (Bayer), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA granted full approval to VITRAKVI (larotrectinib) for adult and pediatric patients with NTRK gene fusion-positive solid tumors, converting its accelerated approval on April 9, 2025 (NDA 210861 supplement 12 and NDA 211710 supplement 10); Bayer release, April 10, 2025. The decision has its own page at /fda-decision/BAYRY-2025-04-10 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210861Orig1s012ltr.pdf; Bayer release, April 10, 2025: https://www.bayer.com/en/us/news-stories/approval-of-vitrakvi"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/BMY-2025-04-17",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's April 17, 2025 approval of Camzyos (Bristol-Myers Squibb Company), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved an update to the CAMZYOS (mavacamten) Prescribing Information that reduces required echocardiogram monitoring for eligible patients in the maintenance phase on April 17, 2025 (NDA 214998 supplement 10); Bristol Myers Squibb release, April 17, 2025. The decision has its own page at /fda-decision/BMY-2025-04-17 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214998Orig1s010ltr.pdf; Bristol Myers Squibb release, April 17, 2025: https://www.businesswire.com/news/home/20250417281835/en"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/REGN-2025-04-29",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for EYLEA HD pre-filled syringe (Regeneron Pharmaceuticals) announced April 29, 2025, so /decisions and the 2025 counts left it out.",
+   "now": "Added: Regeneron announced on April 29, 2025 that the FDA had issued a complete response letter for the EYLEA HD (aflibercept) 8 mg pre-filled syringe; Regeneron dates the letter April 23, 2025; Regeneron first quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), April 29, 2025. The decision has its own page at /fda-decision/REGN-2025-04-29 and a row on /decisions.",
+   "source": "Regeneron first quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), April 29, 2025: https://www.sec.gov/Archives/edgar/data/872589/000180422025000020/exhibit991q12025.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/BAYRY-2025-05-19",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's May 14, 2025 approval of Jivi (Bayer), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a revised Jivi indication that adds children 7 to under 12 years of age with hemophilia A on May 14, 2025 (STN 125661/972, a CBER supplement approval); Bayer release, May 19, 2025. The decision has its own page at /fda-decision/BAYRY-2025-05-19 and a row on /decisions.",
+   "source": "FDA CBER, 2025 noteworthy BLA supplement approvals: https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals; Bayer release, May 19, 2025: https://www.businesswire.com/news/home/20250519742201/en"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/BAYRY-2025-06-03",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 3, 2025 approval of Nubeqa (Bayer), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved NUBEQA (darolutamide) for metastatic castration-sensitive prostate cancer (mCSPC) on June 3, 2025 (NDA 212099 supplement 8); Bayer release, June 3, 2025. The decision has its own page at /fda-decision/BAYRY-2025-06-03 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/212099Orig1s008ltr.pdf; Bayer release, June 3, 2025: https://www.bayer.com/media/en-us/us-fda-approves-third-indication-of-bayer-blockbuster-nubeqa-darolutamide-for-patients-with-advanced-prostate-cancer/"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/ONC-2025-06-11",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 10, 2025 approval of Brukinsa (BeOne Medicines), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a tablet formulation of BRUKINSA (zanubrutinib) for the indications the capsules already held on June 10, 2025 (NDA 218785 original applications 1 and 2, a new dosage form); BeOne release, June 11, 2025. The decision has its own page at /fda-decision/ONC-2025-06-11 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218785Orig1s000ltr.pdf; BeOne release, June 11, 2025: https://businesswire.com/news/home/20250611860939/en/U.S.-FDA-Approves-Tablet-Formulation-of-BeOnes-BRUKINSA-for-All-Approved-Indications"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/LLY-2025-06-25",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 23, 2025 approval of Amyvid (Eli Lilly and Company), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved an Amyvid (florbetapir F 18) label update that adds the selection of patients for amyloid beta-directed therapy on June 23, 2025 (NDA 202008 supplement 46); Lilly release, June 25, 2025. The decision has its own page at /fda-decision/LLY-2025-06-25 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202008Orig1s046ltr.pdf; Lilly release, June 25, 2025: https://investor.lilly.com/news-releases/news-release-details/fda-approves-updated-label-lillys-amyvid-florbetapir-f-18"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/BMY-2025-06-26",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 26, 2025 approval of Breyanzi (Bristol-Myers Squibb Company), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved label updates for Breyanzi and Abecma that remove their REMS programs and shorten post-infusion driving and proximity restrictions on June 26, 2025 (STN 125714/591 for Breyanzi and STN 125736/488 for Abecma, CBER supplement approvals); Bristol Myers Squibb release, June 26, 2025. The decision has its own page at /fda-decision/BMY-2025-06-26 and a row on /decisions.",
+   "source": "FDA CBER approval letter (Breyanzi): https://www.fda.gov/media/187950/download; FDA CBER approval letter (Abecma): https://www.fda.gov/media/187332/download; Bristol Myers Squibb release, June 26, 2025: https://www.businesswire.com/news/home/20250626606677/en"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/LLY-2025-07-09",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 1, 2025 approval of Kisunla (Eli Lilly and Company), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a Kisunla (donanemab-azbt) label update with a new, more gradual titration dosing schedule on July 1, 2025 (BLA 761248 supplement 4); Lilly release, July 9, 2025. The decision has its own page at /fda-decision/LLY-2025-07-09 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761248Orig1s004ltr.pdf; Lilly release, July 9, 2025: https://www.prnewswire.com/news-releases/fda-approves-updated-label-for-lillys-kisunla-donanemab-azbt-with-new-dosing-in-early-symptomatic-alzheimers-disease-302500615.html"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/MRNA-2025-07-10",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 9, 2025 approval of Spikevax (Moderna, Inc.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved Moderna's supplemental Biologics License Application for Spikevax in children 6 months through 11 years of age at increased risk for COVID-19 on July 9, 2025 (STN 125752/276, a CBER supplement approval); Moderna release, July 10, 2025, 8:00 AM ET. The decision has its own page at /fda-decision/MRNA-2025-07-10 and a row on /decisions.",
+   "source": "FDA CBER, 2025 noteworthy BLA supplement approvals: https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-supplement-noteworthy-approvals; Moderna release, July 10, 2025, 8:00 AM ET: https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/moderna-receives-full-u.s.-fda-approval-for-covid-19-vaccine-spikevax-1047581"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/BAYRY-2025-07-14",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 11, 2025 approval of Kerendia (Bayer), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved KERENDIA (finerenone) for adults with heart failure and a left ventricular ejection fraction of 40% or more on July 11, 2025 (NDA 215341 supplement 9); Bayer release, July 14, 2025. The decision has its own page at /fda-decision/BAYRY-2025-07-14 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/215341Orig1s009ltr.pdf; Bayer release, July 14, 2025: https://www.bayer.com/media/en-us/us-fda-approves-finerenone-for-new-indication-in-patients-with-heart-failure-with-left-ventricular-ejection-fraction-of--40/"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/GILD-2025-07-30",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 30, 2025 approval of Biktarvy (Gilead Sciences, Inc.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a new Biktarvy indication for people with HIV-1 who have taken antiretroviral treatment before and are not virologically suppressed on July 30, 2025 (NDA 210251 supplement 23); Gilead statement, July 30, 2025. The decision has its own page at /fda-decision/GILD-2025-07-30 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210251Orig1s023ltr.pdf; Gilead statement, July 30, 2025: https://www.gilead.com/company/company-statements/2025/us-fda-approves-new-biktarvy-indication-for-people-with-hiv-who-are-treatment-experienced-and-restarting-antiretroviral-treatment"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/NVO-2025-07-31",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 31, 2025 approval of Alhemo (Novo Nordisk A/S), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved Alhemo (concizumab-mtci) as once-daily prophylaxis for adults and children 12 and older with hemophilia A or B without inhibitors on July 31, 2025 (BLA 761428 original application, a new indication filed as its own BLA); Novo Nordisk release, July 31, 2025. The decision has its own page at /fda-decision/NVO-2025-07-31 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761428Orig1s000ltr.pdf; Novo Nordisk release, July 31, 2025: https://www.prnewswire.com/news-releases/fda-approves-alhemo-as-once-daily-prophylactic-treatment-to-prevent-or-reduce-the-frequency-of-bleeding-episodes-for-adults-and-children-12-years-of-age-and-older-with-hemophilia-a-or-b-hahb-without-inhibitors-302519177.html"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/NVS-2025-07-31",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 31, 2025 approval of Leqvio (Novartis), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a Leqvio (inclisiran) label update that allows its use as monotherapy with diet and exercise on July 31, 2025 (NDA 214012 supplement 16); Novartis release, July 31, 2025. The decision has its own page at /fda-decision/NVS-2025-07-31 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214012Orig1s016ltr.pdf; Novartis release, July 31, 2025: https://www.novartis.com/us-en/news/media-releases/novartis-twice-yearly-leqvio-inclisiran-receives-fda-approval-new-indication-enabling-first-line-use"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/JNJ-2025-08-01",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for DARZALEX FASPRO (Johnson & Johnson) announced August 1, 2025, so /decisions and the 2025 counts left it out.",
+   "now": "Added: Johnson & Johnson announced on August 1, 2025 that the FDA had issued a complete response letter for its supplemental BLA for DARZALEX FASPRO in a quadruplet regimen in newly diagnosed, transplant-ineligible multiple myeloma (Phase 3 CEPHEUS study); Johnson & Johnson release, August 1, 2025. The decision has its own page at /fda-decision/JNJ-2025-08-01 and a row on /decisions.",
+   "source": "Johnson & Johnson release, August 1, 2025: https://www.jnj.com/media-center/press-releases/update-on-u-s-regulatory-review-of-supplemental-biologics-license-application"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/REGN-2025-09-26",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's September 25, 2025 approval of Evkeeza (Regeneron Pharmaceuticals), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved Evkeeza (evinacumab-dgnb) for children aged 1 to under 5 with homozygous familial hypercholesterolemia, extending its use to ages 1 and older on September 25, 2025 (BLA 761181 supplement 2); Regeneron release, September 26, 2025, 7:00 AM ET. The decision has its own page at /fda-decision/REGN-2025-09-26 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761181Orig1s002ltr.pdf; Regeneron release, September 26, 2025, 7:00 AM ET: https://investor.regeneron.com/news-releases/news-release-details/evkeezar-evinacumab-dgnb-angptl3-antibody-approved-us-children"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/JNJ-2025-10-07",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 7, 2025 approval of Simponi (Johnson & Johnson), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved SIMPONI (golimumab) for children with moderately to severely active ulcerative colitis weighing at least 15 kg on October 7, 2025 (BLA 125289 supplement 157); Johnson & Johnson release, October 7, 2025. The decision has its own page at /fda-decision/JNJ-2025-10-07 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/125289Orig1s157ltr.pdf; Johnson & Johnson release, October 7, 2025: https://www.jnj.com/media-center/press-releases/u-s-fda-approves-simponi-golimumab-for-the-treatment-of-pediatric-ulcerative-colitis"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/JNJ-2025-10-10",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 10, 2025 approval of Carvykti (Johnson & Johnson), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a CARVYKTI (ciltacabtagene autoleucel) label update adding overall survival results from CARTITUDE-4 and a boxed warning for immune effector cell-associated enterocolitis on October 10, 2025 (STN 125746/249, a CBER supplement approval); FDA notice, October 10, 2025. The decision has its own page at /fda-decision/JNJ-2025-10-10 and a row on /decisions.",
+   "source": "FDA CBER approval letter, October 10, 2025: https://www.fda.gov/media/189221/download; FDA notice, October 10, 2025: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-approves-labeling-changes-include-boxed-warning-immune-effector-cell-associated-enterocolitis"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/REGN-2025-10-28",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for EYLEA HD pre-filled syringe (Regeneron Pharmaceuticals) announced October 28, 2025, so /decisions and the 2025 counts left it out.",
+   "now": "Added: Regeneron announced on October 28, 2025 that the FDA had issued a second complete response letter for the EYLEA HD (aflibercept) 8 mg pre-filled syringe supplemental BLA the day before, October 27, 2025 by Regeneron's account; Regeneron third quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), October 28, 2025. The decision has its own page at /fda-decision/REGN-2025-10-28 and a row on /decisions.",
+   "source": "Regeneron third quarter 2025 results release (SEC Form 8-K, Exhibit 99.1), October 28, 2025: https://www.sec.gov/Archives/edgar/data/872589/000087258925000026/exhibit991q32025.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/ABBV-2025-11-05",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's November 4, 2025 approval of Linzess (AbbVie), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved LINZESS (linaclotide) capsules for irritable bowel syndrome with constipation (IBS-C) in pediatric patients 7 years and older on November 4, 2025 (NDA 202811 supplement 22); FDA notice of the November 4, 2025 approval. The decision has its own page at /fda-decision/ABBV-2025-11-05 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/202811Orig1s022ltr.pdf; FDA notice of the November 4, 2025 approval: https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-1st-drug-children-7-years-and-older-irritable-bowel-syndrome-constipation"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/NVO-2025-11-05",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for Wegovy multi-dose pen (Novo Nordisk A/S) announced November 5, 2025, so /decisions and the 2025 counts left it out.",
+   "now": "Added: Novo Nordisk announced on November 5, 2025 that the FDA had issued a complete response letter on its submission of Wegovy (semaglutide 2.4 mg) in the multi-dose PDS290 pen; Novo Nordisk financial report for January to September 2025 (SEC Form 6-K), November 5, 2025. The decision has its own page at /fda-decision/NVO-2025-11-05 and a row on /decisions.",
+   "source": "Novo Nordisk financial report for January to September 2025 (SEC Form 6-K), November 5, 2025: https://www.sec.gov/Archives/edgar/data/353278/000035327825000005/caq32025.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/JNJ-2025-11-19",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's November 19, 2025 approval of Darzalex Faspro (Johnson & Johnson), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA granted traditional approval to daratumumab and hyaluronidase-fihj (DARZALEX FASPRO) with bortezomib, cyclophosphamide and dexamethasone for adults with newly diagnosed light chain (AL) amyloidosis on November 19, 2025 (BLA 761145 supplement 32); FDA, November 19, 2025. The decision has its own page at /fda-decision/JNJ-2025-11-19 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761145Orig1s032ltr.pdf; FDA, November 19, 2025: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-traditional-approval-daratumumab-and-hyaluronidase-fihj-newly-diagnosed-light-chain"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decision/MNKD-2025-12-23",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's December 22, 2025 approval of Furoscix (MannKind Corporation), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a supplemental New Drug Application expanding FUROSCIX to pediatric patients weighing 43 kg or more on December 22, 2025 (NDA 209988 supplement 4); MannKind release, December 23, 2025, 8:05 AM ET. The decision has its own page at /fda-decision/MNKD-2025-12-23 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s004ltr.pdf; MannKind release, December 23, 2025, 8:05 AM ET: https://www.globenewswire.com/news-release/2025/12/23/3209855/29517/en/p.html"
   }
  ],
  "legacy": [
