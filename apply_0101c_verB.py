@@ -98,7 +98,7 @@ CHANGES = {
                              "alternative dosing regimen is under review"),
     },
     "pdufa_gild_2027-02-02": {
-        "filed_indication": ("HIV PrEP, once-weekly oral formulation (300 mg tablet); the approved Yeztugo regimen is a "
+        "filed_indication": ("HIV PrEP, once-weekly oral formulation (300 mg tablet); the current Yeztugo regimen is a "
                              "twice-yearly injection"),
         "indication_quote": ("300-mg tablet as a potential once-weekly (QW) oral formulation for the prevention of HIV "
                              "as pre-exposure prophylaxis (PrEP) ... approval of twice-yearly Yeztugo"),
