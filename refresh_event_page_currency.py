@@ -170,6 +170,51 @@ def draw(ticker, closes, target, today):
             f'{svg}{note}{E}')
 
 
+KEPT = re.compile(r"the last \d+ recorded daily closes: [A-Z][a-z]{2} \d{1,2}, \d{4} to ([A-Z][a-z]{2}) (\d{1,2}), "
+                  r"(\d{4}), the latest close")
+KEPT_NOTE = " Kept from an earlier rebuild: the price feed has returned no newer closes since, so later closes may be missing."
+
+
+def keep_last_good(old, ticker, today, target=None):
+    """2027-01-01: the last chart drawn from current closes, kept (with its last close date stated) when a later
+    rebuild's feed fails, or None.
+
+    The rebuild does not commit its price cache, so on Dec 31, 2026 the one run that reached FMP before its allowance
+    ran out (6:23 AM ET) drew five charts from closes to Dec 30 (two Cogent pages, Vertex, Exelixis, Biofrontera), and the
+    runs after it, left with the recorded series that ends in November, removed all five. The page's own last
+    drawing is the last good copy: it is kept, re-headed with its last close date and a sentence saying newer closes
+    may be missing, until that close is MAX_AGE_DAYS old; then it goes, as before. Nothing is redrawn or extended."""
+    if "<svg" not in old:
+        return None
+    m = KEPT.search(old)
+    if not m:
+        return None
+    last = dt.date(int(m.group(3)), MON.index(m.group(1)) + 1, int(m.group(2)))
+    if last < dt.date.fromisoformat(today) - dt.timedelta(days=MAX_AGE_DAYS):
+        return None
+    try:
+        from phone_charts import STRIP   # the phone copy is drawn again from the desktop svg by inject_mobile_polish
+        old = STRIP.sub(lambda x: x.group(1), old)
+    except Exception:  # noqa: BLE001
+        pass
+    tk = html.escape(ticker)
+    old = re.sub(r"<h2>" + re.escape(tk) + r" share price, (?:last \d+ daily closes|\d+ daily closes to [^<]*)</h2>",
+                 lambda _m: f"<h2>{tk} share price, daily closes to {short(last.isoformat())}</h2>", old, count=1)
+    # "the latest close" was true when drawn; a kept chart's last close is only the latest the feed returned
+    old = re.sub(r"(\d{4}), the latest close(?! the price feed returned)\.", r"\1, the latest close the price feed returned.",
+                 old, count=1)
+    # the target sentence follows the page's target today, not the day the chart was drawn
+    old = re.sub(r" The PDUFA target date, [^.<]*?\d{4}, is after the last close shown\.", "", old, count=1)
+    if target and target > last.isoformat():
+        old = old.replace(", the latest close the price feed returned.",
+                          f", the latest close the price feed returned. The PDUFA target date, {short(target)}, is "
+                          f"after the last close shown.", 1)
+    if KEPT_NOTE.strip() not in old:
+        old = re.sub(r"(Historical prices, not a forecast\.)(</div>)", lambda x: x.group(1) + KEPT_NOTE + x.group(2),
+                     old, count=1)
+    return old
+
+
 MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
           "november", "december"]
 # Both chip forms the builders write: a plain link, and build_pdufa_event_pages.py's <a class="cta"><b>...</b></a>.
@@ -272,7 +317,7 @@ def main():
     pages = sorted(glob.glob(os.path.join(SITE, "pdufa", "*", "index.html")))
     if a.page:
         pages = [p for p in pages if os.path.basename(os.path.dirname(p)) == a.page]
-    n = {"drawn": 0, "nochart": 0, "decided": 0, "chips": 0, "rows": 0, "runway": 0, "pages": 0}
+    n = {"drawn": 0, "kept": 0, "nochart": 0, "decided": 0, "chips": 0, "rows": 0, "runway": 0, "pages": 0}
     series, memo = {}, {}
     for p in pages:
         doc = open(p, encoding="utf-8", errors="replace").read()
@@ -296,8 +341,12 @@ def main():
                 block = draw(ticker, series[ticker], target, today) if pending else \
                     f"<!--EVRUNUP:B:{ticker}-->{E}"
                 hit = m or mm
+                kept = None
+                if pending and "<svg" not in block and mm:
+                    kept = keep_last_good(mm.group(0), ticker, today, target)
+                    block = kept or block
                 new = new[:hit.start()] + block + new[hit.end():]
-                n["drawn" if "<svg" in block else ("nochart" if pending else "decided")] += 1
+                n["kept" if kept else "drawn" if "<svg" in block else ("nochart" if pending else "decided")] += 1
 
         before = new
         new = fix_chip(new, ym)
@@ -315,11 +364,12 @@ def main():
                 open(p, "w", encoding="utf-8").write(new)
     if not a.dry_run and cache and not a.no_prices:
         json.dump(cache, open(CACHE, "w"), separators=(",", ":"))
-    if n["drawn"] + n["nochart"] and n["nochart"] > n["drawn"] and not a.no_prices:
-        print(f"::warning::event pages: {n['nochart']} price chart(s) withheld, {n['drawn']} drawn; check the price "
+    if n["drawn"] + n["kept"] + n["nochart"] and n["nochart"] + n["kept"] > n["drawn"] and not a.no_prices:
+        print(f"::warning::event pages: {n['nochart']} price chart(s) withheld, {n['kept']} kept from an earlier rebuild, "
+              f"{n['drawn']} drawn; check the price "
               f"feed (FMP_API_KEY) if this persists")
     print(f"event page currency: {n['pages']} page(s) changed; charts {n['drawn']} drawn to the latest close, "
-          f"{n['nochart']} withheld (no current closes), {n['decided']} removed (no decision ahead); month chips fixed on {n['chips']}, related rows on "
+          f"{n['kept']} kept from an earlier rebuild with their last close date, {n['nochart']} withheld (no current closes), {n['decided']} removed (no decision ahead); month chips fixed on {n['chips']}, related rows on "
           f"{n['rows']}, unsourced runway removed from {n['runway']}")
 
 
