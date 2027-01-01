@@ -44,6 +44,17 @@
  },
  "redirects": [
   {
+   "source": "/robots.txt",
+   "has": [
+    {
+     "type": "host",
+     "value": ".*\\.vercel\\.app"
+    }
+   ],
+   "destination": "/robots-copies.txt",
+   "permanent": false
+  },
+  {
    "source": "/pdufa/PFE-brepocitinib",
    "destination": "/pdufa/ROIV-brepocitinib",
    "permanent": true
@@ -5629,6 +5640,10 @@
   {
    "source": "/surges",
    "destination": "/surges.html"
+  },
+  {
+   "source": "/(.*)",
+   "destination": "/api/missing"
   }
  ]
 }

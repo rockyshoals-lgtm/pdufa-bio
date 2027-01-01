@@ -223,7 +223,25 @@ def _unlabelled(html):
 # Bumped when the hash definition changes, so the first run under a new definition can tell "the
 # definition changed" apart from "the page changed" (see last_changed). Never reuse a number.
 # 3: 2026-11-18, the accessibility markup above is taken out.
-HASH_VERSION = 3
+# 4: 2026-12-31, the day we re-read a source that says what it said before (CHECKED below).
+HASH_VERSION = 4
+
+# 2026-12-31 (David: "index as much as possible"): every night 330 to 400 pages told Google they had changed because one
+# date on them is the day we last re-read the same record: "From Drugs@FDA, ... read December 31, 2026" on 215 decision
+# pages (some decided in early 2025), the device lists' "read", "Page updated" on the FDA application pages, "no topline
+# found as of" on readout months, and "As of" on a calendar month whose goal dates are all decided. The same pages went
+# to Bing each night as changed. Only that date is masked, and only in those sentences: a new label, a moved date, a new
+# row or a result still counts. Live lists (home, /calendar, today, this week, a month with a date ahead) keep theirs,
+# because what they say is true of that day. The pages still show the date.
+_DAY = r"(?:[A-Z][a-z]{2,8} \d{1,2}, \d{4}|\d{4}-\d\d-\d\d)"
+CHECKED = [
+    (re.compile(r"(From Drugs@FDA, the FDA(?:&#x27;|&#39;|'|\u2019)s database of approved drugs, read )" + _DAY), r"\1#"),
+    (re.compile(r"(\(content current as of " + _DAY + r", read )" + _DAY), r"\1#"),
+    (re.compile(r"(Page updated )" + _DAY + r"(\. FDA records:)"), r"\1#\2"),
+    (re.compile(r"(no topline found as of )" + _DAY), r"\1#"),
+    (re.compile(r"As of " + _DAY + r"(, pdufa\.bio lists (\d+) FDA decision dates? in [A-Z][a-z]+ \d{4}\. \2 (?:have|has) already been decided)"),
+     r"As of #\1"),
+]
 
 
 def _strip_boiler(html):
@@ -259,14 +277,22 @@ def content_hash_v2(html):
     return _digest(html)
 
 
-def content_hash(html):
-    """Hash of the page with template furniture, site-wide statistics and accessibility markup removed, so lastmod
-    tracks a change to what the page says about its own subject."""
+def content_hash_v3(html):
+    """The definition from 2026-11-18 to 2026-12-31 (furniture, site-wide statistics, accessibility markup). Kept to
+    migrate state written under it."""
     return content_hash_v2(_unlabelled(html))
 
 
+def content_hash(html):
+    """Hash of the page with template furniture, site-wide statistics, accessibility markup and the day a source was
+    last re-read removed, so lastmod tracks a change to what the page says about its own subject."""
+    for rx, rep in CHECKED:
+        html = rx.sub(rep, html)
+    return content_hash_v3(html)
+
+
 # the definition a state entry was written under, by its "hv" (no "hv": the first definition)
-PREVIOUS = {2: content_hash_v2}
+PREVIOUS = {2: content_hash_v2, 3: content_hash_v3}
 
 
 _HEAD_BLOBS = None

@@ -1372,6 +1372,14 @@ jobs:
       - name: "Month pages link the same month's PDUFA dates and readouts"
         run: python inject_month_crosslinks.py
 
+      # 2026-12-31 (David: "optimize for seo, bing, and ai citations index as much as possible"): the pages Bing shows
+      # searchers, for the Google request list written in the next step. Read-only; keeps the last file on any error.
+      - name: "Pages Bing shows searchers, for the Google request list (advisory)"
+        continue-on-error: true
+        env:
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+        run: python bing_page_demand.py
+
       - name: Internal links (site links, homepage hub, related, /sitemap)
         # /fda-approvals (months, companies) are built in the conferences step, before the weekdays page, so every
         # page that reads _fda_approvals_months.json reads the same refreshed cache (run 45131808182).
@@ -1656,6 +1664,12 @@ jobs:
       - name: "Hold price charts drawn from held closes (_price_hold.json)"
         run: python hold_price_figures.py
 
+      # 2026-12-31: the list of pages that exist, for api/missing.mjs, which answers an address nothing else serves (AI
+      # assistants guess them: /calendar/2027-01, /advisory-committees). After every page writer. Guard:
+      # tests/test_missing_addresses.py.
+      - name: "Page list for missing addresses (api/_routes.json)"
+        run: python build_missing_routes.py
+
       - name: CI guards — BLOCK the run (no commit, no deploy) if any hard-fails
         env:
           # tests/test_readouts_passed_windows_resolved.py is strict about unchecked passed windows only
@@ -1838,6 +1852,7 @@ jobs:
             if [ -f "$f" ]; then git add "$f" || echo "::warning::could not stage $f"; fi
           done
           git add _google_indexed.json _google_index_status.json _google_search_stats.json 2>/dev/null || true   # gsc_index_status.py
+          git add _bing_page_demand.json 2>/dev/null || true   # bing_page_demand.py
           git add catalysts_out/conference_presenters_mined.csv 2>/dev/null || true
           git add -f readout_miner.csv 2>/dev/null || true
           # Self-heal: a tracked file this run changed but did not stage is a cache that will be rebuilt from scratch
