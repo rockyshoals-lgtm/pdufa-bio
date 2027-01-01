@@ -1,0 +1,4 @@
+# Served as /robots.txt on every *.vercel.app address of this project (vercel.json). Each build gets its own copy of the
+# whole site there, and crawlers were spending their visits on those copies. The site is https://www.pdufa.bio/
+User-agent: *
+Disallow: /

@@ -3941,6 +3941,20 @@
    "was": "The study's list of decisions without their own page gave one date for each, the day the news came out, and did not show the FDA's own action date. Keytruda's October 22, 2026 entry, for example, did not say that the FDA had acted on October 16.",
    "now": "The list shows both dates. Keytruda stays under October 22, the day the approval was reported, because the study measures the shares from the day the news is public.",
    "source": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/decisions",
+   "was": "Until January 1, 2027, more than 200 FDA decision pages, the yearly device decision lists and the FDA application pages gave search engines a new modified date every night. The only thing new on most of them was the day we had last re-read the FDA's records, which said what they said before.",
+   "now": "The modified date these pages give search engines moves only when something else on the page changes. Each page still shows the day its records were last read.",
+   "source": "pdufa.bio change history, daily refreshes of December 28 to 31, 2026"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/sitemap",
+   "was": "Until January 1, 2027, an address with no page on pdufa.bio, such as /advisory-committees or a company page typed in small letters, got a bare error with no link to anything.",
+   "now": "Such an address goes to the page that fits when only one does. Otherwise it gets a page that says nothing is there and links the site's main lists.",
+   "source": "pdufa.bio request log, December 25 to 31, 2026"
   }
  ],
  "legacy": [

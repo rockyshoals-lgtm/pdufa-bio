@@ -5,13 +5,17 @@ Google Search Console allows about 10 indexing requests a day per property, and 
 day three times out of three (Nov 10-11). This writes `_google_request_indexing.txt` each run, in priority order:
 
   1. decision pages for FDA actions in the last 7 days (Eastern);
-  2. event pages for goal dates in the next 60 days, soonest first;
+  2. event pages for goal dates in the next 120 days, soonest first (60 until 2026-12-31, when Google had crawled
+     none of the ten April 2027 pages);
   2b. search-demand pages (`_google_demand.json`): drug pages whose names already draw Google impressions on a hub
-     page because the drug page itself is not indexed, most impressions first, until the file is 45 days old;
+     page because the drug page itself is not indexed, most impressions first, until the file is 45 days old; and
+     pages Bing shows searchers often (`_bing_page_demand.json`, 2026-12-31) that Google has not indexed;
   3. the month pages people search for now: this month and the next two (PDUFA calendar, readouts), and last month
      and this month (FDA approvals, CRLs), this month first;
   4. the studies and hubs (calendar, decisions/2026, CRL, timing study, run-up study);
   0. pinned recrawls (PINNED below): an indexed page whose facts changed, asked for once until the pin's end date;
+     and (2026-12-31) any open event page whose goal date moved after Google last crawled it, so Google's copy still
+     shows the old date;
   5. every other hub (sitemap-hubs.xml, plus the /crl and /fda-approvals hubs), by kind of page (studies and
      explainers first, per-company earnings pages last), then shallowest first.
 
@@ -43,7 +47,10 @@ OUT = os.path.join(HERE, "_google_request_indexing.txt")
 IDX = os.path.join(HERE, "_google_indexed.json")
 REQ = os.path.join(HERE, "_google_requested.json")
 DEMAND = os.path.join(HERE, "_google_demand.json")
+BING = os.path.join(HERE, "_bing_page_demand.json")
+STATUS = os.path.join(HERE, "_google_index_status.json")
 DEMAND_DAYS = 45
+AHEAD_DAYS = 120
 HUBS = ["/calendar", "/decisions/2026", "/fda-decisions-today", "/crl", "/research/fda-decision-timing", "/runup-by-year",
         "/fda-approval-decisions-this-week", "/calendar/2027", "/readouts/oncology", "/sitemap", "/fda-approval-letters"]
 N = 10
@@ -89,6 +96,37 @@ def kind(u):
 def name_ok(u):
     """Tier 5 takes hubs only: decision, event and ticker leaves come through tiers 1-2 or not at all."""
     return not u.startswith(("/fda-decision/", "/pdufa/", "/adcomm/", "/ticker/", "/drug/", "/fda-application/"))
+
+
+def moved_since_crawl(rows, status):
+    """Tier 0 (2026-12-31): (path, why) for open event pages Google indexed before their goal date last moved.
+
+    Corcept's relacorilant page was the case: crawled Nov 27, goal date extended Dec 11 from Dec 17 to Mar 17, 2027, so
+    Google's copy gave a passed date for weeks. Reads the row's own date history and Google's last crawl date."""
+    out = []
+    for r in rows:
+        u, st = str(r.get("url") or ""), status.get(str(r.get("url") or "")) or {}
+        hist = [h for h in (r.get("_d") or {}).get("date_history") or [] if h.get("changed")]
+        if r.get("type") != "PDUFA" or r.get("st") not in ("Upcoming", "Awaiting") or len(hist) < 2 or not st.get("crawled"):
+            continue
+        moved = max(str(h["changed"]) for h in hist)
+        if st.get("verdict") == "PASS" and st["crawled"] < moved:
+            out.append((u, f"recrawl: goal date moved {moved} to {r.get('d')}, Google's copy is from {st['crawled']}"))
+    return sorted(set(out))
+
+
+def bing_demand_pages(today, doc=None):
+    """Tier 2b, second source (2026-12-31): (path, why) for pages Bing shows searchers, most impressions first."""
+    doc = load(BING, {}) if doc is None else doc
+    try:
+        as_of = dt.date.fromisoformat(str(doc.get("as_of") or ""))
+    except ValueError:
+        return []
+    if (today - as_of).days > DEMAND_DAYS:
+        return []
+    rows = sorted(doc.get("pages") or [], key=lambda r: (-int(r.get("impressions") or 0), str(r.get("path"))))
+    return [(r["path"], f"search demand: {int(r['impressions']):,} Bing impressions ({as_of.isoformat()} read)")
+            for r in rows if str(r.get("path") or "").startswith("/") and int(r.get("impressions") or 0) >= 50]
 
 
 def demand_pages(today, doc=None):
@@ -138,8 +176,9 @@ def main():
     rows = json.loads(src[src.index("["):src.rindex("]") + 1])
     exists = lambda u: os.path.exists(os.path.join(SITE, *u.strip("/").split("/"), "index.html"))
     week = (today - dt.timedelta(days=7)).isoformat()
-    soon = (today + dt.timedelta(days=60)).isoformat()
-    cand = [(u, why) for u, why, until in PINNED if today.isoformat() <= until]
+    soon = (today + dt.timedelta(days=AHEAD_DAYS)).isoformat()
+    cand = moved_since_crawl(rows, load(STATUS, {}))
+    cand += [(u, why) for u, why, until in PINNED if today.isoformat() <= until]
     pinned = {u for u, _ in cand}
     for r in sorted(rows, key=lambda r: str(r.get("dcd") or ""), reverse=True):
         u = str(r.get("url") or "")
@@ -150,7 +189,7 @@ def main():
         if (r.get("type") == "PDUFA" and r.get("st") in ("Upcoming", "Awaiting") and u.startswith("/pdufa/")
                 and today.isoformat() <= str(r.get("d") or "") <= soon):
             cand.append((u, f"goal date {r['d']}: {r['t']} {str(r.get('name') or '')[:50]}"))
-    cand += demand_pages(today)
+    cand += bing_demand_pages(today) + demand_pages(today)
     cand += month_pages(today)
     cand += [(u, "hub / study") for u in HUBS]
     # 5. (2026-11-27) any other hub, so the list never runs dry while hubs Google has not indexed remain (on 11-27

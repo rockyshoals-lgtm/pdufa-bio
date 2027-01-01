@@ -1,0 +1,232 @@
+{
+ "_note": "Pages people already reach in Bing search, by impressions. Bing holds nearly the whole site and Google does not, so a page Bing shows often and Google has not indexed has proven demand. build_google_request_list.py offers those after the goal-date pages until as_of is 45 days old. Refreshed by bing_page_demand.py on each rebuild (Bing Webmaster API, GetPageStats); first read by hand from Bing Webmaster Tools.",
+ "as_of": "2026-12-31",
+ "window": "2026-10-01 to 2026-12-30",
+ "source": "Bing Webmaster Tools, Search Performance, Pages",
+ "pages": [
+  {
+   "path": "/calendar",
+   "impressions": 21600
+  },
+  {
+   "path": "/",
+   "impressions": 6700
+  },
+  {
+   "path": "/crl",
+   "impressions": 1600
+  },
+  {
+   "path": "/decisions",
+   "impressions": 1400
+  },
+  {
+   "path": "/readouts",
+   "impressions": 1300
+  },
+  {
+   "path": "/clinical-trial-success-rates",
+   "impressions": 1000
+  },
+  {
+   "path": "/conferences/abstract-dates",
+   "impressions": 977
+  },
+  {
+   "path": "/drug/asundexian",
+   "impressions": 813
+  },
+  {
+   "path": "/conference/ASCO",
+   "impressions": 743
+  },
+  {
+   "path": "/pdufa/GILD-anito-cel",
+   "impressions": 718
+  },
+  {
+   "path": "/fda-approval-decisions-this-week",
+   "impressions": 688
+  },
+  {
+   "path": "/learn/what-is-a-pdufa-date",
+   "impressions": 631
+  },
+  {
+   "path": "/fda-decisions-today",
+   "impressions": 594
+  },
+  {
+   "path": "/patent-cliff",
+   "impressions": 546
+  },
+  {
+   "path": "/calendar/2027",
+   "impressions": 519
+  },
+  {
+   "path": "/condition",
+   "impressions": 430
+  },
+  {
+   "path": "/conference/WORLD",
+   "impressions": 422
+  },
+  {
+   "path": "/pdufa/CAPR-deramiocel",
+   "impressions": 359
+  },
+  {
+   "path": "/research/sls-deep-dive",
+   "impressions": 358
+  },
+  {
+   "path": "/pdufa/SMMT-ivonescimab",
+   "impressions": 351
+  },
+  {
+   "path": "/crl/2026",
+   "impressions": 322
+  },
+  {
+   "path": "/pdufa/REGN-cemdisiran",
+   "impressions": 247
+  },
+  {
+   "path": "/tickers",
+   "impressions": 239
+  },
+  {
+   "path": "/drug/anito-cel",
+   "impressions": 238
+  },
+  {
+   "path": "/drug/cemdisiran",
+   "impressions": 228
+  },
+  {
+   "path": "/conference/ASCO-GU",
+   "impressions": 225
+  },
+  {
+   "path": "/screener",
+   "impressions": 222
+  },
+  {
+   "path": "/calendar/2026/december",
+   "impressions": 217
+  },
+  {
+   "path": "/crl/2026/december",
+   "impressions": 211
+  },
+  {
+   "path": "/conference/AASLD",
+   "impressions": 207
+  },
+  {
+   "path": "/fda-decision/GSK-2026-10-20",
+   "impressions": 203
+  },
+  {
+   "path": "/fda-decision/SMMT-2026-11-15",
+   "impressions": 159
+  },
+  {
+   "path": "/pdufa/VNDA-imsidolimab",
+   "impressions": 158
+  },
+  {
+   "path": "/conference/ESMO-IO",
+   "impressions": 157
+  },
+  {
+   "path": "/learn/what-is-pdufa",
+   "impressions": 156
+  },
+  {
+   "path": "/conferences",
+   "impressions": 153
+  },
+  {
+   "path": "/conference/SABCS",
+   "impressions": 149
+  },
+  {
+   "path": "/fda-decision/GSK-2026-10-19",
+   "impressions": 146
+  },
+  {
+   "path": "/conference/ESCMID",
+   "impressions": 142
+  },
+  {
+   "path": "/pdufa/COGT-bezuclastinib",
+   "impressions": 138
+  },
+  {
+   "path": "/fda-decision/CAPR-2026-11-20",
+   "impressions": 125
+  },
+  {
+   "path": "/conference/AACR",
+   "impressions": 123
+  },
+  {
+   "path": "/conference/EULAR",
+   "impressions": 121
+  },
+  {
+   "path": "/conference/ESMO-Breast",
+   "impressions": 115
+  },
+  {
+   "path": "/conference/ACR",
+   "impressions": 103
+  },
+  {
+   "path": "/sls",
+   "impressions": 99
+  },
+  {
+   "path": "/adcomm",
+   "impressions": 94
+  },
+  {
+   "path": "/calendar/2026/november",
+   "impressions": 92
+  },
+  {
+   "path": "/conference/ADPD",
+   "impressions": 91
+  },
+  {
+   "path": "/pdufa/MLYS-lorundrostat",
+   "impressions": 90
+  },
+  {
+   "path": "/fda-approvals",
+   "impressions": 90
+  },
+  {
+   "path": "/learn/pdufa-vs-bsufa-vs-gdufa",
+   "impressions": 83
+  },
+  {
+   "path": "/calendar/2026/october",
+   "impressions": 81
+  },
+  {
+   "path": "/drug/ivonescimab",
+   "impressions": 71
+  },
+  {
+   "path": "/fda-approval-rate",
+   "impressions": 69
+  },
+  {
+   "path": "/fda-decision/RVMD-2026-08-26",
+   "impressions": 69
+  }
+ ]
+}
