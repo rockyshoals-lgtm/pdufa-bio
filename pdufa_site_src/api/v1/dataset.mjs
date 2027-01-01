@@ -13333,8 +13333,8 @@ export default [
    "red_team": "2026-11-17: stale-window check; source re-opened by an independent red-team pass. Opened Compass' Q3 release (Nov 9, 2026): 'An update on the study is expected later this year.' is verbatim in the CTX-10726 Phase 1 dose-escalation paragraph (the same sentence also appears for CTX-8371). Label 'later this year (2026)' keeps the words; caveat: the company now says 'update', not\u2026",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Compass press releases Oct 14 to Nov 23, 2026 and SEC 8-K/6-K full-text search for CTX-10726, 2026-08-17 through 2026-12-31 (one hit, the Nov 9 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "Compass press releases Oct 14 to Nov 23, 2026 and SEC 8-K/6-K full-text search for CTX-10726, 2026-08-17 through 2026-12-31 (one hit, the Nov 9 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"CTX-10726\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   }
  },
@@ -13942,8 +13942,8 @@ export default [
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. REGENXBIO Q3 release 2026-11-05 (PR Newswire) contains the bullet (only spacing around \u00ae differs); body 'REGENXBIO expects to announce topline data with AbbVie from the ATMOSPHERE\u00ae and ASCENT\u00ae pivotal trials' in Q4 2026. FMP: no newer RGNX release reporting data.",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "REGENXBIO press releases Nov 3 to Dec 17, 2026 and SEC 8-K/6-K full-text search for ATMOSPHERE and ASCENT, 2026-08-17 through 2026-12-31 (one hit, the Nov 5 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "REGENXBIO press releases Nov 3 to Dec 17, 2026 and SEC 8-K/6-K full-text search for ATMOSPHERE and ASCENT, 2026-08-17 through 2026-12-31 (one hit, the Nov 5 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"RGX-314\" and \"sura-vec\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   },
   "dm": "2026-12"
@@ -19145,8 +19145,8 @@ export default [
    "ta_basis": "Company release: indication stated as Obesity; type 2 diabetes",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Structure press releases Sep 3 to Nov 9, 2026 and SEC 8-K/6-K full-text search for aleniglipron, 2026-08-17 through 2026-12-31 (Sep 8 and Nov 9 only); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "Structure press releases Sep 3 to Nov 9, 2026 and SEC 8-K/6-K full-text search for aleniglipron, 2026-08-17 through 2026-12-31 (Sep 8 and Nov 9 only); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"aleniglipron\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   },
   "dm": "2026-12"
@@ -21554,8 +21554,8 @@ export default [
    "ta_basis": "Company release: indication stated as R/R NUP98-rearranged acute leukemia",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Syndax press releases Nov 2 to Dec 14, 2026, SEC 8-K/6-K full-text search for NUP98, 2026-08-17 through 2026-12-31 (one hit, the Nov 2 release that gave the guidance), and PubMed for revumenib with NUP98 (entries since Aug 1, 2026: no paper of this dataset); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "Syndax press releases Nov 2 to Dec 14, 2026, SEC 8-K/6-K full-text search for NUP98, 2026-08-17 through 2026-12-31 (one hit, the Nov 2 release that gave the guidance), and PubMed for revumenib with NUP98 (entries since Aug 1, 2026: no paper of this dataset); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"revumenib\" (no hits), PubMed entries since Dec 1, 2026 (one review, not this dataset), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   },
   "dm": "2026-12"
@@ -23967,8 +23967,8 @@ export default [
    "ta_basis": "Company release: indication stated as Epilepsy",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Biohaven press releases Oct 8 to Dec 3, 2026 and SEC 8-K full-text search for RISE 3 with opakalim, 2026-05-17 through 2026-12-31 (latest, Dec 3: no topline, no timing); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "Biohaven press releases Oct 8 to Dec 3, 2026 and SEC 8-K full-text search for RISE 3 with opakalim, 2026-05-17 through 2026-12-31 (latest, Dec 3: no topline, no timing); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"opakalim\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   }
  },
@@ -24753,9 +24753,9 @@ export default [
    "ta_basis": "Company release: indication stated as Second-line and later squamous cell anal carcinoma (SCAC)",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "reviewed": "2026-12-31",
-    "searched": "Oncolytics press releases Oct 12 to Dec 29, 2026 (IR news list) and SEC 8-K full-text search for GOBLET, 2026-08-17 through 2026-12-31: the Oct 27 release gave updated Cohort 4 data and does not call them final; no later release reports final Cohort 4 results, and the Dec 10 corporate update gives no Cohort 4 timing; read by hand 2026-12-31 (Eastern)"
+    "checked": "2027-01-01",
+    "reviewed": "2027-01-01",
+    "searched": "Oncolytics press releases Oct 12 to Dec 29, 2026 (IR news list) and SEC 8-K full-text search for GOBLET, 2026-08-17 through 2026-12-31: the Oct 27 release gave updated Cohort 4 data and does not call them final; no later release reports final Cohort 4 results, and the Dec 10 corporate update gives no Cohort 4 timing; read by hand 2026-12-31 (Eastern); re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"GOBLET\" and \"pelareorep\" (one hit, the Dec 29 SITC Spring poster release, which names neither GOBLET nor Cohort 4), and a web search of the company's newest releases on the program; no results release for this trial found"
    },
    "interim_release": {
     "date": "2026-10-27",
@@ -28523,8 +28523,8 @@ export default [
    "ta_basis": "Company release: indication stated as Thromboprophylaxis in total knee arthroplasty",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "CRISPR Therapeutics press releases Oct 25 to Dec 13, 2026 and SEC 8-K full-text search for CTX611, 2026-05-17 through 2026-12-31 (Aug 3 and Nov 2 only); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "CRISPR Therapeutics press releases Oct 25 to Dec 13, 2026 and SEC 8-K full-text search for CTX611, 2026-05-17 through 2026-12-31 (Aug 3 and Nov 2 only); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"CTX611\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   }
  },
@@ -31956,8 +31956,8 @@ export default [
    "ta_basis": "Company release: indication stated as Alpha-1 antitrypsin deficiency (AATD)",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Wave press releases Oct 20 to Nov 25, 2026 and SEC 8-K full-text search for WVE-006, 2026-08-17 through 2026-12-31 (one hit, the Oct 27 filing that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "Wave press releases Oct 20 to Nov 25, 2026 and SEC 8-K full-text search for WVE-006, 2026-08-17 through 2026-12-31 (one hit, the Oct 27 filing that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"WVE-006\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   },
   "dm": "2026-12"
@@ -34408,8 +34408,8 @@ export default [
    "ta_basis": "Company release: indication stated as type 2 diabetes or metabolic syndrome",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "NewAmsterdam press releases Nov 4 to Dec 4, 2026 and SEC 8-K full-text search for RUBENS, 2026-08-17 through 2026-12-31 (Sep 29 and Nov 4 only), and for obicetrapib, 2026-11-05 through 2026-12-31 (no hits); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "NewAmsterdam press releases Nov 4 to Dec 4, 2026 and SEC 8-K full-text search for RUBENS, 2026-08-17 through 2026-12-31 (Sep 29 and Nov 4 only), and for obicetrapib, 2026-11-05 through 2026-12-31 (no hits); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"obicetrapib\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   }
  },
@@ -39269,8 +39269,8 @@ export default [
    "ta_basis": "Company release: indication stated as asthma",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Incyte press releases Nov 4 to Dec 24, 2026 and SEC 8-K full-text search for povorcitinib with asthma, 2026-08-17 through 2026-12-31 (one hit, the Oct 29 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "Incyte press releases Nov 4 to Dec 24, 2026 and SEC 8-K full-text search for povorcitinib with asthma, 2026-08-17 through 2026-12-31 (one hit, the Oct 29 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"povorcitinib\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   }
  },
@@ -44745,8 +44745,8 @@ export default [
    "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide 5, \"Significant data expected in 2026\u2026and beyond*\", lists \"Delocamten (MYK-224) HFpEF (AURORA)\" under \"Key next wave early-stage data 2026\", with no reported date beside it.",
    "resolution": {
     "state": "no_topline",
-    "checked": "2026-12-31",
-    "searched": "Bristol Myers Squibb press releases Nov 19 to Dec 17, 2026 and SEC 8-K full-text search for delocamten, 2025-11-17 through 2026-12-31 (the Jul 30 and Oct 29 results decks only); read by hand 2026-12-31 (Eastern), no results release for this trial found"
+    "checked": "2027-01-01",
+    "searched": "Bristol Myers Squibb press releases Nov 19 to Dec 17, 2026 and SEC 8-K full-text search for delocamten, 2025-11-17 through 2026-12-31 (the Jul 30 and Oct 29 results decks only); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"delocamten\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
    }
   }
  },
