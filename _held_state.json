@@ -1,8 +1,23 @@
 {
- "held_since": null,
- "consecutive_held_runs": 0,
+ "held_since": "2027-01-01T22:18:49Z",
+ "consecutive_held_runs": 1,
  "emailed_at": null,
- "leads": [],
+ "leads": [
+  {
+   "source": "drug_pages",
+   "row_id": "drug:semaglutide-2-4",
+   "key": "semaglutide-2-4|openfda:20261202",
+   "text": "/drug/semaglutide-2-4 openfda:20261202 AP 20261202 (SUPPL-32, class EFFICACY)",
+   "first_seen": "2027-01-01T22:18:49Z"
+  },
+  {
+   "source": "drug_pages",
+   "row_id": "drug:semaglutide-2-4",
+   "key": "semaglutide-2-4|openfda:20261217",
+   "text": "/drug/semaglutide-2-4 openfda:20261217 AP 20261217 (ORIG-1, class TYPE 1)",
+   "first_seen": "2027-01-01T22:18:49Z"
+  }
+ ],
  "issued_keys": [
   "drug_pages|abs-201-headline|fda-oncology-notifications",
   "drug_pages|abs-201-headline|fda-press:fda-approval-delivers-new-treatment-option-adults-rare-brain",
@@ -48,6 +63,8 @@
   "drug_pages|rapcabtagene-autoleucel|fda-oncology-notifications",
   "drug_pages|rapcabtagene-autoleucel|sponsor:GILD:2026-12-22",
   "drug_pages|remibrutinib|openfda:20261006",
+  "drug_pages|semaglutide-2-4|openfda:20261202",
+  "drug_pages|semaglutide-2-4|openfda:20261217",
   "drug_pages|sonesitatug-vedotin|fda-oncology-notifications",
   "drug_pages|tecentriq|fda-oncology-notifications",
   "drug_pages|tl1a-p40-bispecific|fda-oncology-notifications",

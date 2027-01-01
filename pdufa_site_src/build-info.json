@@ -1,8 +1,8 @@
 {
- "built": "2027-01-01T20:01:42+00:00",
- "data_built_at": "2027-01-01T20:01:42+00:00",
- "commit": "4ec245c69",
- "commit_at_build": "4ec245c69",
+ "built": "2027-01-01T22:29:26+00:00",
+ "data_built_at": "2027-01-01T22:29:26+00:00",
+ "commit": "5fe7fbb06",
+ "commit_at_build": "5fe7fbb06",
  "as_of_eastern": "2027-01-01",
  "next_date": "2027-01-10",
  "next_ticker": "RHHBY",
@@ -291,6 +291,17 @@
    "2027-01-01"
   ]
  ],
- "held_since": null,
- "held_leads": []
+ "held_since": "2027-01-01T22:18:49Z",
+ "held_leads": [
+  {
+   "row_id": "drug:semaglutide-2-4",
+   "source": "drug_pages",
+   "first_seen": "2027-01-01T22:18:49Z"
+  },
+  {
+   "row_id": "drug:semaglutide-2-4",
+   "source": "drug_pages",
+   "first_seen": "2027-01-01T22:18:49Z"
+  }
+ ]
 }
