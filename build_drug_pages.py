@@ -950,10 +950,13 @@ def main():
         # 2026-10-04 red team #2: "Approved indication in our records: Adult patients with..." read
         # as the drug's ONLY approved use (Jaypirca has four). Name the approval day of each one
         # and lower-case the leading word so it reads as a clause.
+        # 2027-01-01 (OMW red team, /drug/gedatolisib): only the approved decision row dates an approval. A later
+        # readout row with the same indication text (VIKTORIA-1 safety poster, Dec 10, 2026) overwrote the day, and the
+        # page said Revtorpyk was "approved Dec 10, 2026"; Drugs@FDA lists one action for NDA 219908, Jul 14, 2026.
         _ap_day = {}
         for r in rs:
             _i = (r.get("_d") or {}).get("indication")
-            if _i in ap_inds:
+            if _i in ap_inds and str(r.get("st")) == "Decided" and str(r.get("oc")) == "Approved":
                 _ap_day[_i] = ((r.get("_d") or {}).get("fda_action_date") or r.get("dcd") or r.get("d") or "")
         def _ap_txt(i):
             t = indication_clause(i)
