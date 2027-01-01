@@ -1459,7 +1459,7 @@ jobs:
       # and past counts from the decision timing study, and a "Pivotal trial" line quoting the company's own result
       # words from _pivotal_results.json. tests/test_weekend_goal_dates.py, tests/test_pivotal_results.py.
       - name: "Event pages: Copy as Markdown, Add to calendar and sponsor cash from SEC filings"
-        run: python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py && python inject_goal_date_facts.py
+        run: python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py && python inject_goal_date_facts.py && python inject_event_status.py
 
       # 2026-11-27: the every-minute news watch (Vercel cron, api/cron/news-watch.mjs) listens for the rows armed in
       # this run's dataset (api/_watch_armed.mjs), and its "Just in" banner loads on the home page and every armed
@@ -1542,7 +1542,7 @@ jobs:
       # each held row and page back as last published; tests/test_upcoming_csv.py and test_copy_markdown.py recompute
       # both. Idempotent.
       - name: "Upcoming-PDUFA CSV and Copy as Markdown again, from the final dataset"
-        run: python build_upcoming_csv.py && python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py && python inject_goal_date_facts.py
+        run: python build_upcoming_csv.py && python inject_copy_markdown.py && python build_sponsor_cash.py && python build_pdufa_ics.py && python inject_goal_date_facts.py && python inject_event_status.py
 
       # 2026-12-20 (David: "Red team the conversion and return hooks ... Find the best way and implement"): a free,
       # no-sign-up "Follow {ticker}" calendar feed per ticker at /calendar/ticker/{T}.ics (the same entries as

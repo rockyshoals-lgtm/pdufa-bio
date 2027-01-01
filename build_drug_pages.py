@@ -1621,6 +1621,25 @@ def main():
                       + (f", including approvals before {ARCH_START}," if ARCH_START else ",")
                       + " are not tracked here; Drugs@FDA is the full record.")
             qa.append((f"Has {name} been approved by the FDA?", a5))
+        else:
+            # 2027-01-01 (Bing AI: this site is cited for 94% of "asundexian pdufa date" and 15% of "asundexian fda
+            # approval"): a drug with a goal date ahead and no decision held got no answer to the approval question.
+            # It speaks of the open review only, never of the drug (many are new forms or uses of approved products) or
+            # of the application's past (a resubmission follows a Complete Response Letter older than the archive).
+            _pd = next((r for r in up if str(r.get("type") or "").upper() == "PDUFA" and r.get("d")
+                        and str(r.get("st") or "").lower() != "under review"), None)
+            if _pd:
+                _dp = _pd.get("dp") or "day"
+                _at = str((_pd.get("_d") or {}).get("app_type") or "")
+                _open = "pdufa.bio has no FDA decision on record in the review now open."
+                qa.append((f"Has {name} been approved by the FDA?",
+                           (f"Yes. The review now open is of a supplement ({_at}), which asks the FDA to change the "
+                            f"label of a product it has already approved. " if _at in ("sNDA", "sBLA") else "")
+                           + _open + f" The FDA's goal date to "
+                           f"decide (PDUFA date) {'is' if _dp == 'day' else 'falls in'} "
+                           f"{pretty(_pd['d'], _dp)}. Approvals of other applications, by this sponsor or others"
+                           + (f", including approvals before {ARCH_START}," if ARCH_START else ",")
+                           + " are not listed here; Drugs@FDA is the full record."))
         qa.append(("Where does this data come from?",
                    "FDA announcements, sponsor press releases and SEC filings. Each FDA decision links its "
                    "own page, which names its source or says plainly that it has none."))

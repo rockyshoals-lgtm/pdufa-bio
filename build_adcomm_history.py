@@ -75,6 +75,23 @@ def _long(day):
     return f"{MONTHS[int(day[5:7]) - 1]} {int(day[8:10])}, {day[:4]}"
 
 
+def _when(ds):
+    """'February 8, 2027' or 'February 17 and February 18, 2027' from a meeting's ISO days."""
+    a = f"{MONTHS[int(ds[0][5:7]) - 1]} {int(ds[0][8:])}"
+    return (f"{a}, {ds[0][:4]}" if len(ds) == 1 else
+            f"{a} and {MONTHS[int(ds[-1][5:7]) - 1]} {int(ds[-1][8:])}, {ds[-1][:4]}")
+
+
+def next_line(nxt):
+    """The sentence under the lede: the next scheduled meetings, soonest first. nxt = [(when, committee, product)]."""
+    if not nxt:
+        return ("No FDA drug advisory committee meeting is scheduled in a Federal Register notice we have read. Every "
+                "past meeting is listed below.")
+    say = "; ".join(f"{w}, {c}" + (f", on {p}" if p else "") for w, c, p in nxt)
+    return (f"Next scheduled FDA drug advisory committee meeting{'s' if len(nxt) != 1 else ''}, from the FDA's Federal "
+            f"Register notices: {say}.")
+
+
 def _pub_words(m):
     """2026-12-25 (OMW, coordinator): "published 2026-12-28" read on Dec 25 was not yet true. A notice whose Federal
     Register issue date is still ahead (Eastern) is "scheduled for publication", with the day it was posted for public
@@ -219,9 +236,7 @@ def main():
     n_voted = len(voted)
     up_rows = []
     for m in sorted(upcoming, key=lambda m: m["dates"][0]):
-        ds = m["dates"]
-        when = (f"{MONTHS[int(ds[0][5:7]) - 1]} {int(ds[0][8:])}, {ds[0][:4]}" if len(ds) == 1 else
-                f"{MONTHS[int(ds[0][5:7]) - 1]} {int(ds[0][8:])} and {MONTHS[int(ds[-1][5:7]) - 1]} {int(ds[-1][8:])}, {ds[-1][:4]}")
+        when = _when(m["dates"])
         ag = AG.get(m["doc"])
         what = (f' The notice: &ldquo;{html.escape(ag["agenda"])}&rdquo; '
                 f'<a href="{html.escape(ag["page"], quote=True)}" style="color:#9ec5ff">{html.escape(ag["ticker"])} FDA review page</a>.'
@@ -249,13 +264,26 @@ def main():
         i = mq.start() if mq else new.find('<div class="legal"')
     new = new[:i] + sec + new[i:]
     # the page is a historical record now: title and description say what it holds (one owner for the counts)
-    title = title_fit.fit([f"FDA Advisory Committee Meetings 2020-2026: {n_all} Federal Register Notices, {n_voted} Votes | pdufa.bio",
+    # 2027-01-01: "calendar" is the word searchers and AI assistants use for this page ("fda advisory committee
+    # calendar"), and its heading's own.
+    title = title_fit.fit([f"FDA Advisory Committee Calendar: {n_all} Federal Register Notices, {n_voted} Votes",
+                           f"FDA Advisory Committee Meetings 2020-2026: {n_all} Federal Register Notices, {n_voted} Votes | pdufa.bio",
                            f"FDA Advisory Committee Meetings 2020-2026: {n_all} Federal Register Notices, {n_voted} Votes",
                            f"FDA Advisory Committee Meetings: {n_all} Federal Register Notices, {n_voted} Votes",
                            f"FDA AdComm Meetings 2020-2026: {n_all} Federal Register Notices, {n_voted} Votes"])
-    desc = (f"All {n_all} FDA drug and biologic advisory committee meetings announced in the Federal Register since "
+    nxt = [(_when(m["dates"]), m["committee"], (AG.get(m["doc"]) or {}).get("product") or "")
+           for m in sorted(upcoming, key=lambda m: m["dates"][0])]
+    short = re.split(r"[,(]", nxt[0][2])[0].strip() if nxt else ""
+    desc = (f"Next meeting: {nxt[0][0]}{' (' + short + ')' if short else ''}. All {n_all} FDA drug advisory committee "
+            f"meetings since 2020, each Federal Register notice linked; {n_voted} with votes." if nxt else
+            f"All {n_all} FDA drug and biologic advisory committee meetings announced in the Federal Register since "
             f"2020, each notice linked; {n_voted} with a hand-sourced vote.")
     new = re.sub(r"<title>.*?</title>", f"<title>{html.escape(title)}</title>", new, count=1, flags=re.S)
+    # 2027-01-01: the hand-written line here said the panel vote "often moves the stock more than the PDUFA itself" and
+    # that meetings are announced "~4-6 weeks ahead", neither with a source. The next dates take its place.
+    nl = (f'<!--ADCN:B--><p class="sub">{html.escape(next_line(nxt), quote=False)}</p><!--ADCN:E-->')
+    new = re.sub(r'<!--ADCN:B-->.*?<!--ADCN:E-->|<p class="sub">Upcoming FDA advisory committee \(AdComm\) meetings that '
+                 r'review biotech.*?</p>', lambda x: nl, new, count=1, flags=re.S)
     for pat_ in (r'(<meta name="description" content=")[^"]*(")', r'(<meta property="og:description" content=")[^"]*(")',
                  r'(<meta name="twitter:description" content=")[^"]*(")'):
         new = re.sub(pat_, lambda x: x.group(1) + html.escape(desc, quote=True) + x.group(2), new, count=1)
