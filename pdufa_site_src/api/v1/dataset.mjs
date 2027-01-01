@@ -14883,7 +14883,7 @@ export default [
    "source_quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) action date of February 2, 2027.",
    "app_type": "sNDA",
    "app_type_quote": "accepted its supplemental New Drug Application (sNDA)",
-   "filed_indication": "HIV PrEP, once-weekly oral formulation (300 mg tablet); the approved Yeztugo regimen is a twice-yearly injection",
+   "filed_indication": "HIV PrEP, once-weekly oral formulation (300 mg tablet); the current Yeztugo regimen is a twice-yearly injection",
    "indication_quote": "300-mg tablet as a potential once-weekly (QW) oral formulation for the prevention of HIV as pre-exposure prophylaxis (PrEP) ... approval of twice-yearly Yeztugo",
    "evidence_source_url": "https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-gileads-application-for-investigational-once-weekly-oral-yeztugo-potentially-the-first-long-acting-pill-for-hiv-prevention",
    "verified_at": "2027-01-01",
