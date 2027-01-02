@@ -52,9 +52,9 @@ COGT_URL = "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/c
 ENTRIES = [
     {"date": DAY, "page": "/calendar",
      "was": ("The Vertex povetacicept row on /calendar gave the application as \"Lupus nephritis, IgA nephropathy\", "
-             "until November 21, 2026. The FDA application covers IgA nephropathy only."),
+             "until November 21, 2026. The FDA application covers IgA nephropathy, not lupus nephritis."),
      "now": ("The row reads \"Povetacicept (ALPN-303): IgA nephropathy\"; since the goal date moved to no later "
-             "than February 28, 2027 it sits on /calendar/2027/february. The fix went live on November 21, 2026; this "
+             "than February 28, 2027 (Vertex release, November 25, 2026), it sits on /calendar/2027/february. The fix went live on November 21, 2026; this "
              "entry was added on January 1, 2027, when a later check found the fix had no entry."),
      "source": ("Vertex second quarter 2026 results (SEC Form 8-K, Exhibit 99.1): \"The U.S. FDA accepted the BLA "
                 "submission for accelerated approval of povetacicept for adults with IgAN\": " + VRTX_URL)},
