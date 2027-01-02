@@ -4319,6 +4319,13 @@
    "was": "The 2025 decisions page linked our 2026 decision timing study as the page that counts the 2025 decisions against their goal dates. That study counts 2026 only.",
    "now": "It links the count of decisions since January 2024, which holds the 2025 decisions: 122 counted, 76 before the goal date, 37 on it and 9 after it.",
    "source": "https://www.pdufa.bio/research/fda-decision-timing/since-2024"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/login",
+   "was": "Four contact points named pdufa.bio addresses that no one reads, not the site's working contact mailbox: the sign-in page's error message (shown when sign-in email is not set up), the Pro waitlist service's error message (shown when its storage is down), the contact line in /llms.txt and the contact line in /.well-known/security.txt. A note sent to any of them would have gone unanswered.",
+   "now": "All four name the site's working contact mailbox, info at pdufa.bio.",
+   "source": "pdufa.bio mailbox list, January 2, 2027"
   }
  ],
  "legacy": [
