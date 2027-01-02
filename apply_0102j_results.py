@@ -27,7 +27,7 @@ New rows (id, ticker, release day by the Eastern calendar, source):
     secondary endpoints; however, pharmacodynamic (PD) results showed robust target engagement of TSLP and
     downregulation of biomarkers related to immune activation including Th1, Th2, and Th17." No NCT stated.
     https://www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d1.htm
- 2. readout_sndx_2026-10-12-maxpire  SNDX  2026-10-12  Syndax Q3 release, 8-K ex 99.1 ("NEW YORK, NY, November 2,
+ 2. HELD on review (not added: the Oct 12 day rests only on republished copies, not the company's own page or an SEC filing): readout_sndx_2026-10-12-maxpire  SNDX  2026-10-12  Syndax Q3 release, 8-K ex 99.1 ("NEW YORK, NY, November 2,
     2026"): "In October 2026, the Company announced that the MAXPIRe Phase 2 trial of axatilimab in idiopathic
     pulmonary fibrosis (IPF) did not meet its primary endpoint." The announcement itself, "Syndax Announces Topline
     Results from MAXPIRe Phase 2 Trial of Axatilimab in Idiopathic Pulmonary Fibrosis", carries the dateline "NEW
@@ -111,20 +111,6 @@ NEW = [
                "pharmacodynamic (PD) results showed robust target engagement of TSLP and downregulation of biomarkers "
                "related to immune activation including Th1, Th2, and Th17.”"),
          oc=("Did not achieve primary endpoint (company's words)", "primary endpoint not met"), after=False),
-    dict(id="readout_sndx_2026-10-12-maxpire", t="SNDX", company="Syndax Pharmaceuticals, Inc.", d="2026-10-12",
-         name="axatilimab Phase 2 MAXPIRe topline (idiopathic pulmonary fibrosis)", ta="Respiratory",
-         program="axatilimab", trial="MAXPIRe (Phase 2)",
-         indication="Idiopathic pulmonary fibrosis (IPF)",
-         url=U_SNDX, src="company release (SEC filing, 8-K exhibit 99.1, Q3 2026 results)",
-         head=("Syndax Announces Topline Results from MAXPIRe Phase 2 Trial of Axatilimab in Idiopathic Pulmonary "
-               "Fibrosis"),
-         quote=("In October 2026, the Company announced that the MAXPIRe Phase 2 trial of axatilimab in idiopathic "
-                "pulmonary fibrosis (IPF) did not meet its primary endpoint."),
-         when=("GlobeNewswire release, “NEW YORK, Oct. 12, 2026”, listed at 4:01 PM ET, after the close; quote from "
-               "Syndax's Q3 release of November 2, 2026"),
-         tail=(" The Q3 release adds: “The safety and tolerability profile observed in MAXPIRe was consistent with "
-               "previous clinical studies of axatilimab, with no new safety signals identified.”"),
-         oc=("Did not meet primary endpoint", "primary endpoint not met"), after=True),
     dict(id="readout_amgn_2026-11-03-chronicj", t="AMGN", company="Amgen Inc.", d="2026-11-03",
          name="teprotumumab (TEPEZZA) Phase 3 Chronic-J results (chronic thyroid eye disease, Japan)",
          ta="Ophthalmology", program="teprotumumab (TEPEZZA)", trial="Chronic-J (Phase 3, Japan)",

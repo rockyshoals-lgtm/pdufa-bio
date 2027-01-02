@@ -65135,41 +65135,6 @@ export default [
   "oc": "Did not achieve primary endpoint (company's words)"
  },
  {
-  "id": "readout_sndx_2026-10-12-maxpire",
-  "t": "SNDX",
-  "company": "Syndax Pharmaceuticals, Inc.",
-  "d": "2026-10-12",
-  "dp": "day",
-  "name": "axatilimab Phase 2 MAXPIRe topline (idiopathic pulmonary fibrosis)",
-  "type": "Readout",
-  "ta": "Respiratory",
-  "cap": "",
-  "st": "Reported",
-  "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm",
-  "ua": "2027-01-02T11:30:00Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Idiopathic pulmonary fibrosis (IPF)",
-   "market_cap_usd": null,
-   "program": "axatilimab",
-   "trial": "MAXPIRe (Phase 2)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm",
-   "source": "company release (SEC filing, 8-K exhibit 99.1, Q3 2026 results)",
-   "readout_described": "topline / primary endpoint results",
-   "review": "Syndax Pharmaceuticals, Inc. reported this readout on 2026-10-12: \u201cSyndax Announces Topline Results from MAXPIRe Phase 2 Trial of Axatilimab in Idiopathic Pulmonary Fibrosis\u201d (GlobeNewswire release, \u201cNEW YORK, Oct. 12, 2026\u201d, listed at 4:01 PM ET, after the close; quote from Syndax's Q3 release of November 2, 2026). Per the company, \u201cIn October 2026, the Company announced that the MAXPIRe Phase 2 trial of axatilimab in idiopathic pulmonary fibrosis (IPF) did not meet its primary endpoint.\u201d The Q3 release adds: \u201cThe safety and tolerability profile observed in MAXPIRe was consistent with previous clinical studies of axatilimab, with no new safety signals identified.\u201d",
-   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm",
-   "date_history": [
-    {
-     "date": "2026-10-12",
-     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-10-12"
-    }
-   ],
-   "ta_basis": "indication named in company source: Idiopathic pulmonary fibrosis (IPF)",
-   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026); source re-opened by a red-team pass: headline, quote, trial name and phase checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner or sponsor row for the trial."
-  },
-  "oc": "Did not meet primary endpoint"
- },
- {
   "id": "readout_amgn_2026-11-03-chronicj",
   "t": "AMGN",
   "company": "Amgen Inc.",

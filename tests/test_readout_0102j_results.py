@@ -1,16 +1,14 @@
 """Guard (2027-01-02 ET): Phase 2 and Phase 3 results that US-listed companies announced from Oct 1 to Dec 31, 2026
-(apply_0102j_results.py): four rows the site never listed (ACRS ADMIRATION, SNDX MAXPIRe, AMGN Chronic-J, RCUS
+(apply_0102j_results.py): three rows the site never listed (ACRS ADMIRATION, AMGN Chronic-J, RCUS
 PRISM-1) and the ZURA TibuSHIELD row, moved from its passed registry window to Reported on Zura's release day. Each
 stays Reported on its release day with the company's SEC exhibit as its source, keeps its outcome words, has its
-entry in readout_reported_manual.json (SNDX marked after the close), and no trial appears twice."""
+entry in readout_reported_manual.json, and no trial appears twice."""
 import json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOST = "https://www.sec.gov/Archives/edgar/data/"
 EXPECT = {  # id -> (reported day, ticker, outcome words, manual outcome, after close, trial word for the twin check)
     "readout_acrs_2026-11-16-admiration": ("2026-11-16", "ACRS", "Did not achieve primary endpoint (company's words)",
                                            "primary endpoint not met", False, "admiration"),
-    "readout_sndx_2026-10-12-maxpire": ("2026-10-12", "SNDX", "Did not meet primary endpoint",
-                                        "primary endpoint not met", True, "maxpire"),
     "readout_amgn_2026-11-03-chronicj": ("2026-11-03", "AMGN", "Met both primary endpoints", "positive", False,
                                          "chronic-j"),
     "readout_rcus_2026-11-23-prism1": ("2026-11-23", "RCUS",

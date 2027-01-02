@@ -3302,20 +3302,6 @@
    "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
   },
   {
-   "id": "readout_sndx_2026-10-12-maxpire",
-   "t": "SNDX",
-   "drug": "axatilimab",
-   "reported_date": "2026-10-12",
-   "outcome": "primary endpoint not met",
-   "summary": "Syndax Pharmaceuticals, Inc. reported this readout on 2026-10-12: “Syndax Announces Topline Results from MAXPIRe Phase 2 Trial of Axatilimab in Idiopathic Pulmonary Fibrosis” (GlobeNewswire release, “NEW YORK, Oct. 12, 2026”, listed at 4:01 PM ET, after the close; quote from Syndax's Q3 release of November 2, 2026). Per the company, “In October 2026, the Company announced that the MAXPIRe Phase 2 trial of axatilimab in idiopathic pulmonary fibrosis (IPF) did not meet its primary endpoint.” The Q3 release adds: “The safety and tolerability profile observed in MAXPIRe was consistent with previous clinical studies of axatilimab, with no new safety signals identified.”",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm",
-   "guided_window": "",
-   "trial": "MAXPIRe (Phase 2)",
-   "indication": "Idiopathic pulmonary fibrosis (IPF)",
-   "released_after_close": true,
-   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
-  },
-  {
    "id": "readout_amgn_2026-11-03-chronicj",
    "t": "AMGN",
    "drug": "teprotumumab (TEPEZZA)",
