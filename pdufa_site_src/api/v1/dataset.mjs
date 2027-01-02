@@ -59657,5 +59657,740 @@ export default [
     "note": "same trial listed under Biogen (partner) from Biogen's own release"
    }
   }
+ },
+ {
+  "id": "readout_gsk_2027-12-31-ozureprubart",
+  "t": "GSK",
+  "company": "GSK plc",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "ozureprubart Phase IIb prestIgE monotherapy data (food allergy)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-rapt-therapeutics/",
+  "ua": "2027-01-02T07:20:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "IgE-mediated food allergy (prophylactic protection against food allergens)",
+   "market_cap_usd": null,
+   "program": "ozureprubart (RPT904)",
+   "trial": "prestIgE (Phase IIb, NCT07220811)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "press release (completion of RAPT Therapeutics acquisition)",
+   "guided_filed": "2026-03-03",
+   "guidance_text": "Data from the phase IIb trial (prestIgE) assessing use of ozureprubart as monotherapy is expected in 2027",
+   "source_url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-rapt-therapeutics/",
+   "source": "company guidance (company release)",
+   "readout_described": "phase IIb data (monotherapy)",
+   "date_quote": "Data from the phase IIb trial (prestIgE) assessing use of ozureprubart as monotherapy is expected in 2027",
+   "red_team": "2027-01-02: found by an OMW sweep (deals-tracker leads and EDGAR full-text search, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement. GSK's release (\u201cIssued: London, UK\u201d, 3 March 2026) says ozureprubart is \u201ccurrently in phase IIb clinical development for prophylactic protection against food allergens\u201d and that phase III trials are to follow. EDGAR full-text search for ozureprubart, Jun 1, 2026 to Jan 4, 2027: GSK's Q2 2026 (6-K Jul 28) and Q3 2026 (6-K Oct 28) results releases name the programme (RAPT acquisition) with no other timing. ClinicalTrials.gov NCT07220811 (read 2027-01-02): Phase 2b RPT904 monotherapy in IgE-mediated food allergy, Active, not recruiting, sponsor RAPT Therapeutics (a member of the GSK plc group), enrollment 110, primary completion 2027-03-16 (estimated).",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (press release (completion of RAPT Therapeutics acquisition) 2026-03-03)"
+    }
+   ],
+   "ta_basis": "indication named in company source: IgE-mediated food allergy (prophylactic protection against food allergens)",
+   "listing": "NYSE: GSK (ADS); London Stock Exchange: GSK",
+   "registry_context": {
+    "nct": "NCT07220811",
+    "phase": "PHASE2",
+    "sponsor": "RAPT Therapeutics, Inc., a member of the GSK plc group of companies",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "pcd": "2027-03-16",
+    "checked": "2027-01-02",
+    "note": "context only; the row's window is the company's statement"
+   }
+  }
+ },
+ {
+  "id": "readout_ipsey_2027-12-31-navtemadlin",
+  "t": "IPSEY",
+  "company": "Ipsen",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "navtemadlin Phase III POIESIS top-line data (myelofibrosis)",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.ipsen.com/?p=107294",
+  "ua": "2027-01-02T07:20:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "myelofibrosis (add-on to ruxolitinib)",
+   "market_cap_usd": null,
+   "program": "navtemadlin (MDM2 inhibitor)",
+   "trial": "POIESIS (Phase III, NCT06479135)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "press release (agreement to acquire Kartos Therapeutics)",
+   "guided_filed": "2026-06-29",
+   "guidance_text": "Top-line data from the ongoing Phase III registrational trial POIESIS is expected in 2027",
+   "source_url": "https://www.ipsen.com/?p=107294",
+   "source": "company guidance (company release)",
+   "readout_described": "top-line data",
+   "date_quote": "Top-line data from the ongoing Phase III registrational trial POIESIS is expected in 2027",
+   "red_team": "2027-01-02: found by an OMW sweep (deals-tracker leads and EDGAR full-text search, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement. Ipsen's release of 29 June 2026 describes POIESIS as a global Phase III trial \u201cdesigned to enroll >600 patients\u201d of add-on navtemadlin with ruxolitinib; the Kartos acquisition closed Aug 21, 2026 (acquisitions.json). Ipsen's nine-month 2026 sales release (Paris, 22 October 2026) repeats the timing: \u201cWe also look forward to the Phase III readout of navtemadlin in myelofibrosis next year.\u201d Ipsen files no SEC reports (Level I ADR); the site already lists IPSEY for Ipsen decisions and earnings. ClinicalTrials.gov NCT06479135 (read 2027-01-02): Phase 3, Active, not recruiting, sponsor Kartos Therapeutics (an Ipsen company), enrollment 748, primary completion 2027-09-10 (estimated).",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (press release (agreement to acquire Kartos Therapeutics) 2026-06-29)"
+    }
+   ],
+   "ta_basis": "indication named in company source: myelofibrosis (add-on to ruxolitinib)",
+   "listing": "Euronext Paris: IPN; ADR: IPSEY, a sponsored Level I ADR traded over the counter (Ipsen release, June 29, 2026: \u201cIpsen (Euronext: IPN; ADR: IPSEY)\u201d)",
+   "registry_context": {
+    "nct": "NCT06479135",
+    "phase": "PHASE3",
+    "sponsor": "Kartos Therapeutics, Inc., an Ipsen company",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "pcd": "2027-09-10",
+    "checked": "2027-01-02",
+    "note": "context only; the row's window is the company's statement"
+   }
+  }
+ },
+ {
+  "id": "readout_lsta_2027-12-31-tydal",
+  "t": "LSTA",
+  "company": "LISATA THERAPEUTICS, INC.",
+  "d": "2027-12-31",
+  "dp": "quarter",
+  "name": "MAR001 Phase 2b TYDAL-TIMI 78 Part B topline (severe hypertriglyceridemia)",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm",
+  "ua": "2027-01-02T07:20:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "severe hypertriglyceridemia (sHTG)",
+   "market_cap_usd": null,
+   "program": "MAR001 (MAR001/005)",
+   "trial": "TYDAL-TIMI 78 Part B (Phase 2b)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q4",
+   "guided_label": "Q4 2027",
+   "guided_form": "8-K exhibit 99.1 (company presentation, December 2026)",
+   "guided_filed": "2026-12-07",
+   "guidance_text": "Next: TYDAL-TIMI 78 Part B topline data Q4 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "Part B topline data",
+   "date_quote": "Next: TYDAL-TIMI 78 Part B topline data Q4 2027",
+   "red_team": "2027-01-02: found by an OMW sweep (deals-tracker leads and EDGAR full-text search, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement. The presentation (Marea Therapeutics, a Lisata company; December 2026) lists \u201cQ4 2027 Phase 2b TYDAL Part B (sHTG) topline data\u201d and describes Part B as about 100 patients with triglycerides of 500 mg/dL or more randomized to MAR001 vs placebo, \u201ctopline Q4 2027\u201d. Lisata's release of September 17, 2026 (8-K exhibit 99.1, acquisition of Marea) said of the MAR001/005 Phase 2b and the MAR002 Phase 2: \u201cBoth studies are expected to report topline data in the fourth quarter of 2027.\u201d The MAR002 Phase 2 is already listed (readout_lsta_2027-12-31); this is the second study. Lisata trades on Nasdaq as LSTA (1-for-15 reverse split effective November 23, 2026, same symbol, 8-K exhibit 99.1 Nov 19, 2026).",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (company presentation, December 2026) 2026-12-07)"
+    }
+   ],
+   "ta_basis": "indication named in company source: severe hypertriglyceridemia (sHTG)",
+   "listing": "Nasdaq: LSTA (Lisata 8-K exhibit 99.1, September 17, 2026: \u201cLisata Therapeutics, Inc. (Nasdaq: LSTA)\u201d)"
+  }
+ },
+ {
+  "id": "readout_tars_2028-12-31-comfort",
+  "t": "TARS",
+  "company": "Tarsus Pharmaceuticals, Inc.",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "IRX-101 Phase 3 Comfort topline results (ocular antiseptic, intravitreal injections)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+  "ua": "2027-01-02T07:20:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "antisepsis for patients receiving intravitreal injections",
+   "market_cap_usd": null,
+   "program": "IRX-101",
+   "trial": "Comfort (Phase 3, planned start 1H 2027)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-03",
+   "guidance_text": "IRX-101: Plan to initiate the Phase 3 Comfort study evaluating an investigational ocular antiseptic for patients receiving intravitreal injections in the first half of 2027, with topline results expected in 2028.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "IRX-101: Plan to initiate the Phase 3 Comfort study evaluating an investigational ocular antiseptic for patients receiving intravitreal injections in the first half of 2027, with topline results expected in 2028.",
+   "red_team": "2027-01-02: found by an OMW sweep (deals-tracker leads and EDGAR full-text search, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement. The release (\u201cIRVINE, Calif., November 3, 2026\u201d) plans to start the study in the first half of 2027; IRX-101 came with Tarsus's iRenix Medical acquisition (closed Jul 6, 2026, acquisitions.json). EDGAR full-text search for IRX-101, Nov 4, 2026 to Jan 4, 2027: no hits, so no newer timing.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-03)"
+    }
+   ],
+   "ta_basis": "indication named in company source: antisepsis for patients receiving intravitreal injections",
+   "listing": "Nasdaq: TARS (Tarsus 8-K exhibit 99.1, November 3, 2026: \u201cNASDAQ: TARS\u201d)"
+  }
+ },
+ {
+  "id": "readout_ifrx_2028-12-31-izicopan-aav",
+  "t": "IFRX",
+  "company": "InflaRx N.V.",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "izicopan Phase 2 AAV trials first data readout",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1708688/000114036126041828/ef20054802_ex99-1.htm",
+  "ua": "2027-01-02T07:20:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "ANCA-associated vasculitis (AAV)",
+   "market_cap_usd": null,
+   "program": "izicopan",
+   "trial": "two Phase 2 trials in AAV (planned start 2027)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "6-K exhibit 99.1 (Capital Markets Day release)",
+   "guided_filed": "2026-11-03",
+   "guidance_text": "InflaRx intends to begin two Phase 2 trials in 2027, with first data readout anticipated in 2028",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1708688/000114036126041828/ef20054802_ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "first data readout",
+   "date_quote": "InflaRx intends to begin two Phase 2 trials in 2027, with first data readout anticipated in 2028",
+   "red_team": "2027-01-02: found by an OMW sweep (deals-tracker leads and EDGAR full-text search, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement. The release (\u201cJena, Germany, November 3, 2026\u201d; headline \u201cInflaRx Highlights Izicopan Development Path and Commercial Opportunity in ANCA-Associated Vasculitis at Capital Markets Day\u201d) also describes an open-label two-stage Phase 2 in newly diagnosed or relapsing AAV testing glucocorticoid replacement: \u201cFirst data from this open-label study are expected in 2028.\u201d The trials start in 2027. Not included: the investigator-initiated aHUS pilot (2H 2027), the IgAN pilot (2028) and the China PK bridging study (1H 2027), none Phase 2/3; and BDB-001's Phase 3 in China (\u201cdata anticipated in 2H 2028\u201d), which Staidson runs. EDGAR full-text search: no InflaRx filing Nov 15, 2026 to Jan 4, 2027, and no Form 25.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K exhibit 99.1 (Capital Markets Day release) 2026-11-03)"
+    }
+   ],
+   "ta_basis": "indication named in company source: ANCA-associated vasculitis (AAV)",
+   "listing": "Nasdaq: IFRX (InflaRx 6-K exhibit 99.1, November 3, 2026)"
+  }
+ },
+ {
+  "id": "readout_opth_2028-12-31-opti101",
+  "t": "OPTH",
+  "company": "Optimi Health Corp.",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "OPTI-101 Phase 2b topline data (major depressive disorder)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/2027329/000117184326007543/exh_991.htm",
+  "ua": "2027-01-02T07:20:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "severe major depressive disorder",
+   "market_cap_usd": null,
+   "program": "OPTI-101 (naturally derived psilocybin)",
+   "trial": "OPTI-101 Phase 2b (about 200 adults, planned start Q1 2027)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "6-K exhibit 99.1",
+   "guided_filed": "2026-11-18",
+   "guidance_text": "Enrollment and dosing are expected to begin in Q1 2027, with topline data expected in 2028.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2027329/000117184326007543/exh_991.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Enrollment and dosing are expected to begin in Q1 2027, with topline data expected in 2028.",
+   "red_team": "2027-01-02: found by an OMW sweep (deals-tracker leads and EDGAR full-text search, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement. The release (\u201cVANCOUVER, British Columbia, Nov. 18, 2026\u201d) sets out the OPTI-101 Phase 2b in about 200 adults with severe MDD and says the amended protocol is still under Health Canada review (no US IND yet). Optimi's annual information form (6-K exhibit 99.3, December 29, 2026) repeats \u201cwith dosing expected to begin in the first quarter of 2027 and topline data expected in 2028\u201d and lists Nasdaq: OPTH, with December 29, 2026 expected to be its last day of trading on the CSE.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K exhibit 99.1 2026-11-18)"
+    }
+   ],
+   "ta_basis": "indication named in company source: severe major depressive disorder",
+   "listing": "Nasdaq: OPTH (Optimi 6-K exhibit 99.1, Nov. 18, 2026: \u201cNasdaq: OPTH\u201d)"
+  }
+ },
+ {
+  "id": "readout_alks_2026-12-16-vibrance3",
+  "t": "ALKS",
+  "company": "Alkermes plc",
+  "d": "2026-12-16",
+  "dp": "day",
+  "name": "alixorexton Phase 2 Vibrance-3 topline (idiopathic hypersomnia)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Idiopathic hypersomnia",
+   "market_cap_usd": null,
+   "program": "alixorexton",
+   "trial": "Vibrance-3 (Phase 2, NCT06843590)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Alkermes plc reported this readout on 2026-12-16: \u201cAlkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia\u201d (Alkermes release, \u201cDUBLIN, Dec. 16, 2026\u201d, no time printed; furnished on Form 8-K). Per the company, \u201cIn Vibrance-3, alixorexton met the primary and secondary endpoints tested\u201d.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1520262/000119312526498464/alks-ex99_1.htm",
+   "accession": "0001193125-26-498464",
+   "date_history": [
+    {
+     "date": "2026-12-16",
+     "note": "created 2027-01-02 from the company's own release of 2026-12-16 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Idiopathic hypersomnia",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (8-K exhibit 99.1, accession 0001193125-26-498464) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT06843590"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_bntx_2026-10-13-aheadmerit",
+  "t": "BNTX",
+  "company": "BioNTech SE",
+  "d": "2026-10-13",
+  "dp": "day",
+  "name": "BNT113 + pembrolizumab Phase 2/3 AHEAD-MERIT first dual primary endpoint (PFS) (HPV16-positive head and neck cancer)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000067/a991261013_bntxbnt113xprim.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "First-line unresectable recurrent or metastatic HPV16-positive head and neck squamous cell carcinoma expressing PD-L1",
+   "market_cap_usd": null,
+   "program": "BNT113 + pembrolizumab",
+   "trial": "AHEAD-MERIT (Phase 2/3, NCT04534205)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000067/a991261013_bntxbnt113xprim.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "BioNTech SE reported this readout on 2026-10-13: \u201cBioNTech Provides Update on Phase 2/3 Clinical Trial for mRNA Cancer Immunotherapy Candidate BNT113 in Metastatic HPV16-positive Head and Neck Cancer\u201d (BioNTech release, \u201cMAINZ, Germany, October 13, 2026\u201d, no time printed; furnished on Form 6-K). Per the company, \u201cAHEAD-MERIT Phase 2/3 clinical trial did not meet its first dual primary endpoint of progression-free survival\u201d. The release says the Phase 3 part has dual primary endpoints, progression-free survival and overall survival.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000067/a991261013_bntxbnt113xprim.htm",
+   "accession": "0001776985-26-000067",
+   "date_history": [
+    {
+     "date": "2026-10-13",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-13 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: First-line unresectable recurrent or metastatic HPV16-positive head and neck squamous cell carcinoma expressing PD-L1",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K exhibit 99.1, accession 0001776985-26-000067) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT04534205"
+  },
+  "oc": "Did not meet first dual primary endpoint (progression-free survival)"
+ },
+ {
+  "id": "readout_bntx_2026-10-26-dynastybreast02",
+  "t": "BNTX",
+  "company": "BioNTech SE",
+  "d": "2026-10-26",
+  "dp": "day",
+  "name": "trastuzumab pamirtecan (BNT323/DB-1303) Phase 3 DYNASTY-Breast02 topline (HR+/HER2-low breast cancer)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000074/a991261025_bntxdbxtpamxtop.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "HR+/HER2-low metastatic breast cancer after endocrine therapy, chemotherapy-naive",
+   "market_cap_usd": null,
+   "program": "trastuzumab pamirtecan (BNT323/DB-1303), with DualityBio",
+   "trial": "DYNASTY-Breast02 (Phase 3, NCT06018337)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000074/a991261025_bntxdbxtpamxtop.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "BioNTech SE reported this readout on 2026-10-26: \u201cBioNTech and DualityBio Announce Topline Results of the DYNASTY-Breast02 Global Phase 3 Clinical Trial Evaluating Trastuzumab Pamirtecan in HR+/HER2-low Metastatic Breast Cancer\u201d (BioNTech and DualityBio release, \u201cMAINZ, Germany and SHANGHAI, China, October 26, 2026\u201d, no time printed; furnished on Form 6-K). Per the company, the trial \u201cmet its primary endpoint demonstrating a statistically significant, yet modest improvement in progression-free survival\u201d.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000074/a991261025_bntxdbxtpamxtop.htm",
+   "accession": "0001776985-26-000074",
+   "date_history": [
+    {
+     "date": "2026-10-26",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-26 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: HR+/HER2-low metastatic breast cancer after endocrine therapy, chemotherapy-naive",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K exhibit 99.1, accession 0001776985-26-000074) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT06018337"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_mane_2026-10-19-study304",
+  "t": "MANE",
+  "company": "Veradermics, Inc",
+  "d": "2026-10-19",
+  "dp": "day",
+  "name": "VDPHL01 Phase 3 Study '304' Part A topline (male pattern hair loss)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/exhibit991datarelease101926.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Male pattern hair loss",
+   "market_cap_usd": null,
+   "program": "VDPHL01 (extended-release oral minoxidil)",
+   "trial": "Study '304' (Phase 3, NCT06972264), Part A",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/exhibit991datarelease101926.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Veradermics, Inc reported this readout on 2026-10-19: \u201cVeradermics\u2019 Oral VDPHL01 Achieved Early, Consistent, and Robust Hair Growth in Positive Phase 3 \u2018304\u2019 Clinical Trial in Male Pattern Hair Loss\u201d (Veradermics release, Business Wire, Oct. 19, 2026, no time printed; furnished on Form 8-K). Per the company, \u201cThe trial met all primary and secondary endpoints with high statistical significance\u201d.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000036/exhibit991datarelease101926.htm",
+   "accession": "0001827635-26-000036",
+   "date_history": [
+    {
+     "date": "2026-10-19",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-19 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Male pattern hair loss",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (8-K exhibit 99.1, accession 0001827635-26-000036) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT06972264"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_iron_2026-10-19-apollo",
+  "t": "IRON",
+  "company": "Disc Medicine, Inc.",
+  "d": "2026-10-19",
+  "dp": "day",
+  "name": "bitopertin pivotal Phase 3 APOLLO topline (erythropoietic protoporphyria)",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/d156263dex991.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Erythropoietic protoporphyria (EPP), including X-linked protoporphyria, ages 12 and older",
+   "market_cap_usd": null,
+   "program": "bitopertin",
+   "trial": "APOLLO (pivotal Phase 3)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/d156263dex991.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Disc Medicine, Inc. reported this readout on 2026-10-19: \u201cDisc Medicine Announces Success on All Primary and Secondary Endpoints in the Pivotal Phase 3 APOLLO Trial of Bitopertin in Adults and Adolescents with Erythropoietic Protoporphyria (EPP)\u201d (Disc Medicine release, \u201cWATERTOWN, Mass., October 19, 2026\u201d, no time printed; furnished on Form 8-K). Per the company, \u201cThe trial met all its primary and secondary endpoints.\u201d",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1816736/000119312526424649/d156263dex991.htm",
+   "accession": "0001193125-26-424649",
+   "date_history": [
+    {
+     "date": "2026-10-19",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-19 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Erythropoietic protoporphyria (EPP), including X-linked protoporphyria, ages 12 and older",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (8-K exhibit 99.1, accession 0001193125-26-424649) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json)."
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_guts_2026-10-16-remain1",
+  "t": "GUTS",
+  "company": "Fractyl Health, Inc.",
+  "d": "2026-10-16",
+  "dp": "day",
+  "name": "Revita REMAIN-1 Pivotal Cohort six-month co-primary endpoint (weight maintenance after GLP-1)",
+  "type": "Readout",
+  "ta": "Metabolic",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1572616/000119312526423377/guts-ex99_1.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Weight maintenance in adults with obesity after discontinuing GLP-1 therapy",
+   "market_cap_usd": null,
+   "program": "Revita (Revita DMR System)",
+   "trial": "REMAIN-1 Pivotal Cohort (N=308)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1572616/000119312526423377/guts-ex99_1.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Fractyl Health, Inc. reported this readout on 2026-10-16: \u201cFractyl Health's Revita Meets Six-Month Co-Primary Endpoint in Ongoing REMAIN-1 Pivotal Study, With Highly Statistically Significant Reduction in Weight Regain After GLP-1 Discontinuation\u201d (Fractyl Health release, GLOBE NEWSWIRE, October 16, 2026, no time printed; furnished on Form 8-K). Per the company, \u201cREMAIN-1 met its pre-specified six-month co-primary endpoint of weight loss retention\u201d. The second co-primary endpoint is assessed at 12 months (the site's row for the 12-month topline stays open).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1572616/000119312526423377/guts-ex99_1.htm",
+   "accession": "0001193125-26-423377",
+   "date_history": [
+    {
+     "date": "2026-10-16",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-16 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Weight maintenance in adults with obesity after discontinuing GLP-1 therapy",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (8-K exhibit 99.1, accession 0001193125-26-423377) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json)."
+  },
+  "oc": "Met six-month co-primary endpoint"
+ },
+ {
+  "id": "readout_argx_2026-10-08-fb102",
+  "t": "ARGX",
+  "company": "argenx SE",
+  "d": "2026-10-08",
+  "dp": "day",
+  "name": "FB102 Phase 2 FB102-301 topline (celiac disease)",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926114491/tm2627263d1_ex99-1.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Celiac disease",
+   "market_cap_usd": null,
+   "program": "FB102",
+   "trial": "FB102-301 (Phase 2, NCT06982963)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926114491/tm2627263d1_ex99-1.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "argenx SE reported this readout on 2026-10-08: \u201cargenx Announces Positive Topline Results from Phase 2 Study of FB102 in Celiac Disease\u201d (argenx release, October 8, 2026, 7:00 AM CET as printed (before the US open); furnished on Form 6-K). Per the company, \u201cStudy met primary endpoint of change from baseline in the ratio of Vh:Cd (p=0.0176)\u201d.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1697862/000110465926114491/tm2627263d1_ex99-1.htm",
+   "accession": "0001104659-26-114491",
+   "date_history": [
+    {
+     "date": "2026-10-08",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-08 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Celiac disease",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K exhibit 99.1, accession 0001104659-26-114491) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT06982963"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_tlsa_2026-11-02-informms",
+  "t": "TLSA",
+  "company": "Tiziana Life Sciences, Ltd.",
+  "d": "2026-11-02",
+  "dp": "day",
+  "name": "intranasal foralumab Phase 2a INFORM-MS topline (non-active secondary progressive MS)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026114650/ea031046501ex99-1.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Non-active secondary progressive multiple sclerosis",
+   "market_cap_usd": null,
+   "program": "intranasal foralumab",
+   "trial": "INFORM-MS (Phase 2a)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026114650/ea031046501ex99-1.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Tiziana Life Sciences, Ltd. reported this readout on 2026-11-02: \u201cTiziana Announces Positive Topline Results from Phase 2a INFORM-MS Trial of Intranasal Foralumab in Non-Active Secondary Progressive Multiple Sclerosis\u201d (Tiziana release, \u201cBOSTON, MA, November 2, 2026\u201d, no time printed; furnished on Form 6-K). Per the company, \u201cThe randomized, double-blind, placebo-controlled trial met its dual primary endpoints.\u201d The release also says: \u201cThe trial met its neuroinflammation endpoint (measured by TSPO-PET) in patients treated with 50 ug nasal foralumab.\u201d It reports no statistically significant PET difference in the 100 ug arm.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026114650/ea031046501ex99-1.htm",
+   "accession": "0001213900-26-114650",
+   "date_history": [
+    {
+     "date": "2026-11-02",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-02 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Non-active secondary progressive multiple sclerosis",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K exhibit 99.1, accession 0001213900-26-114650) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json)."
+  },
+  "oc": "Met dual primary endpoints"
+ },
+ {
+  "id": "readout_gmab_2026-10-23-rainfol02",
+  "t": "GMAB",
+  "company": "Genmab A/S",
+  "d": "2026-10-23",
+  "dp": "day",
+  "name": "rinatabart sesutecan (Rina-S) Phase 3 RAINFOL-02 topline (platinum-resistant ovarian cancer)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Platinum-resistant ovarian cancer",
+   "market_cap_usd": null,
+   "program": "rinatabart sesutecan (Rina-S, GEN1184)",
+   "trial": "RAINFOL-02 (Phase 3, NCT06619236)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Genmab A/S reported this readout on 2026-10-23: \u201cGenmab Announces Rinatabart Sesutecan (Rina-S\u00ae) Demonstrates Statistically Significant Improvement in Progression-Free Survival and Overall Survival in Patients with Platinum-Resistant Ovarian Cancer\u201d (Genmab release, \u201cCOPENHAGEN, Denmark; October 23, 2026\u201d, no time printed; furnished on Form 6-K). Per the company, \u201cPhase 3 RAINFOL\u2122-02 trial met its primary endpoint of progression-free survival (PFS)\u201d.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000138/gmab_20261023xex99d1.htm",
+   "accession": "0001434265-26-000138",
+   "date_history": [
+    {
+     "date": "2026-10-23",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-23 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Platinum-resistant ovarian cancer",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K exhibit 99.1, accession 0001434265-26-000138) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT06619236"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_gsk_2026-11-25-ocean",
+  "t": "GSK",
+  "company": "GSK plc",
+  "d": "2026-11-25",
+  "dp": "day",
+  "name": "depemokimab (Exdensur) phase III OCEAN vs mepolizumab (EGPA)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010109/a6084e.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsing or refractory eosinophilic granulomatosis with polyangiitis (EGPA)",
+   "market_cap_usd": null,
+   "program": "depemokimab (Exdensur)",
+   "trial": "OCEAN (phase III, NCT05263934)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010109/a6084e.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "GSK plc reported this readout on 2026-11-25: \u201cGSK announces positive phase III results for Exdensur (depemokimab) in eosinophilic granulomatosis with polyangiitis (EGPA)\u201d (GSK release, \u201cIssued: 25 November 2026, London UK\u201d, no time printed; furnished on Form 6-K). Per the company, \u201cPrimary endpoint met, with twice-yearly depemokimab demonstrating comparable efficacy and safety to monthly mepolizumab\u201d.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426010109/a6084e.htm",
+   "accession": "0001654954-26-010109",
+   "date_history": [
+    {
+     "date": "2026-11-25",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-25 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Relapsing or refractory eosinophilic granulomatosis with polyangiitis (EGPA)",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K, accession 0001654954-26-010109) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT05263934"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_gsk_2026-10-26-artemis011",
+  "t": "GSK",
+  "company": "GSK plc",
+  "d": "2026-10-26",
+  "dp": "day",
+  "name": "risvutatug rezetecan (Ris-Rez) phase III ARTEMIS-011 in China (relapsed osteosarcoma)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009141/a4463a.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed or progressed osteosarcoma after at least two prior lines of therapy (China)",
+   "market_cap_usd": null,
+   "program": "risvutatug rezetecan (Ris-Rez), with Hansoh Pharma",
+   "trial": "ARTEMIS-011 (pivotal phase III, China)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009141/a4463a.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "GSK plc reported this readout on 2026-10-26: \u201cRis-Rez reduced risk of disease progression or death by 67% versus chemotherapy in patients with relapsed osteosarcoma in China\u201d (GSK release, \u201cIssued: 26 October 2026, London UK\u201d, no time printed; furnished on Form 6-K). Per the company, \u201cThe trial met its primary endpoint, demonstrating a statistically significant and clinically meaningful improvement\u201d. The trial was conducted by Hansoh Pharma in China; GSK holds rights outside mainland China, Hong Kong, Macau and Taiwan.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009141/a4463a.htm",
+   "accession": "0001654954-26-009141",
+   "date_history": [
+    {
+     "date": "2026-10-26",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-26 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Relapsed or progressed osteosarcoma after at least two prior lines of therapy (China)",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K, accession 0001654954-26-009141) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json)."
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_valn_2026-11-09-s4v03",
+  "t": "VALN",
+  "company": "Valneva SE",
+  "d": "2026-11-09",
+  "dp": "day",
+  "name": "S4V2 Shigella vaccine Phase 2 S4V03 controlled human infection trial",
+  "type": "Readout",
+  "ta": "Infectious",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026073616/a2026_11x09xs4v2xinfant-ch.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Shigellosis (S. sonnei challenge)",
+   "market_cap_usd": null,
+   "program": "S4V2 (tetravalent Shigella bioconjugate vaccine)",
+   "trial": "S4V03 (Phase 2 CHIM, NCT06615375)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026073616/a2026_11x09xs4v2xinfant-ch.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Valneva SE reported this readout on 2026-11-09: \u201cValneva Announces Positive Phase 2 Results for Tetravalent Shigella Vaccine Candidate S4V2\u201d (Valneva release, \u201cLyon (France), November 9, 2026\u201d, no time printed; furnished on Form 6-K on Nov 13). Per the company, \u201cThe trial met its primary endpoint with a statistically significant reduction in the incidence of shigellosis\u201d. The release says LimmaTech sponsored the trial.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026073616/a2026_11x09xs4v2xinfant-ch.htm",
+   "accession": "0001628280-26-073616",
+   "date_history": [
+    {
+     "date": "2026-11-09",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-09 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Shigellosis (S. sonnei challenge)",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K exhibit 99.1 (filed 2026-11-13), accession 0001628280-26-073616) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT06615375"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_avbp_2026-10-06-furvent",
+  "t": "AVBP",
+  "company": "ArriVent BioPharma, Inc.",
+  "d": "2026-10-06",
+  "dp": "day",
+  "name": "firmonertinib pivotal Phase 3 FURVENT topline (EGFR exon 20 insertion NSCLC)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1868279/000110465926113898/tm2627092d1_ex99-1.htm",
+  "ua": "2027-01-02T09:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "First-line EGFR exon 20 insertion mutant non-small cell lung cancer",
+   "market_cap_usd": null,
+   "program": "firmonertinib",
+   "trial": "FURVENT (pivotal Phase 3, NCT05607550)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1868279/000110465926113898/tm2627092d1_ex99-1.htm",
+   "source": "company release (SEC filing)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "ArriVent BioPharma, Inc. reported this readout on 2026-10-06: \u201cArriVent Announces Program Update from the Phase 3 FURVENT Trial of Firmonertinib in First-Line EGFR Exon 20 Insertion Mutant NSCLC\u201d (ArriVent release, GLOBE NEWSWIRE, October 6, 2026, no time printed; furnished on Form 8-K). Per the company, the trial \u201cdid not meet its primary endpoint of progression free survival (PFS) by blinded independent central review (BICR)\u201d.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1868279/000110465926113898/tm2627092d1_ex99-1.htm",
+   "accession": "0001104659-26-113898",
+   "date_history": [
+    {
+     "date": "2026-10-06",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-06 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: First-line EGFR exon 20 insertion mutant non-small cell lung cancer",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (8-K exhibit 99.1, accession 0001104659-26-113898) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
+   "nct_stated": "NCT05607550"
+  },
+  "oc": "Did not meet primary endpoint"
  }
 ];
