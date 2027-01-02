@@ -668,6 +668,15 @@ jobs:
         continue-on-error: true
         run: python build_earnings_pages.py || echo "::warning::/earnings not rebuilt this run"
 
+      # 2027-01-02 (upkeep red team of the 1096-1099 batch): a device row links its company's ticker hub only when that
+      # hub's page exists, and the hubs step below (Rebuild the ticker hubs) used to be the first to write a new one. A
+      # batch that gave a device company its first hub (TFX, OPK) left the year pages one link short of what
+      # tests/test_device_decisions.py rebuilds at the end, and the guard blocked the run. The hubs are written once here
+      # so every hub of this run exists when the device pages are built; the step below rewrites them as before.
+      - name: "Ticker hubs written early, so device rows can link a company's first hub"
+        continue-on-error: true
+        run: python build_ticker_hubs.py || echo "::warning::early ticker hubs not written"
+
       # 2026-11-26 (moat: device decisions). /devices/decisions and /devices/decisions/<YEAR> from _fda_devices.json:
       # PMA approvals, panel-track supplement approvals and De Novo grants since 2010 as openFDA lists them, each linked to its FDA
       # record; decision words only where the FDA defines the code. After the cache step, before the normalisers.
@@ -873,14 +882,6 @@ jobs:
       # it has to run after. test_ticker_hub_not_stale.py fails if this step goes missing.
       - name: Rebuild the ticker hubs (decided events must leave the upcoming lists)
         run: python build_ticker_hubs.py
-
-      # 2027-01-02 (upkeep red team of the 1096-1099 batch): a device row links its company's ticker hub only when the
-      # hub exists, and the device step above runs before the step that writes new hubs. A batch that gives a device
-      # company its first hub (TFX, OPK) then left the year pages one link short of the rows tests/test_device_decisions.py
-      # rebuilds at the end, and the guard blocked the run. Build the device pages again once the hubs exist.
-      - name: "Device decisions again, now that this run's new ticker hubs exist"
-        continue-on-error: true
-        run: python build_device_decisions.py || echo "::warning::/devices/decisions not rebuilt after the ticker hubs"
 
       # 2026-11-25 (red team): the /tickers A-Z index was built by hand in August and never in this
       # workflow, so it showed 26 goal dates that had passed as each company's next catalyst and listed

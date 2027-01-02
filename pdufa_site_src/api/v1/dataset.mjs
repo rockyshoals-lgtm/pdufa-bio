@@ -63661,7 +63661,7 @@ export default [
  {
   "id": "readout_lly_2026-10-19-shine2",
   "t": "LLY",
-  "company": "Eli Lilly and Company",
+  "company": "ELI LILLY & Co",
   "d": "2026-10-19",
   "dp": "day",
   "name": "mirikizumab (Omvoh) Phase 3 SHINE-2 one-year results (pediatric ulcerative colitis)",
@@ -63680,7 +63680,7 @@ export default [
    "source_url": "https://www.prnewswire.com/news-releases/lillys-omvoh-mirikizumab-mrkz-meets-primary-endpoint-of-clinical-remission-and-is-the-first-il-23p19-inhibitor-to-report-one-year-phase-3-results-in-pediatric-ulcerative-colitis-302911320.html",
    "source": "company release (company newsroom)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Eli Lilly and Company reported this readout on 2026-10-19: \u201cLilly's Omvoh (mirikizumab-mrkz) meets primary endpoint of clinical remission and is the first IL-23p19 inhibitor to report one-year Phase 3 results in pediatric ulcerative colitis\u201d (Lilly release, \u201cINDIANAPOLIS, Oct. 19, 2026 /PRNewswire/\u201d, 04:40 ET). Per the company, \u201cAmong responders, 50% achieved clinical remission at Week 52, meeting the study's primary endpoint.\u201d The release says the primary endpoint was judged against a pre-specified benchmark based on the adult placebo remission rate, and that the one-year results were presented at UEG Week 2026.",
+   "review": "ELI LILLY & Co reported this readout on 2026-10-19: \u201cLilly's Omvoh (mirikizumab-mrkz) meets primary endpoint of clinical remission and is the first IL-23p19 inhibitor to report one-year Phase 3 results in pediatric ulcerative colitis\u201d (Lilly release, \u201cINDIANAPOLIS, Oct. 19, 2026 /PRNewswire/\u201d, 04:40 ET). Per the company, \u201cAmong responders, 50% achieved clinical remission at Week 52, meeting the study's primary endpoint.\u201d The release says the primary endpoint was judged against a pre-specified benchmark based on the adult placebo remission rate, and that the one-year results were presented at UEG Week 2026.",
    "reported_source_url": "https://www.prnewswire.com/news-releases/lillys-omvoh-mirikizumab-mrkz-meets-primary-endpoint-of-clinical-remission-and-is-the-first-il-23p19-inhibitor-to-report-one-year-phase-3-results-in-pediatric-ulcerative-colitis-302911320.html",
    "date_history": [
     {
@@ -63696,7 +63696,7 @@ export default [
  {
   "id": "readout_lly_2026-10-28-transcendt2d2",
   "t": "LLY",
-  "company": "Eli Lilly and Company",
+  "company": "ELI LILLY & Co",
   "d": "2026-10-28",
   "dp": "day",
   "name": "retatrutide vs Ozempic 2 mg Phase 3 TRANSCEND-T2D-2 topline (type 2 diabetes)",
@@ -63715,7 +63715,7 @@ export default [
    "source_url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-delivered-greater-a1c-reduction-and-more-than-double-the-weight-loss-of-ozempics-highest-approved-dose-in-head-to-head-trial-302921328.html",
    "source": "company release (company newsroom)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Eli Lilly and Company reported this readout on 2026-10-28: \u201cLilly's retatrutide delivered greater A1C reduction and more than double the weight loss of Ozempic's highest approved dose in head-to-head trial\u201d (Lilly release, \u201cINDIANAPOLIS, Oct 28, 2026 /PRNewswire/\u201d, 06:45 ET). Per the company, \u201cAt 80 weeks, retatrutide met the primary and all key secondary endpoints\u201d.",
+   "review": "ELI LILLY & Co reported this readout on 2026-10-28: \u201cLilly's retatrutide delivered greater A1C reduction and more than double the weight loss of Ozempic's highest approved dose in head-to-head trial\u201d (Lilly release, \u201cINDIANAPOLIS, Oct 28, 2026 /PRNewswire/\u201d, 06:45 ET). Per the company, \u201cAt 80 weeks, retatrutide met the primary and all key secondary endpoints\u201d.",
    "reported_source_url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-delivered-greater-a1c-reduction-and-more-than-double-the-weight-loss-of-ozempics-highest-approved-dose-in-head-to-head-trial-302921328.html",
    "date_history": [
     {
@@ -63732,7 +63732,7 @@ export default [
  {
   "id": "readout_lly_2026-11-09-attainosa",
   "t": "LLY",
-  "company": "Eli Lilly and Company",
+  "company": "ELI LILLY & Co",
   "d": "2026-11-09",
   "dp": "day",
   "name": "orforglipron (Foundayo) Phase 3 ATTAIN-OSA results (obstructive sleep apnea)",
@@ -63751,7 +63751,7 @@ export default [
    "source_url": "https://www.prnewswire.com/news-releases/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-apnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-loss-302932877.html",
    "source": "company release (company newsroom)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Eli Lilly and Company reported this readout on 2026-11-09: \u201cLilly's Foundayo (orforglipron) significantly reduced obstructive sleep apnea severity, reinforcing its potential to improve health beyond weight loss\u201d (Lilly release, \u201cINDIANAPOLIS, Nov. 9, 2026 /PRNewswire/\u201d, 09:30 ET). Per the company, \u201cAt 52 weeks, Foundayo met the primary endpoint, significantly reducing the apnea-hypopnea index (AHI)\u201d. The release says the trial comprised two pivotal studies (without and with PAP therapy) and that the results were presented at the American Heart Association Scientific Sessions 2026 that day.",
+   "review": "ELI LILLY & Co reported this readout on 2026-11-09: \u201cLilly's Foundayo (orforglipron) significantly reduced obstructive sleep apnea severity, reinforcing its potential to improve health beyond weight loss\u201d (Lilly release, \u201cINDIANAPOLIS, Nov. 9, 2026 /PRNewswire/\u201d, 09:30 ET). Per the company, \u201cAt 52 weeks, Foundayo met the primary endpoint, significantly reducing the apnea-hypopnea index (AHI)\u201d. The release says the trial comprised two pivotal studies (without and with PAP therapy) and that the results were presented at the American Heart Association Scientific Sessions 2026 that day.",
    "reported_source_url": "https://www.prnewswire.com/news-releases/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-apnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-loss-302932877.html",
    "date_history": [
     {
@@ -63931,7 +63931,7 @@ export default [
    "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide",
    "source": "company release (company newsroom)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Johnson & Johnson reported this readout on 2026-11-07: \u201cJohnson & Johnson announces ICOTYDE\u00ae (icotrokinra) delivers significant improvement in psoriatic arthritis disease activity among biologic-naive patients with once-daily targeted oral peptide\u201d (Johnson & Johnson release, \u201cNew Brunswick, N.J. (November 7, 2026)\u201d, no time printed). Per the company, \u201cThe Phase 3 ICONIC-PsA 1 study met its primary endpoint\u201d. The release says the data were presented as a late-breaking poster at ACR Convergence 2026. Fierce Pharma (November 2026), reporting the trial data, says the 400 mg dose missed the primary endpoint (ACR20 at week 16, 52%, p=0.052) while the 200 mg dose met it (58% vs 41% on placebo); the trial's testing order needed both doses to be significant before the secondary endpoints could be tested formally: https://www.fiercepharma.com/pharma/jj-icotyde-pill-drives-biologic-efficacy-psoriatic-arthritis-despite-high-dose-miss",
+   "review": "Johnson & Johnson reported this readout on 2026-11-07: \u201cJohnson & Johnson announces ICOTYDE\u00ae (icotrokinra) delivers significant improvement in psoriatic arthritis disease activity among biologic-naive patients with once-daily targeted oral peptide\u201d (Johnson & Johnson release, \u201cNew Brunswick, N.J. (November 7, 2026)\u201d, no time printed). Per the company, \u201cThe Phase 3 ICONIC-PsA 1 study met its primary endpoint\u201d. The release says the data were presented as a late-breaking poster at ACR Convergence 2026. Fierce Pharma (November 2026), reporting the trial data, says the 400 mg dose did not meet the primary endpoint (ACR20 at week 16, 52%, p=0.052) while the 200 mg dose met it (58% vs 41% on placebo); the trial's testing order needed both doses to be significant before the secondary endpoints could be tested formally: https://www.fiercepharma.com/pharma/jj-icotyde-pill-drives-biologic-efficacy-psoriatic-arthritis-despite-high-dose-miss",
    "reported_source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide",
    "date_history": [
     {
@@ -64039,7 +64039,7 @@ export default [
    "source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx",
    "source": "company release (company newsroom)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Bristol-Myers Squibb Company reported this readout on 2026-10-12: \u201cBristol Myers Squibb Announces Phase 3 ALOFT-IPF Trial Evaluating Admilparant in Adults with Idiopathic Pulmonary Fibrosis Met Primary Endpoint\u201d (Bristol Myers Squibb release, Business Wire, \u201cPRINCETON, N.J.\u201d, October 12, 2026, no time printed). Per the company, \u201cThe trial met its primary endpoint at the 60 mg dose\u201d. Per the release, the result at the 120 mg dose was not statistically significant.",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-10-12: \u201cBristol Myers Squibb Announces Phase 3 ALOFT-IPF Trial Evaluating Admilparant in Adults with Idiopathic Pulmonary Fibrosis Met Primary Endpoint\u201d (Bristol Myers Squibb release, Business Wire, \u201cPRINCETON, N.J.\u201d, October 12, 2026, no time printed). Per the company, \u201cThe trial met its primary endpoint at the 60 mg dose\u201d. Per the release, the result at the 120 mg dose was not statistically significant, so that dose did not meet the primary endpoint.",
    "reported_source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx",
    "date_history": [
     {
@@ -64111,7 +64111,7 @@ export default [
    "source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
    "source": "company release (company newsroom)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Bristol-Myers Squibb Company reported this readout on 2026-11-25: \u201cBristol Myers Squibb Announces Results from Phase 3 POETYK SLE-1 and POETYK SLE-2 Trials Evaluating Sotyktu (deucravacitinib) in Systemic Lupus Erythematosus\u201d (Bristol Myers Squibb release, Business Wire, \u201cPRINCETON, N.J.\u201d, November 25, 2026, no time printed). Per the company, in POETYK SLE-2, \u201cthe primary endpoint was not met due to a higher placebo response than was seen in POETYK SLE-1.\u201d The same release reports POETYK SLE-1 (NCT05617677), which met its primary endpoint.",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-11-25: \u201cBristol Myers Squibb Announces Results from Phase 3 POETYK SLE-1 and POETYK SLE-2 Trials Evaluating Sotyktu (deucravacitinib) in Systemic Lupus Erythematosus\u201d (Bristol Myers Squibb release, Business Wire, \u201cPRINCETON, N.J.\u201d, November 25, 2026, no time printed). Per the company, in POETYK SLE-2, \u201cthe primary endpoint was not met due to a higher placebo response than was seen in POETYK SLE-1.\u201d The same release reports POETYK SLE-1 (NCT05617677) as meeting its primary endpoint.",
    "reported_source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
    "date_history": [
     {

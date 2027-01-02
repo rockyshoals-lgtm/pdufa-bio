@@ -144,7 +144,7 @@ H_SLE = ("Bristol Myers Squibb Announces Results from Phase 3 POETYK SLE-1 and P
 W_SLE = "Bristol Myers Squibb release, Business Wire, “PRINCETON, N.J.”, November 25, 2026, no time printed"
 
 NEW = [
-    dict(id="readout_lly_2026-10-19-shine2", t="LLY", company="Eli Lilly and Company", d="2026-10-19",
+    dict(id="readout_lly_2026-10-19-shine2", t="LLY", company="ELI LILLY & Co", d="2026-10-19",
          name="mirikizumab (Omvoh) Phase 3 SHINE-2 one-year results (pediatric ulcerative colitis)",
          ta="Gastroenterology", program="mirikizumab (Omvoh)", trial="SHINE-2 (Phase 3, single-arm, open-label)",
          nct=None, indication="Moderately to severely active ulcerative colitis in pediatric patients",
@@ -156,7 +156,7 @@ NEW = [
          tail=(" The release says the primary endpoint was judged against a pre-specified benchmark based on the adult "
                "placebo remission rate, and that the one-year results were presented at UEG Week 2026."),
          oc=MET),
-    dict(id="readout_lly_2026-10-28-transcendt2d2", t="LLY", company="Eli Lilly and Company", d="2026-10-28",
+    dict(id="readout_lly_2026-10-28-transcendt2d2", t="LLY", company="ELI LILLY & Co", d="2026-10-28",
          name="retatrutide vs Ozempic 2 mg Phase 3 TRANSCEND-T2D-2 topline (type 2 diabetes)", ta="Metabolic",
          program="retatrutide", trial="TRANSCEND-T2D-2 (Phase 3, NCT06260722)", nct="NCT06260722",
          indication="Type 2 diabetes inadequately controlled with metformin, with or without an SGLT2 inhibitor",
@@ -166,7 +166,7 @@ NEW = [
          lead="", quote="At 80 weeks, retatrutide met the primary and all key secondary endpoints",
          when="Lilly release, “INDIANAPOLIS, Oct 28, 2026 /PRNewswire/”, 06:45 ET",
          oc=MET),
-    dict(id="readout_lly_2026-11-09-attainosa", t="LLY", company="Eli Lilly and Company", d="2026-11-09",
+    dict(id="readout_lly_2026-11-09-attainosa", t="LLY", company="ELI LILLY & Co", d="2026-11-09",
          name="orforglipron (Foundayo) Phase 3 ATTAIN-OSA results (obstructive sleep apnea)", ta="Respiratory",
          program="orforglipron (Foundayo)", trial="ATTAIN-OSA (Phase 3, NCT06649045)", nct="NCT06649045",
          indication="Moderate-to-severe obstructive sleep apnea in adults with obesity or overweight",
@@ -241,8 +241,8 @@ NEW = [
          lead="", quote="The Phase 3 ICONIC-PsA 1 study met its primary endpoint",
          when="Johnson & Johnson release, “New Brunswick, N.J. (November 7, 2026)”, no time printed",
          tail=(" The release says the data were presented as a late-breaking poster at ACR Convergence 2026."
-              " Fierce Pharma (November 2026), reporting the trial data, says the 400 mg dose missed the primary endpoint (ACR20 at week 16, 52%, p=0.052) while the 200 mg dose met it (58% vs 41% on placebo); the trial's testing order needed both doses to be significant before the secondary endpoints could be tested formally: https://www.fiercepharma.com/pharma/jj-icotyde-pill-drives-biologic-efficacy-psoriatic-arthritis-despite-high-dose-miss"),
-         oc=("Met primary endpoint with the 200 mg dose; the 400 mg dose missed it", "reported")),  # red team 2027-01-02: 400 mg missed (Fierce Pharma)
+              " Fierce Pharma (November 2026), reporting the trial data, says the 400 mg dose did not meet the primary endpoint (ACR20 at week 16, 52%, p=0.052) while the 200 mg dose met it (58% vs 41% on placebo); the trial's testing order needed both doses to be significant before the secondary endpoints could be tested formally: https://www.fiercepharma.com/pharma/jj-icotyde-pill-drives-biologic-efficacy-psoriatic-arthritis-despite-high-dose-miss"),
+         oc=("Met primary endpoint with the 200 mg dose; the 400 mg dose missed it", "reported")),  # red team 2027-01-02: 400 mg missed (Fierce Pharma). Review wording keeps sync_readout_outcomes.py from overwriting a split or not-met outcome
     dict(id="readout_abbv_2026-10-22-intrepid", t="ABBV", company="AbbVie", d="2026-10-22",
          name="lutikizumab Phase 3 INTREPID topline (hidradenitis suppurativa)", ta="Dermatology",
          program="lutikizumab", trial="INTREPID (Phase 3, NCT06468228)", nct="NCT06468228",
@@ -274,7 +274,7 @@ NEW = [
                "Pulmonary Fibrosis Met Primary Endpoint"),
          lead="", quote="The trial met its primary endpoint at the 60 mg dose",
          when="Bristol Myers Squibb release, Business Wire, “PRINCETON, N.J.”, October 12, 2026, no time printed",
-         tail=" Per the release, the result at the 120 mg dose was not statistically significant.",
+         tail=" Per the release, the result at the 120 mg dose was not statistically significant, so that dose did not meet the primary endpoint.",
          oc=("Met primary endpoint (60 mg dose)", "positive")),
     dict(id="readout_bmy_2026-11-25-poetyksle1", t="BMY", company="Bristol-Myers Squibb Company", d="2026-11-25",
          name="deucravacitinib (Sotyktu) Phase 3 POETYK SLE-1 topline (systemic lupus erythematosus)",
@@ -291,7 +291,7 @@ NEW = [
          url=U_SLE, head=H_SLE, lead="in POETYK SLE-2, ",
          quote="the primary endpoint was not met due to a higher placebo response than was seen in POETYK SLE-1.",
          when=W_SLE,
-         tail=" The same release reports POETYK SLE-1 (NCT05617677), which met its primary endpoint.",
+         tail=" The same release reports POETYK SLE-1 (NCT05617677) as meeting its primary endpoint.",
          oc=NOT_MET),
 ]
 
