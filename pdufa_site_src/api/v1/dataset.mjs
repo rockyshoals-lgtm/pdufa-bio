@@ -65203,5 +65203,76 @@ export default [
    "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026); source re-opened by a red-team pass: headline, quote, trial name and phase checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner or sponsor row for the trial."
   },
   "oc": "Discontinued: interim OS efficacy boundary not reached (company's words)"
+ },
+ {
+  "id": "readout_mane_2026-11-09-study302b",
+  "t": "MANE",
+  "company": "Veradermics, Inc",
+  "d": "2026-11-09",
+  "dp": "day",
+  "name": "VDPHL01 Phase 2/3 Study \u2018302\u2019 Part B topline (male pattern hair loss)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm",
+  "ua": "2027-01-02T13:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Male pattern hair loss",
+   "market_cap_usd": null,
+   "program": "VDPHL01 (extended-release oral minoxidil)",
+   "trial": "Study \u2018302\u2019 (Phase 2/3, NCT06724614), Part B",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Veradermics, Inc reported this readout on 2026-11-09: \u201cVeradermics Achieved the Highest VDPHL01 Reported Hair Count in the Phase 3 Program to Date in Positive 12-Month Study \u2018302\u2019 Data in Male Pattern Hair Loss\u201d (Veradermics release, Business Wire, Nov. 09, 2026, no time printed; conference call 8:00 a.m. ET). Per the company's release, Veradermics \u201ctoday announced positive topline results from Part B of its randomized, double-blind, placebo-controlled, registration-directed Phase 2/3 clinical trial (Study \u2018302\u2019) evaluating VDPHL01\u201d. The release says Part B enrolled 519 men with mild-to-moderate pattern hair loss (VDPHL01 8.5 mg once or twice daily, or placebo, switched to active treatment after Month 6); it gives no met or not-met statement and no Month 6 co-primary figures for Part B.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm",
+   "date_history": [
+    {
+     "date": "2026-11-09",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-11-09"
+    }
+   ],
+   "ta_basis": "indication named in company source: Male pattern hair loss",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not in acquisitions.json; no partner or sponsor row for the trial, and none on PR 1097's branch.",
+   "nct_stated": "NCT06724614"
+  },
+  "oc": "Positive topline results (company's words)"
+ },
+ {
+  "id": "readout_rfl_2026-09-30-transportnpc",
+  "t": "RFL",
+  "company": "Rafael Holdings, Inc.",
+  "d": "2026-09-30",
+  "dp": "day",
+  "name": "remibetadex (Trappsol Cyclo) pivotal Phase 3 TransportNPC topline (Niemann-Pick disease type C)",
+  "type": "Readout",
+  "ta": "Rare Disease",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026104876/ea030712501ex99-1.htm",
+  "ua": "2027-01-02T13:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Niemann-Pick disease type C (NPC)",
+   "market_cap_usd": null,
+   "program": "remibetadex (formerly Trappsol\u00ae Cyclo\u2122, intravenous hydroxypropyl-\u03b2-cyclodextrin)",
+   "trial": "TransportNPC (pivotal Phase 3, CTD-TCNPC-301)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026104876/ea030712501ex99-1.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Rafael Holdings, Inc. reported this readout on 2026-09-30: \u201cRafael Holdings Announces Topline Results from the Pivotal Phase 3 TransportNPC\u2122 Study of Trappsol\u00ae Cyclo\u2122 in Niemann-Pick Disease Type C (NPC)\u201d (Rafael release, dateline Newark, NJ, September 30, 2026, no time printed). Per the company, Trappsol\u00ae Cyclo\u2122 \u201cwas well tolerated and demonstrated a directionally favorable treatment effect on the primary endpoint, although the result did not achieve statistical significance.\u201d The study enrolled 94 patients; its primary endpoint is the 4-domain NPC Clinical Severity Scale (4DNPCSS) at Week 96. Rafael's December 28, 2026 release says the company reported these top-line results on September 30, 2026 and names the drug remibetadex, previously identified as intravenous hydroxypropyl-\u03b2-cyclodextrin (Trappsol\u00ae Cyclo\u2122).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026104876/ea030712501ex99-1.htm",
+   "date_history": [
+    {
+     "date": "2026-09-30",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-09-30"
+    }
+   ],
+   "ta_basis": "indication named in company source: Niemann-Pick disease type C (NPC)",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not in acquisitions.json; no partner or sponsor row for the trial, and none on PR 1097's branch."
+  },
+  "oc": "Did not achieve statistical significance on primary endpoint (company's words)"
  }
 ];

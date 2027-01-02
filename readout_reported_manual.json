@@ -3339,6 +3339,32 @@
    "trial": "TibuSHIELD (Phase 2, NCT06993610)",
    "indication": "Moderate-to-severe hidradenitis suppurativa",
    "note": "OMW 2027-01-02: passed registry window; the company's 7:00 AM ET release, before the open"
+  },
+  {
+   "id": "readout_mane_2026-11-09-study302b",
+   "t": "MANE",
+   "drug": "VDPHL01 (extended-release oral minoxidil)",
+   "reported_date": "2026-11-09",
+   "outcome": "positive",
+   "summary": "Veradermics, Inc reported this readout on 2026-11-09: “Veradermics Achieved the Highest VDPHL01 Reported Hair Count in the Phase 3 Program to Date in Positive 12-Month Study ‘302’ Data in Male Pattern Hair Loss” (Veradermics release, Business Wire, Nov. 09, 2026, no time printed; conference call 8:00 a.m. ET). Per the company's release, Veradermics “today announced positive topline results from Part B of its randomized, double-blind, placebo-controlled, registration-directed Phase 2/3 clinical trial (Study ‘302’) evaluating VDPHL01”. The release says Part B enrolled 519 men with mild-to-moderate pattern hair loss (VDPHL01 8.5 mg once or twice daily, or placebo, switched to active treatment after Month 6); it gives no met or not-met statement and no Month 6 co-primary figures for Part B.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease11926.htm",
+   "guided_window": "",
+   "trial": "Study ‘302’ (Phase 2/3, NCT06724614), Part B",
+   "indication": "Male pattern hair loss",
+   "note": "OMW 2027-01-02: 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
+  },
+  {
+   "id": "readout_rfl_2026-09-30-transportnpc",
+   "t": "RFL",
+   "drug": "remibetadex (formerly Trappsol® Cyclo™, intravenous hydroxypropyl-β-cyclodextrin)",
+   "reported_date": "2026-09-30",
+   "outcome": "primary endpoint not met",
+   "summary": "Rafael Holdings, Inc. reported this readout on 2026-09-30: “Rafael Holdings Announces Topline Results from the Pivotal Phase 3 TransportNPC™ Study of Trappsol® Cyclo™ in Niemann-Pick Disease Type C (NPC)” (Rafael release, dateline Newark, NJ, September 30, 2026, no time printed). Per the company, Trappsol® Cyclo™ “was well tolerated and demonstrated a directionally favorable treatment effect on the primary endpoint, although the result did not achieve statistical significance.” The study enrolled 94 patients; its primary endpoint is the 4-domain NPC Clinical Severity Scale (4DNPCSS) at Week 96. Rafael's December 28, 2026 release says the company reported these top-line results on September 30, 2026 and names the drug remibetadex, previously identified as intravenous hydroxypropyl-β-cyclodextrin (Trappsol® Cyclo™).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026104876/ea030712501ex99-1.htm",
+   "guided_window": "",
+   "trial": "TransportNPC (pivotal Phase 3, CTD-TCNPC-301)",
+   "indication": "Niemann-Pick disease type C (NPC)",
+   "note": "OMW 2027-01-02: 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
   }
  ]
 }
