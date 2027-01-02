@@ -3224,19 +3224,6 @@
    "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR and newsroom pass); red-teamed against the primary release"
   },
   {
-   "id": "readout_imvt_2026-11-09-d2tra",
-   "t": "IMVT",
-   "drug": "IMVT-1402",
-   "reported_date": "2026-11-09",
-   "outcome": "positive",
-   "summary": "Immunovant, Inc. reported this readout on 2026-11-09: “Immunovant Provides Corporate Updates and Reports Financial Results for the Quarter Ended September 30, 2026” (Immunovant release, “DURHAM, N.C. November 9, 2026”, no time printed (conference call 8:00 a.m. ET)). Per the company, “IMVT-1402 600 mg met the primary endpoint of ACR20 response at Week 28 (92.5% vs. 75.6% placebo, p=0.0139).” The release says participants randomized to IMVT-1402 300 mg did not show a difference from placebo. It names no phase or NCT number; ClinicalTrials.gov NCT06754462 describes this Phase 2b randomized withdrawal trial.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000121/exhibit9912026119.htm",
-   "guided_window": "",
-   "trial": "Potentially registrational trial in difficult-to-treat rheumatoid arthritis (Phase 2b per ClinicalTrials.gov NCT06754462)",
-   "indication": "Active, difficult-to-treat, ACPA-positive rheumatoid arthritis",
-   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR and newsroom pass); red-teamed against the primary release"
-  },
-  {
    "id": "readout_orka_2026-10-26-everlastb",
    "t": "ORKA",
    "drug": "ORKA-001",
@@ -3263,19 +3250,6 @@
    "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR and newsroom pass); red-teamed against the primary release"
   },
   {
-   "id": "readout_cuvl_2026-12-16-cuv105",
-   "t": "CUVL",
-   "drug": "afamelanotide (SCENESSE) with adjunct NB-UVB",
-   "reported_date": "2026-12-16",
-   "outcome": "negative",
-   "summary": "Clinuvel Pharmaceuticals Ltd reported this readout on 2026-12-16: “SCENESSE ® in vitiligo: CUV105 topline results” (Clinuvel release, “Melbourne” dateline, 16 December 2026 (Melbourne date, no time printed); 6-K filed Dec 16). Per the company, “SCENESSE ® and adjunct NB-UVB therapy did not provide statistically significant benefit over NB-UVB monotherapy”. The release says the primary endpoint was the proportion of patients reaching T-VASI50 at Day 140 and that final results are expected in the middle of 2027.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
-   "guided_window": "",
-   "trial": "CUV105 (non-registration Phase III)",
-   "indication": "Vitiligo (Fitzpatrick skin types III to VI)",
-   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR and newsroom pass); red-teamed against the primary release"
-  },
-  {
    "id": "readout_vnda_2026-10-27-nereus3601",
    "t": "VNDA",
    "drug": "tradipitant (NEREUS)",
@@ -3286,6 +3260,32 @@
    "guided_window": "",
    "trial": "Study 3601 (VP-VLY-686-3601, Phase III)",
    "indication": "Prevention of vomiting associated with GLP-1 receptor agonist therapy",
+   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR and newsroom pass); red-teamed against the primary release"
+  },
+  {
+   "id": "readout_imvt_2026-11-09-d2tra",
+   "t": "IMVT",
+   "drug": "IMVT-1402",
+   "reported_date": "2026-11-09",
+   "outcome": "positive",
+   "summary": "Immunovant, Inc. reported this readout on 2026-11-09: “Immunovant Provides Corporate Updates and Reports Financial Results for the Quarter Ended September 30, 2026” (Immunovant release, “DURHAM, N.C. November 9, 2026”, no time printed (conference call 8:00 a.m. ET)). Per the company, “IMVT-1402 600 mg met the primary endpoint of ACR20 response at Week 28 (92.5% vs. 75.6% placebo, p=0.0139).” The release says participants randomized to IMVT-1402 300 mg did not show a difference from placebo (75.0% maintaining an ACR20 response at Week 28, p=0.9426). It names no phase or NCT number; ClinicalTrials.gov NCT06754462 describes this Phase 2b randomized withdrawal trial.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000121/exhibit9912026119.htm",
+   "guided_window": "",
+   "trial": "Potentially registrational trial in difficult-to-treat rheumatoid arthritis (Phase 2b per ClinicalTrials.gov NCT06754462)",
+   "indication": "Active, difficult-to-treat, ACPA-positive rheumatoid arthritis",
+   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR and newsroom pass); red-teamed against the primary release"
+  },
+  {
+   "id": "readout_cuvl_2026-12-16-cuv105",
+   "t": "CUVL",
+   "drug": "afamelanotide (SCENESSE) with adjunct NB-UVB",
+   "reported_date": "2026-12-16",
+   "outcome": "negative",
+   "summary": "Clinuvel Pharmaceuticals Ltd reported this readout on 2026-12-16: “SCENESSE ® in vitiligo: CUV105 topline results” (Clinuvel release, “Melbourne” dateline, 16 December 2026 (Melbourne date, no time printed); 6-K filed Dec 16). Per the company, “SCENESSE ® and adjunct NB-UVB therapy did not provide statistically significant benefit over NB-UVB monotherapy”. The release names T-VASI50 (a total body surface area response) as the primary endpoint and says that final results are expected in the middle of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
+   "guided_window": "",
+   "trial": "CUV105 (non-registration Phase III)",
+   "indication": "Vitiligo (Fitzpatrick skin types III to VI)",
    "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR and newsroom pass); red-teamed against the primary release"
   }
  ]

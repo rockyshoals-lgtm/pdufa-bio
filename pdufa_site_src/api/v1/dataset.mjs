@@ -64349,7 +64349,7 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000121/exhibit9912026119.htm",
    "source": "company release (SEC filing, 8-K exhibit 99.1)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Immunovant, Inc. reported this readout on 2026-11-09: \u201cImmunovant Provides Corporate Updates and Reports Financial Results for the Quarter Ended September 30, 2026\u201d (Immunovant release, \u201cDURHAM, N.C. November 9, 2026\u201d, no time printed (conference call 8:00 a.m. ET)). Per the company, \u201cIMVT-1402 600 mg met the primary endpoint of ACR20 response at Week 28 (92.5% vs. 75.6% placebo, p=0.0139).\u201d The release says participants randomized to IMVT-1402 300 mg did not show a difference from placebo. It names no phase or NCT number; ClinicalTrials.gov NCT06754462 describes this Phase 2b randomized withdrawal trial.",
+   "review": "Immunovant, Inc. reported this readout on 2026-11-09: \u201cImmunovant Provides Corporate Updates and Reports Financial Results for the Quarter Ended September 30, 2026\u201d (Immunovant release, \u201cDURHAM, N.C. November 9, 2026\u201d, no time printed (conference call 8:00 a.m. ET)). Per the company, \u201cIMVT-1402 600 mg met the primary endpoint of ACR20 response at Week 28 (92.5% vs. 75.6% placebo, p=0.0139).\u201d The release says participants randomized to IMVT-1402 300 mg did not show a difference from placebo (75.0% maintaining an ACR20 response at Week 28, p=0.9426). It names no phase or NCT number; ClinicalTrials.gov NCT06754462 describes this Phase 2b randomized withdrawal trial.",
    "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000121/exhibit9912026119.htm",
    "date_history": [
     {
@@ -64358,7 +64358,8 @@ export default [
     }
    ],
    "ta_basis": "indication named in company source: Active, difficult-to-treat, ACPA-positive rheumatoid arthritis",
-   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial."
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial.",
+   "oc_by_hand": "red team 2027-01-02: the release gives the 600 mg dose meeting the primary endpoint and the 300 mg dose showing no difference from placebo, so the outcome names the dose"
   },
   "oc": "Met primary endpoint (600 mg dose)"
  },
@@ -64454,7 +64455,7 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
    "source": "company release (SEC filing, 6-K exhibit 99.1)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Clinuvel Pharmaceuticals Ltd reported this readout on 2026-12-16: \u201cSCENESSE \u00ae in vitiligo: CUV105 topline results\u201d (Clinuvel release, \u201cMelbourne\u201d dateline, 16 December 2026 (Melbourne date, no time printed); 6-K filed Dec 16). Per the company, \u201cSCENESSE \u00ae and adjunct NB-UVB therapy did not provide statistically significant benefit over NB-UVB monotherapy\u201d. The release says the primary endpoint was the proportion of patients reaching T-VASI50 at Day 140 and that final results are expected in the middle of 2027.",
+   "review": "Clinuvel Pharmaceuticals Ltd reported this readout on 2026-12-16: \u201cSCENESSE \u00ae in vitiligo: CUV105 topline results\u201d (Clinuvel release, \u201cMelbourne\u201d dateline, 16 December 2026 (Melbourne date, no time printed); 6-K filed Dec 16). Per the company, \u201cSCENESSE \u00ae and adjunct NB-UVB therapy did not provide statistically significant benefit over NB-UVB monotherapy\u201d. The release names T-VASI50 (a total body surface area response) as the primary endpoint and says that final results are expected in the middle of 2027.",
    "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
    "date_history": [
     {

@@ -52,7 +52,7 @@ Rows (id, ticker, release day by the Eastern calendar, source):
     2026, Melbourne time, no time of day printed; 6-K filed with the SEC Dec 16, 2026): afamelanotide (SCENESSE)
     with NB-UVB, CUV105 non-registration Phase III (210 patients), vitiligo, topline. Subheadline: "SCENESSE ® and
     adjunct NB-UVB therapy did not provide statistically significant benefit over NB-UVB monotherapy". The primary
-    endpoint was T-VASI50 at Day 140 (release). Final results "expected in the middle of 2027" per the release; the
+    endpoint was T-VASI50 (release; Day 140 is the first key secondary's timepoint, red team 2027-01-02). Final results "expected in the middle of 2027" per the release; the
     site's open row readout_cuvl_2027-12-31-cuv105 (final results) stays as it is (its date is a separate check).
     https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm
  6. readout_vnda_2026-10-27-nereus3601  VNDA  2026-10-27  Vanda release (PR Newswire, "WASHINGTON, Oct. 27, 2026",
@@ -125,9 +125,12 @@ NEW = [
          lead="",
          quote="IMVT-1402 600 mg met the primary endpoint of ACR20 response at Week 28 (92.5% vs. 75.6% placebo, p=0.0139).",
          when="Immunovant release, “DURHAM, N.C. November 9, 2026”, no time printed (conference call 8:00 a.m. ET)",
-         tail=(" The release says participants randomized to IMVT-1402 300 mg did not show a difference from placebo. "
+         tail=(" The release says participants randomized to IMVT-1402 300 mg did not show a difference from placebo "
+               "(75.0% maintaining an ACR20 response at Week 28, p=0.9426). "
                "It names no phase or NCT number; ClinicalTrials.gov NCT06754462 describes this Phase 2b randomized "
                "withdrawal trial."),
+         by_hand=("red team 2027-01-02: the release gives the 600 mg dose meeting the primary endpoint and the 300 mg dose "
+                  "showing no difference from placebo, so the outcome names the dose"),
          oc=("Met primary endpoint (600 mg dose)", "positive")),
     dict(id="readout_orka_2026-10-26-everlastb", t="ORKA", company="Oruka Therapeutics, Inc.", d="2026-10-26",
          name="ORKA-001 Phase 2b EVERLAST-B Week 16 results (psoriasis)", ta="Dermatology",
@@ -167,7 +170,7 @@ NEW = [
          quote=("SCENESSE ® and adjunct NB-UVB therapy did not provide statistically significant benefit over NB-UVB "
                 "monotherapy"),
          when="Clinuvel release, “Melbourne” dateline, 16 December 2026 (Melbourne date, no time printed); 6-K filed Dec 16",
-         tail=(" The release says the primary endpoint was the proportion of patients reaching T-VASI50 at Day 140 and "
+         tail=(" The release names T-VASI50 (a total body surface area response) as the primary endpoint and says "
                "that final results are expected in the middle of 2027."),
          oc=("No statistically significant benefit (company's words)", "negative")),
     dict(id="readout_vnda_2026-10-27-nereus3601", t="VNDA", company="Vanda Pharmaceuticals Inc.", d="2026-10-27",
@@ -219,6 +222,8 @@ def main():
               "ta_basis": f"indication named in company source: {f['indication']}", "red_team": RED}
         if f.get("nct"):
             dd["nct_stated"] = f["nct"]
+        if f.get("by_hand"):
+            dd["oc_by_hand"] = f["by_hand"]
         want = {"id": f["id"], "t": f["t"], "company": f["company"], "d": f["d"], "dp": "day", "name": f["name"],
                 "type": "Readout", "ta": f["ta"], "cap": "", "st": "Reported", "url": f["url"], "ua": UA, "_d": dd,
                 "oc": oc}
