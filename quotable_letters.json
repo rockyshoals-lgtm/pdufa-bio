@@ -2,7 +2,7 @@
  "_what": "The line in an FDA Complete Response Letter that states its main point, for the letters other sites quote most (citations list of 2027-01-01). Each quote is copied from the letter's text in the openFDA release (CRL_corpus_openFDA_*.json) and tests/test_quotable.py fails if the letter does not contain it word for word. 'plain' is our one-sentence summary of that quote and nothing more.",
  "letters": [
   {"page": "SMMT-2026-11-16", "file": "CRL_BLA761524_20261113.pdf",
-   "plain": "257 of the 275 progression-free survival events in the trial, 93%, were in patients enrolled in China, so the FDA said it cannot be established that the result applies to the US population.",
+   "plain": "The FDA said substantial evidence of effectiveness was not established. The first of its reasons: 257 of the 275 progression-free survival events in the trial, 93%, were in patients enrolled in China, so it cannot be established that the result applies to the US population.",
    "quote": "The applicability of the prespecified primary endpoint of progression-free survival (PFS) to the US population cannot be established as 93% of events (257 of 275 PFS events) occurred in patients enrolled in China."},
   {"page": "CAPR-2026-11-20", "file": "CRL_BLA125842_20261120.pdf",
    "plain": "The FDA named two major deficiencies: how the study was conducted, and a failure to provide substantial evidence of effectiveness.",

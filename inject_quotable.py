@@ -9,7 +9,7 @@ changed:
   /clinical-trial-success-rates   the overall figure as "N of 100", the likelihood of approval by disease area from the
                                   same report, a table as CSV, and a citation that names the report's authors first
   /research/readout-reaction      when its figures were computed, and that they have not been extended since
-  /fda-decision/<page>, /crl/letter/<letter>   the letter's main point in one sentence and in the FDA's own words, for
+  /fda-decision/<page>, /crl/letter/<letter>   what the letter says, in one sentence and in the FDA's own words, for
                                   the letters in quotable_letters.json; printed only while the FDA's released text
                                   contains the quote word for word
   /decisions and its year pages   a paragraph that still said 307 records were unverified and the 2025 rows held no
@@ -161,7 +161,7 @@ def letters():
 
         def blk(more):
             return (f'<div data-quotable="letter" style="background:#0c1d38;border:1px solid #2a496f;border-radius:10px;padding:11px 14px;'
-                    f'margin:10px 0 14px;font-size:14px;line-height:1.6"><b style="color:#e3ba5e">The letter&rsquo;s main point</b><br>'
+                    f'margin:10px 0 14px;font-size:14px;line-height:1.6"><b style="color:#e3ba5e">What the letter says</b><br>'
                     f'{esc(L["plain"])}<br><span style="color:#a7bcd9">In the FDA&rsquo;s words: &ldquo;{esc(L["quote"])}&rdquo; '
                     f'(<a href="{PDF}{esc(L["file"])}" rel="noopener">FDA letter of {esc(day)}, PDF</a>{more})</span></div>')
         full = f'; <a href="/crl/letter/{lp}">the letter&rsquo;s full text</a>' if lp else ""
