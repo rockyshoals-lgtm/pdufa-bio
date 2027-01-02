@@ -32,19 +32,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:readout_zura_2026-11-15@pdufa.bio
-DTSTAMP:20270102T053152Z
-SEQUENCE:0
-LAST-MODIFIED:20270102T053152Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20261001
-SUMMARY:~ZURA Readout: Tibulizumab (results released Nov 9\, 2026)
-DESCRIPTION:Company guidance or FDA action window is known to the month onl
- y\; this entry spans the whole month rather than claiming a day. Area: Der
- matology. Status: Results released Nov 9\, 2026. Results source: https://i
- nvestors.zurabio.com/news-releases/news-release-details/zura-bio-provides-
- clinical-update-phase-2-tibushield-study Primary source: https://clinicalt
- rials.gov/study/NCT06993610 Source: pdufa.bio. Informational only\, not in
- vestment advice.
+DTSTAMP:20270102T113000Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:ZURA Readout: Tibulizumab
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: D
+ id not meet primary endpoint. Primary source: https://www.sec.gov/Archives
+ /edgar/data/1855644/000110465926124149/tm2629310d1_ex99-1.htm Source: pduf
+ a.bio. Informational only\, not investment advice.
 URL:https://www.pdufa.bio/ticker/ZURA
 TRANSP:TRANSPARENT
 END:VEVENT

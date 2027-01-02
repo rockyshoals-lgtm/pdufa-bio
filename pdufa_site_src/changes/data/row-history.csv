@@ -4414,3 +4414,25 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2028-12-31-wayrilz-igg4,SNY,Wayrilz (rilzabrutinib) Phase 3 data (IgG4-related disease),row,,entered,,Guided
 2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2028-12-31-wayrilz-waiha,SNY,Wayrilz (rilzabrutinib) Phase 3 data (warm autoimmune hemolytic anemia),row,,entered,,Guided
 2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_vnda_2026-10-27-nereus3601,VNDA,tradipitant (NEREUS) Phase III Study 3601 results (GLP-1-induced vomiting),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_acrs_2026-11-16-admiration,ACRS,bosakitug (ATI-045) Phase 2 ADMIRATION topline (atopic dermatitis),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_amgn_2026-11-03-chronicj,AMGN,"teprotumumab (TEPEZZA) Phase 3 Chronic-J results (chronic thyroid eye disease, Japan)",row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_dftx_2026-06-22-emerge,DFTX,DT120 ODT Phase 3 Emerge topline (major depressive disorder),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_dftx_2026-08-12-voyage,DFTX,DT120 ODT Phase 3 Voyage topline (generalized anxiety disorder),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_ions_2026-09-04-lpahorizon,IONS,"pelacarsen Phase 3 Lp(a)HORIZON topline, run by partner Novartis (elevated Lp(a), cardiovascular disease)",row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_mane_2026-11-09-study302b,MANE,VDPHL01 Phase 2/3 Study ‘302’ Part B topline (male pattern hair loss),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_nvcr_2029-06-30-keynote-d58,NVCR,TTFields + pembrolizumab Phase 3 KEYNOTE D58 topline (newly diagnosed glioblastoma),row,,entered,,Guided
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_nvo_2026-07-31-zeus,NVO,"ziltivekimab Phase 3 ZEUS cardiovascular outcomes results (ASCVD, CKD and inflammation)",row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_nvs_2026-09-01-remodel,NVS,remibrutinib Phase 3 REMODEL-1 and REMODEL-2 topline (relapsing multiple sclerosis),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_nvs_2026-09-04-lpahorizon,NVS,"pelacarsen Phase 3 Lp(a)HORIZON topline (elevated Lp(a), established cardiovascular disease)",row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_nvs_2026-09-08-harbor,NVS,del-desiran (delpacibart etedesiran) Phase 3 HARBOR topline (myotonic dystrophy type 1),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_oakh_2029-12-31-beacon,OAKH,rugonersen (OHB-724) Phase 3 BEACON initial topline (Angelman syndrome),row,,entered,,Guided
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_obio_2027-06-30-backbeat,OBIO,"AVIM Therapy pivotal BACKBEAT primary endpoint data (uncontrolled hypertension, pacemaker patients)",row,,entered,,Guided
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_ogn_2026-10-15,OGN,Tapinarof (pediatric plaque psoriasis),row,,left,Estimated,
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_rcus_2026-11-23-prism1,RCUS,quemliclustat Phase 3 PRISM-1 interim overall survival analysis (metastatic pancreatic cancer),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_rfl_2026-09-30-transportnpc,RFL,remibetadex (Trappsol Cyclo) pivotal Phase 3 TransportNPC topline (Niemann-Pick disease type C),row,,entered,,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_supn_2026-12-15,SUPN,BIS-001,company,"Supernus Pharmaceuticals, Inc.","Supernus, Inc.",Estimated,Estimated
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_zura_2026-11-15,ZURA,Tibulizumab,d,2026-09-15,2026-11-09,Estimated,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_zura_2026-11-15,ZURA,Tibulizumab,dp,month,day,Estimated,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_zura_2026-11-15,ZURA,Tibulizumab,st,Estimated,Reported,Estimated,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_zura_2026-11-15,ZURA,Tibulizumab,oc,,Did not meet primary endpoint,Estimated,Reported
+2027-01-02 06:01 ET,75a7970cb7277217a12482b5cd60ad86a471abae,readout_zura_2026-11-15,ZURA,Tibulizumab,url,https://clinicaltrials.gov/study/NCT06993610,https://www.sec.gov/Archives/edgar/data/1855644/000110465926124149/tm2629310d1_ex99-1.htm,Estimated,Reported

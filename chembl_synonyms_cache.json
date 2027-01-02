@@ -8370,5 +8370,402 @@
    "XC 01129",
    "XC01129"
   ]
+ },
+ "arbli": {
+  "name": "Arbli",
+  "synonyms": []
+ },
+ "avim-therapy": {
+  "name": "AVIM Therapy",
+  "synonyms": []
+ },
+ "bnt113": {
+  "name": "BNT113",
+  "synonyms": []
+ },
+ "bosakitug": {
+  "name": "bosakitug",
+  "synonyms": [
+   "Bsi-045b"
+  ]
+ },
+ "del-desiran": {
+  "name": "del-desiran",
+  "synonyms": []
+ },
+ "duvakitug": {
+  "name": "duvakitug",
+  "synonyms": [
+   "TEV-48574"
+  ]
+ },
+ "eik1006": {
+  "name": "EIK1006",
+  "synonyms": []
+ },
+ "elahere": {
+  "name": "Elahere",
+  "synonyms": [
+   "IMGN-853",
+   "IMGN853",
+   "Mirvetuximab soravtansina",
+   "Mirvetuximab soravtansine",
+   "Mirvetuximab soravtansine gynx",
+   "Mirvetuximab soravtansine-gynx"
+  ]
+ },
+ "elevidys-endeavor": {
+  "name": "ELEVIDYS ENDEAVOR",
+  "synonyms": []
+ },
+ "enlicitide": {
+  "name": "enlicitide",
+  "synonyms": []
+ },
+ "escharex-preliminary": {
+  "name": "EscharEx preliminary",
+  "synonyms": []
+ },
+ "generalized-myasthenia": {
+  "name": "generalized myasthenia",
+  "synonyms": []
+ },
+ "gildeuretinol": {
+  "name": "gildeuretinol",
+  "synonyms": [
+   "ALK-001",
+   "ALK-001 ALCOHOL",
+   "C20-d3-vitamin a",
+   "Vitamin a alcohol c20-d3"
+  ]
+ },
+ "ifx-2-0": {
+  "name": "IFx-2.0",
+  "synonyms": []
+ },
+ "ipsoprubart": {
+  "name": "ipsoprubart",
+  "synonyms": []
+ },
+ "irx-101": {
+  "name": "IRX-101",
+  "synonyms": []
+ },
+ "itovebi": {
+  "name": "Itovebi",
+  "synonyms": [
+   "GDC-0077",
+   "GDC0077",
+   "Inavolisib",
+   "RG-6114",
+   "RG6114",
+   "RO-7113755",
+   "RO7113755"
+  ]
+ },
+ "izicopan": {
+  "name": "izicopan",
+  "synonyms": []
+ },
+ "kpl-387": {
+  "name": "KPL-387",
+  "synonyms": []
+ },
+ "laroprovstat-rosuvastatin": {
+  "name": "laroprovstat/rosuvastatin",
+  "synonyms": []
+ },
+ "lumateperone": {
+  "name": "lumateperone",
+  "synonyms": [
+   "ITI 007",
+   "ITI-007",
+   "ITI007",
+   "ITI-722",
+   "Lumateperona"
+  ]
+ },
+ "lunsekimig": {
+  "name": "lunsekimig",
+  "synonyms": []
+ },
+ "luxdegalutamide": {
+  "name": "luxdegalutamide",
+  "synonyms": [
+   "Luxdegalutamida"
+  ]
+ },
+ "mar001": {
+  "name": "MAR001",
+  "synonyms": []
+ },
+ "maralixibat": {
+  "name": "maralixibat",
+  "synonyms": [
+   "Lopixibat",
+   "LUM-001 CATION",
+   "LUM001 CATION",
+   "Maralixibat cation",
+   "TAK-625"
+  ]
+ },
+ "mdx2001": {
+  "name": "MDX2001",
+  "synonyms": []
+ },
+ "mdx2004": {
+  "name": "MDX2004",
+  "synonyms": []
+ },
+ "mgx-001": {
+  "name": "MGX-001",
+  "synonyms": []
+ },
+ "mp0533-initial": {
+  "name": "MP0533 initial",
+  "synonyms": []
+ },
+ "mt-001": {
+  "name": "MT-001",
+  "synonyms": []
+ },
+ "navtemadlin": {
+  "name": "navtemadlin",
+  "synonyms": [
+   "2016-06-07: AMG-232",
+   "AMG 232",
+   "AMG-232",
+   "AMG232",
+   "KRT-232",
+   "MDM2 INHIBITOR AMG-232"
+  ]
+ },
+ "npx-5": {
+  "name": "NPX-5",
+  "synonyms": []
+ },
+ "opemalirsen": {
+  "name": "opemalirsen",
+  "synonyms": []
+ },
+ "opti-101": {
+  "name": "OPTI-101",
+  "synonyms": []
+ },
+ "optison": {
+  "name": "Optison",
+  "synonyms": [
+   "Definity",
+   "Definity rt",
+   "DMP 115",
+   "DMP-115",
+   "DMP115",
+   "FS-069",
+   "FS069",
+   "Luminity"
+  ]
+ },
+ "orforglipron": {
+  "name": "orforglipron",
+  "synonyms": [
+   "LY-3502970",
+   "LY3502970"
+  ]
+ },
+ "orka-001": {
+  "name": "ORKA-001",
+  "synonyms": []
+ },
+ "ozempic-tablets": {
+  "name": "Ozempic tablets",
+  "synonyms": []
+ },
+ "ozureprubart": {
+  "name": "ozureprubart",
+  "synonyms": [
+   "Jyb1904"
+  ]
+ },
+ "pelacarsen": {
+  "name": "pelacarsen",
+  "synonyms": [
+   "AKCEA-APO(a)-LRx",
+   "Ionis-apo(a)-lrx",
+   "ISIS 681257",
+   "ISIS-681257 FREE ACID"
+  ]
+ },
+ "quemliclustat": {
+  "name": "quemliclustat",
+  "synonyms": [
+   "AB-680",
+   "AB680",
+   "COMPOUND 55"
+  ]
+ },
+ "rec-4539": {
+  "name": "REC-4539",
+  "synonyms": []
+ },
+ "rec-4881-additional": {
+  "name": "REC-4881 additional",
+  "synonyms": []
+ },
+ "riliprubart": {
+  "name": "riliprubart",
+  "synonyms": [
+   "BIVV-020",
+   "BIVV020",
+   "Sar-445088",
+   "SAR445088",
+   "TNT-020",
+   "TNT020"
+  ]
+ },
+ "rinatabart-sesutecan": {
+  "name": "rinatabart sesutecan",
+  "synonyms": []
+ },
+ "rinvecalinase-alfa": {
+  "name": "rinvecalinase alfa",
+  "synonyms": [
+   "DM199",
+   "Rinvecalinasa alfa"
+  ]
+ },
+ "rugonersen": {
+  "name": "rugonersen",
+  "synonyms": [
+   "RO-7248824-000",
+   "RO7248824-000",
+   "RTR33090",
+   "RTR-33090 FREE ACID",
+   "RTR33090 FREE ACID"
+  ]
+ },
+ "s4v2-shigella": {
+  "name": "S4V2 Shigella",
+  "synonyms": []
+ },
+ "sarclisa": {
+  "name": "Sarclisa",
+  "synonyms": [
+   "Isatuximab",
+   "Isatuximab irfc",
+   "Isatuximab-irfc",
+   "SAR-650984",
+   "SAR650984"
+  ]
+ },
+ "slte-1009": {
+  "name": "SLTE-1009",
+  "synonyms": []
+ },
+ "sp0202-pneumococcal": {
+  "name": "SP0202 pneumococcal",
+  "synonyms": []
+ },
+ "sp0218-yellow": {
+  "name": "SP0218 yellow",
+  "synonyms": []
+ },
+ "srp-1005": {
+  "name": "SRP-1005",
+  "synonyms": []
+ },
+ "surzetoclax": {
+  "name": "surzetoclax",
+  "synonyms": []
+ },
+ "tbs-2025": {
+  "name": "TBS-2025",
+  "synonyms": []
+ },
+ "temab-a": {
+  "name": "Temab-A",
+  "synonyms": []
+ },
+ "teprotumumab": {
+  "name": "teprotumumab",
+  "synonyms": [
+   "HZN-001",
+   "HZN001",
+   "Onilcamotide",
+   "R-1507",
+   "RG-1507",
+   "RG1507",
+   "Rhoc peptide vaccine rv001v",
+   "RO-4858696"
+  ]
+ },
+ "tln-121": {
+  "name": "TLN-121",
+  "synonyms": []
+ },
+ "tln-372": {
+  "name": "TLN-372",
+  "synonyms": []
+ },
+ "tlx090-tx": {
+  "name": "TLX090-Tx",
+  "synonyms": []
+ },
+ "trastuzumab-pamirtecan": {
+  "name": "trastuzumab pamirtecan",
+  "synonyms": [
+   "DB-1303"
+  ]
+ },
+ "tulisokibart": {
+  "name": "tulisokibart",
+  "synonyms": [
+   "PRA-023",
+   "PRA023"
+  ]
+ },
+ "tyzavan": {
+  "name": "Tyzavan",
+  "synonyms": []
+ },
+ "vimkunya": {
+  "name": "Vimkunya",
+  "synonyms": []
+ },
+ "vizamyl": {
+  "name": "Vizamyl",
+  "synonyms": [
+   "(18F)AH110690",
+   "[18F]AH110690",
+   "(18f)flutemetamol",
+   "[18f]-flutemetamol f18",
+   "AH-110690 F-18",
+   "Flutemetamol (18f)",
+   "Flutemetamol f18",
+   "Flutemetamol f 18"
+  ]
+ },
+ "xtx501-initial": {
+  "name": "XTX501 initial",
+  "synonyms": []
+ },
+ "zelenectide-pevedotin": {
+  "name": "zelenectide pevedotin",
+  "synonyms": [
+   "BT-8009",
+   "BT8009",
+   "Zelenectida pevedotina",
+   "Zelenectide pavedotin",
+   "Zelenectide pevedotine"
+  ]
+ },
+ "zibotentan-dapagliflozin": {
+  "name": "zibotentan/dapagliflozin",
+  "synonyms": []
+ },
+ "zilbrysq": {
+  "name": "Zilbrysq",
+  "synonyms": [
+   "Zilucoplan sodium"
+  ]
  }
 }

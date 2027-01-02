@@ -8,6 +8,7 @@
     "2027-02-01"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -19,6 +20,7 @@
     "2027-02-28"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -41,6 +43,7 @@
     "2027-02-23"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -98,6 +101,7 @@
     "2027-03-03"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -165,6 +169,7 @@
     "2027-02-28"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -210,6 +215,7 @@
     "2027-02-28"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],
@@ -221,6 +227,7 @@
     "2027-02-07"
    ],
    "channels": [
+    "sponsor_feed",
     "edgar_8k",
     "fda_feeds"
    ],

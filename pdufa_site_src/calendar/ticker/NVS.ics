@@ -70,6 +70,39 @@ URL:https://www.pdufa.bio/fda-decision/NVS-2026-12-15
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_nvs_2026-09-04-lpahorizon@pdufa.bio
+DTSTAMP:20270102T144500Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:NVS Readout: pelacarsen Phase 3 Lp(a)HORIZON topline (elevated Lp(a
+ )\, established cardiovascular disease)
+DESCRIPTION:Confirmed date. Area: Cardiovascular. Status: Reported. Outcome
+ : Did not meet primary endpoint. Primary source: https://www.sec.gov/Archi
+ ves/edgar/data/1114448/000117184326005896/f6k_090426.htm Source: pdufa.bio
+ . Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_nvs_2026-09-08-harbor@pdufa.bio
+DTSTAMP:20270102T144500Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:NVS Readout: del-desiran (delpacibart etedesiran) Phase 3 HARBOR to
+ pline (myotonic dystrophy type 1)
+DESCRIPTION:Confirmed date. Area: Rare disease. Status: Reported. Outcome: 
+ No statistically significant improvement on primary endpoint (company's wo
+ rds). Primary source: https://www.sec.gov/Archives/edgar/data/1114448/0001
+ 17184326005908/f6k_090826.htm Source: pdufa.bio. Informational only\, not 
+ investment advice.
+URL:https://www.pdufa.bio/ticker/NVS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_nvs_2026-11-23@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

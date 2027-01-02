@@ -31,6 +31,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_rcus_2026-11-23-prism1@pdufa.bio
+DTSTAMP:20270102T113000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:RCUS Readout: quemliclustat Phase 3 PRISM-1 interim overall surviva
+ l analysis (metastatic pancreatic cancer)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Outcome: Disc
+ ontinued: interim OS efficacy boundary not reached (company's words). Prim
+ ary source: https://www.sec.gov/Archives/edgar/data/1724521/00017245212600
+ 0061/rcus-20261123.htm Source: pdufa.bio. Informational only\, not investm
+ ent advice.
+URL:https://www.pdufa.bio/ticker/RCUS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_rcus_2026-10-15@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

@@ -31,8 +31,25 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_rfl_2026-09-30-transportnpc@pdufa.bio
+DTSTAMP:20270102T130000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:RFL Readout: remibetadex (Trappsol Cyclo) pivotal Phase 3 Transport
+ NPC topline (Niemann-Pick disease type C)
+DESCRIPTION:Confirmed date. Area: Rare Disease. Status: Reported. Outcome: 
+ Did not achieve statistical significance on primary endpoint (company's wo
+ rds). Primary source: https://www.sec.gov/Archives/edgar/data/1713863/0001
+ 21390026104876/ea030712501ex99-1.htm Source: pdufa.bio. Informational only
+ \, not investment advice.
+URL:https://www.pdufa.bio/ticker/RFL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:pdufa-fe59686061746c1c9f1e@pdufa.bio
-DTSTAMP:20270102T093338Z
+DTSTAMP:20270102T110218Z
 SEQUENCE:0
 LAST-MODIFIED:20270101T130224Z
 DTSTART;VALUE=DATE:20270628

@@ -46,4 +46,20 @@ DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: M
 URL:https://www.pdufa.bio/ticker/MANE
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_mane_2026-11-09-study302b@pdufa.bio
+DTSTAMP:20270102T130000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:MANE Readout: VDPHL01 Phase 2/3 Study ‘302’ Part B topline (mal
+ e pattern hair loss)
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: P
+ ositive topline results (company's words). Primary source: https://www.sec
+ .gov/Archives/edgar/data/1827635/000182763526000038/exhibit991datarelease1
+ 1926.htm Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MANE
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -3610,6 +3610,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/delpacibart-etedesiran",
+   "destination": "/drug/del-desiran",
+   "permanent": true
+  },
+  {
    "source": "/drug/denifanstat-aurora",
    "destination": "/drug/denifanstat",
    "permanent": true
@@ -4475,11 +4480,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/pediatric-plaque-psoriasis",
-   "destination": "/drug/tapinarof",
-   "permanent": true
-  },
-  {
    "source": "/drug/pegcetacoplan",
    "destination": "/drug/empaveli",
    "permanent": true
@@ -5305,6 +5305,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/pediatric-plaque-psoriasis",
+   "destination": "/ticker/OGN",
+   "permanent": true
+  },
+  {
    "source": "/drug/pi-2620",
    "destination": "/ticker/LNTH",
    "permanent": true
@@ -5362,6 +5367,11 @@
   {
    "source": "/drug/spn-812",
    "destination": "/ticker/SUPN",
+   "permanent": true
+  },
+  {
+   "source": "/drug/tapinarof",
+   "destination": "/ticker/OGN",
    "permanent": true
   },
   {

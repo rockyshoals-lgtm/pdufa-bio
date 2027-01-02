@@ -31,6 +31,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_amgn_2026-11-03-chronicj@pdufa.bio
+DTSTAMP:20270102T113000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:AMGN Readout: teprotumumab (TEPEZZA) Phase 3 Chronic-J results (chr
+ onic thyroid eye disease\, Japan)
+DESCRIPTION:Confirmed date. Area: Ophthalmology. Status: Reported. Outcome:
+  Met both primary endpoints. Primary source: https://www.sec.gov/Archives/
+ edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm Source
+ : pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AMGN
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_amgn_2027-07-15@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

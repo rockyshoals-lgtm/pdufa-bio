@@ -30,4 +30,20 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_acrs_2026-11-16-admiration@pdufa.bio
+DTSTAMP:20270102T113000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:ACRS Readout: bosakitug (ATI-045) Phase 2 ADMIRATION topline (atopi
+ c dermatitis)
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: D
+ id not achieve primary endpoint (company's words). Primary source: https:/
+ /www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d1.ht
+ m Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ACRS
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

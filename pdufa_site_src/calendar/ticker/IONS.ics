@@ -31,6 +31,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_ions_2026-09-04-lpahorizon@pdufa.bio
+DTSTAMP:20270102T144500Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T112813Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:IONS Readout: pelacarsen Phase 3 Lp(a)HORIZON topline\, run by part
+ ner Novartis (elevated Lp(a)\, cardiovascular disease)
+DESCRIPTION:Confirmed date. Area: Cardiovascular. Status: Reported. Outcome
+ : Did not meet primary endpoint. Primary source: https://www.sec.gov/Archi
+ ves/edgar/data/874015/000114036126035802/ef20081690_ex99-1.htm Source: pdu
+ fa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IONS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_ions_2027-06-15@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0
