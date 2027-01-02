@@ -64977,5 +64977,125 @@ export default [
    "ta_basis": "indication named in company source: recurrent pericarditis",
    "listing": "Nasdaq: KNSA (Kiniksa 8-K exhibit 99.1, October 27, 2026: \u201cKiniksa Pharmaceuticals International, plc (Nasdaq: KNSA)\u201d)"
   }
+ },
+ {
+  "id": "readout_nvcr_2029-06-30-keynote-d58",
+  "t": "NVCR",
+  "company": "NovoCure Limited",
+  "d": "2029-06-30",
+  "dp": "year",
+  "name": "TTFields + pembrolizumab Phase 3 KEYNOTE D58 topline (newly diagnosed glioblastoma)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000088/d58lpipr.htm",
+  "ua": "2027-01-02T12:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "newly diagnosed glioblastoma",
+   "market_cap_usd": null,
+   "program": "Tumor Treating Fields (TTFields) with maintenance temozolomide, plus pembrolizumab (KEYTRUDA) or placebo",
+   "trial": "KEYNOTE D58 (Phase 3, randomized, double-blind, placebo-controlled; 767 patients; NCT06556563)",
+   "guided_precision": "half",
+   "guided_window": "2029-H1",
+   "guided_label": "first half of 2029",
+   "guided_form": "8-K exhibit 99.1 (KEYNOTE D58 enrollment release)",
+   "guided_filed": "2026-12-03",
+   "guidance_text": "Novocure anticipates topline data from KEYNOTE D58 will be available in the first half of 2029.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000088/d58lpipr.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Novocure anticipates topline data from KEYNOTE D58 will be available in the first half of 2029.",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K, 6-K and 424B3, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read word for word by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Release dated \u201cDecember 2, 2026\u201d (Baar, Switzerland); its subheadline reads \u201cNovocure anticipates topline data readout from KEYNOTE D58 in the first half of 2029\u201d. The release says enrollment is complete (767 patients randomized 2:1), the primary endpoint is overall survival, and the trial runs under a clinical collaboration with MSD. It also plans \u201ca pre-specified interim readout once a protocol-defined number of overall survival events has occurred\u201d, timing \u201cdependent on the rate of the events\u201d: no date, so no row for the interim. EDGAR full text \u201cKEYNOTE D58\u201d Dec 3, 2026 to Jan 4, 2027: only this 8-K. The open NVCR row readout_nvcr_2027-08-15 (NCT05764954, early-stage lung adenocarcinoma) is a different trial.",
+   "date_history": [
+    {
+     "date": "2029-06-30",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (KEYNOTE D58 enrollment release) 2026-12-03)"
+    }
+   ],
+   "ta_basis": "indication named in company source: newly diagnosed glioblastoma",
+   "listing": "Nasdaq: NVCR (release: \u201cNovocure (Nasdaq: NVCR)\u201d)"
+  }
+ },
+ {
+  "id": "readout_oakh_2029-12-31-beacon",
+  "t": "OAKH",
+  "company": "Oak Hill Bio Inc.",
+  "d": "2029-12-31",
+  "dp": "year",
+  "name": "rugonersen (OHB-724) Phase 3 BEACON initial topline (Angelman syndrome)",
+  "type": "Readout",
+  "ta": "Rare disease",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526515362/d110498d424b3.htm",
+  "ua": "2027-01-02T12:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Angelman syndrome",
+   "market_cap_usd": null,
+   "program": "rugonersen (OHB-724), antisense oligonucleotide",
+   "trial": "BEACON (pivotal Phase 3, pediatric and adult participants; enrolling)",
+   "guided_precision": "year",
+   "guided_window": "2029",
+   "guided_label": "early 2029",
+   "guided_form": "424B3 prospectus (dated December 30, 2026)",
+   "guided_filed": "2026-12-30",
+   "guidance_text": "We expect initial top-line data in early 2029, and if the trial is successful, an NDA submission in the second half of 2029.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526515362/d110498d424b3.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "initial top-line data",
+   "date_quote": "We expect initial top-line data in early 2029, and if the trial is successful, an NDA submission in the second half of 2029.",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K, 6-K and 424B3, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read word for word by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The prospectus says \u201cIn June 2026, Legacy OHB initiated BEACON, a pivotal Phase 3 clinical trial evaluating rugonersen in pediatric and adult participants with Angelman syndrome, and we are currently enrolling participants.\u201d The closing release (8-K exhibit 99.4, December 23, 2026: https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705dex994.htm) says the same (\u201ccomplete the Phase 3 BEACON trial, report topline data in early 2029\u201d). Oak Hill Bio is the former SPAC Research Alliance Corp. III (RACC), CIK 2118032; the merger is closed. EDGAR full text \u201cOak Hill Bio\u201d Dec 1, 2026 to Jan 4, 2027: the Dec 30 prospectus is the newest document; insider Form 4s of Dec 29 carry ticker OAKH; the one 15-15D (Dec 23) is OHB Pediatrics Ltd., a different registrant (CIK 2148593). No rugonersen row on the site.",
+   "date_history": [
+    {
+     "date": "2029-12-31",
+     "note": "created 2027-01-02 from the company's own statement (424B3 prospectus (dated December 30, 2026) 2026-12-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Angelman syndrome",
+   "listing": "Nasdaq: OAKH (424B3, December 30, 2026: \u201cOur common stock is listed on the Nasdaq Capital Market under the symbol \u201cOAKH\u201d.\u201d)"
+  }
+ },
+ {
+  "id": "readout_obio_2027-06-30-backbeat",
+  "t": "OBIO",
+  "company": "Orchestra BioMed Holdings, Inc.",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "name": "AVIM Therapy pivotal BACKBEAT primary endpoint data (uncontrolled hypertension, pacemaker patients)",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1814114/000110465926112586/tm2626728d1_ex99-1.htm",
+  "ua": "2027-01-02T12:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "uncontrolled hypertension in pacemaker-indicated patients",
+   "market_cap_usd": null,
+   "program": "AVIM Therapy (bioelectronic therapy used with a dual-chamber pacemaker; partner Medtronic)",
+   "trial": "BACKBEAT (global, randomized, double-blind pivotal trial; NCT06059638)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q2",
+   "guided_label": "Q2 2027",
+   "guided_form": "8-K exhibit 99.1 (BACKBEAT enrollment release)",
+   "guided_filed": "2026-10-01",
+   "guidance_text": "Company reiterates prior guidance: primary endpoint data to be submitted for late-breaking presentation consideration at a major cardiovascular conference in Q2 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1814114/000110465926112586/tm2626728d1_ex99-1.htm",
+   "source": "company guidance (SEC filing; device pivotal trial)",
+   "readout_described": "primary endpoint data (submitted for late-breaking presentation consideration at a major cardiovascular conference)",
+   "date_quote": "Company reiterates prior guidance: primary endpoint data to be submitted for late-breaking presentation consideration at a major cardiovascular conference in Q2 2027",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K, 6-K and 424B3, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read word for word by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The quote is a highlights bullet of the release dated \u201cOct. 1, 2026\u201d (New Hope, Pa.). The body says \u201cOrchestra BioMed and Medtronic intend to submit the BACKBEAT Trial\u2019s primary endpoint results for consideration as a late-breaking clinical trial presentation at a major cardiovascular conference in the second quarter of 2027.\u201d The window is the company's presentation target; the conference is not named and acceptance is not assured. 330 patients randomized as of September 30, 2026; primary efficacy endpoint: change in 24-hour ambulatory systolic blood pressure at three months. The September 2026 corporate overview (8-K exhibit 99.1, filed 2026-09-08) reads \u201cTargeting primary data readout in Q2 2027\u201d. EDGAR full text BACKBEAT and AVIM after Oct 1, 2026 (Nov 5 offering releases, Nov 10 10-Q): no other timing.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (BACKBEAT enrollment release) 2026-10-01)"
+    }
+   ],
+   "ta_basis": "indication named in company source: uncontrolled hypertension in pacemaker-indicated patients",
+   "listing": "Nasdaq: OBIO (release: \u201cOrchestra BioMed Holdings, Inc. (Nasdaq: OBIO)\u201d)"
+  }
  }
 ];
