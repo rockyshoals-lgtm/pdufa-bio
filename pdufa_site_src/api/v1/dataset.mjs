@@ -11904,7 +11904,7 @@ export default [
    "announcement": "FDA notice, November 13, 2026",
    "announcement_url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-adults-primary-membranous-nephropathy",
    "decision_quote": "The U.S. Food and Drug Administration has approved Gazyva (obinutuzumab) injection to treat adults with primary membranous nephropathy at risk of disease progression, to induce remission of proteinuria",
-   "decision_note": "The FDA's notice is dated November 13, 2026 and does not state the action day; the day will be taken from Drugs@FDA when the supplement posts. The goal was guided only to November 2026, so no early or late margin is stated.",
+   "decision_note": "The FDA's notice is dated November 13, 2026 and does not state the action day; the day will be taken from Drugs@FDA when the supplement posts. Genentech said only that the FDA was expected to decide by November 2026, with no goal date, so no early or late margin is stated.",
    "seo_desc": "Gazyva (obinutuzumab) was approved by the FDA for adults with primary membranous nephropathy, per the FDA's notice of November 13, 2026, the first drug for the disease.",
    "runup_summary": {
     "basis": "decided",
@@ -14059,7 +14059,7 @@ export default [
    "announcement": "Roche and Genentech releases, December 4, 2026",
    "announcement_url": "https://www.roche.com/media/releases/med-cor-2026-12-04",
    "decision_quote": "Roche (SIX: RO, ROP; OTCQX: RHHBY) announced today that the US Food and Drug Administration (FDA) has approved Gazyva/Gazyvaro (obinutuzumab) for the treatment of moderate-to-severe systemic lupus erythematosus (SLE) in adult patients who are receiving standard therapy",
-   "decision_note": "Roche's and Genentech's releases are dated December 4, 2026. Drugs@FDA records the approval of BLA 125486 S-042 (new indication) on December 4, 2026, the same day. The goal was guided only to December 2026, so no early or late margin is stated.",
+   "decision_note": "Roche's and Genentech's releases are dated December 4, 2026. Drugs@FDA records the approval of BLA 125486 S-042 (new indication) on December 4, 2026, the same day. Genentech said only that the FDA was expected to decide by December 2026, with no goal date, so no early or late margin is stated.",
    "seo_desc": "Gazyva (obinutuzumab) was approved by the FDA for moderate-to-severe systemic lupus erythematosus in adults receiving standard therapy, per Roche's release of December 4, 2026.",
    "fda_action_date": "2026-12-04",
    "fda_action_source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125486",
