@@ -54693,7 +54693,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Topline results and additional analyses (ASH 2026 LBA-3)",
    "date_quote": "Tuesday, December 15, 8:00 \u2013 8:15am CT",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: Dec 7 release verbatim, Tue Dec 15 8:00 CT; topline was released Oct 19, so readout reworded as a presentation.",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: Dec 7 release verbatim, Tue Dec 15 8:00 CT; topline was released Oct 19, so readout reworded as a presentation. 2027-01-02: checked against readout_iron_2026-10-19-apollo (APOLLO topline, Disc 8-K exhibit 99.1, Oct 19, 2026): this row is the ASH 2026 LBA-3 oral presentation of Dec 15, 2026, a separate event by its own definition, not a duplicate; it is already resolved by the company's Dec 15 results release (resolution, sponsor_release). Nothing published was wrong.",
    "date_history": [
     {
      "date": "2026-12-15",
@@ -60898,6 +60898,206 @@ export default [
    ],
    "ta_basis": "indication named in company source: Moderate to severe hidradenitis suppurativa after inadequate response or intolerance to biologic therapy",
    "listing": "NYSE: ABBV"
+  }
+ },
+ {
+  "id": "readout_tars_2029-12-31-northstar",
+  "t": "TARS",
+  "company": "Tarsus Pharmaceuticals, Inc.",
+  "d": "2029-12-31",
+  "dp": "year",
+  "name": "gildeuretinol Phase 3 Northstar topline results (Stargardt disease)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Stargardt disease",
+   "market_cap_usd": null,
+   "program": "gildeuretinol (once-daily oral)",
+   "trial": "Northstar (global Phase 3)",
+   "guided_precision": "year",
+   "guided_window": "2029",
+   "guided_label": "in 2029",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-03",
+   "guidance_text": "Gildeuretinol: Enrollment continues to progress in the global Phase 3 Northstar trial for the potential treatment of Stargardt disease, with topline results expected in 2029.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "Gildeuretinol: Enrollment continues to progress in the global Phase 3 Northstar trial for the potential treatment of Stargardt disease, with topline results expected in 2029.",
+   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The release (\u201cIRVINE, Calif., November 3, 2026\u201d) says gildeuretinol came with Tarsus's acquisition of Alkeus Pharmaceuticals (closed Sep 4, 2026, acquisitions.json) and that enrollment is ongoing. EDGAR full-text search for gildeuretinol, Nov 4, 2026 to Jan 4, 2027: no hits, so no newer timing.",
+   "date_history": [
+    {
+     "date": "2029-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-03)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Stargardt disease",
+   "listing": "Nasdaq: TARS (Tarsus 8-K exhibit 99.1, November 3, 2026: \u201cNASDAQ: TARS\u201d)"
+  }
+ },
+ {
+  "id": "readout_hrmy_2027-12-31-tempo",
+  "t": "HRMY",
+  "company": "Harmony Biosciences Holdings, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "WAKIX (pitolisant) Phase 3 TEMPO topline data (Prader-Willi syndrome)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Prader-Willi syndrome (PWS)",
+   "market_cap_usd": null,
+   "program": "WAKIX (pitolisant)",
+   "trial": "TEMPO (Phase 3)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-04",
+   "guidance_text": "Topline data expected in mid-2027 and anticipated PDUFA date in 2028",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Topline data expected in mid-2027 and anticipated PDUFA date in 2028",
+   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The quote is a bullet under the release's heading \u201cWAKIX (pitolisant): Phase 3 trial in Prader-Willi syndrome (PWS) (TEMPO)\u201d (\u201cPLYMOUTH MEETING, Pa., November 4, 2026\u201d); the next bullet says completion of TEMPO fulfils the last requirement agreed with the FDA for WAKIX pediatric exclusivity. \u201cMid-2027\u201d is stored as the year 2027, as the site stores every mid-year window. The \u201canticipated PDUFA date in 2028\u201d is not an FDA goal date and is not listed. Harmony's Dec 16, 2026 Neurelis deck (8-K exhibit 99.2) does not mention TEMPO; EDGAR full-text search for Prader-Willi with pitolisant, Nov 5, 2026 to Jan 4, 2027: no Harmony filing. Distinct from the pitolisant HD Phase 3 row (narcolepsy, IH).",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-04)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Prader-Willi syndrome (PWS)",
+   "listing": "Nasdaq: HRMY (Harmony 8-K exhibit 99.1, November 4, 2026: \u201cHarmony Biosciences Holdings, Inc. (Nasdaq: HRMY)\u201d)"
+  }
+ },
+ {
+  "id": "readout_entx_2028-12-31-eb613",
+  "t": "ENTX",
+  "company": "Entera Bio Ltd.",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "EB613 Phase 3 topline results (postmenopausal osteoporosis)",
+  "type": "Readout",
+  "ta": "Musculoskeletal",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005056/exhibit_99-1.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "postmenopausal osteoporosis",
+   "market_cap_usd": null,
+   "program": "EB613 (oral PTH(1-34))",
+   "trial": "EB613 Phase 3 (about 900 postmenopausal women, randomized 2:1)",
+   "guided_precision": "half",
+   "guided_window": "2028-H2",
+   "guided_label": "second half of 2028",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-06",
+   "guidance_text": "Entera is preparing to activate the first clinical site for the Phase 3 study in late 2026, with topline results anticipated in the second half of 2028.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005056/exhibit_99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "Entera is preparing to activate the first clinical site for the Phase 3 study in late 2026, with topline results anticipated in the second half of 2028.",
+   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The release (\u201cTEL AVIV, Israel, November 6, 2026\u201d) says the study \u201cis expected to enroll approximately 900 postmenopausal women with osteoporosis, randomized 2:1 to EB613 (N ~ 600) or placebo (N ~ 300)\u201d, with a primary endpoint of percent change from baseline in total hip BMD at Month 12 that the FDA accepted in June 2026 as able to support the NDA. EDGAR full-text search for EB613, Nov 7, 2026 to Jan 4, 2027: no hits. Entera's 8-K of November 24, 2026 (shareholder meeting) lists the Ordinary Shares (ENTX) on the Nasdaq Capital Market.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-06)"
+    }
+   ],
+   "ta_basis": "indication named in company source: postmenopausal osteoporosis",
+   "listing": "Nasdaq: ENTX (Entera 8-K exhibit 99.1, November 6, 2026: \u201cEntera Bio Ltd. (NASDAQ: ENTX)\u201d)"
+  }
+ },
+ {
+  "id": "readout_abeo_2028-12-31-abo801",
+  "t": "ABEO",
+  "company": "Abeona Therapeutics Inc.",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "ABO-801 Phase 3 topline results (eosinophilic esophagitis)",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/ex99-1.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "eosinophilic esophagitis (EoE)",
+   "market_cap_usd": null,
+   "program": "ABO-801 (formerly APT-1011, fluticasone propionate ODT)",
+   "trial": "planned Phase 3 (start planned Q2 2027)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "by the end of 2028",
+   "guided_form": "8-K exhibit 99.1 (acquisition of APT-1011)",
+   "guided_filed": "2026-11-09",
+   "guidance_text": "Abeona anticipates initiating the planned Phase 3 study in the second quarter of 2027 and, subject to the timing of study initiation and enrollment, currently anticipates topline results by the end of 2028.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "Abeona anticipates initiating the planned Phase 3 study in the second quarter of 2027 and, subject to the timing of study initiation and enrollment, currently anticipates topline results by the end of 2028.",
+   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The release (\u201cCLEVELAND, November 9, 2026\u201d; headline \u201cAbeona Therapeutics\u00ae Acquires Phase 3-Ready APT-1011, Now ABO-801, and Enters Into Agreement for $30 Million Private Placement\u201d) describes ABO-801 as \u201ca once-daily oral disintegrating tablet formulation of fluticasone propionate being developed for EoE\u201d. The study has not started (planned Q2 2027), and the company makes the timing subject to study start and enrollment. EDGAR full-text search for ABO-801, Nov 10, 2026 to Jan 4, 2027: an S-3 (Nov 18) and a Schedule 13D (Dec 30) only, no new timing.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (acquisition of APT-1011) 2026-11-09)"
+    }
+   ],
+   "ta_basis": "indication named in company source: eosinophilic esophagitis (EoE)",
+   "listing": "Nasdaq: ABEO (Abeona 8-K exhibit 99.1, November 9, 2026: \u201cAbeona Therapeutics Inc. (Nasdaq: ABEO)\u201d)"
+  }
+ },
+ {
+  "id": "readout_odtx_2028-12-31-od001-maint",
+  "t": "ODTX",
+  "company": "Odyssey Therapeutics, Inc.",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "OD-001 Phase 2b monotherapy maintenance results (ulcerative colitis)",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526425684/odtx-ex99_2.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "ulcerative colitis",
+   "market_cap_usd": null,
+   "program": "OD-001 (RIPK2 scaffolding inhibitor)",
+   "trial": "OD-001 Phase 2b monotherapy trial (maintenance period)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "8-K exhibit 99.2 (corporate presentation)",
+   "guided_filed": "2026-10-20",
+   "guidance_text": "Phase 2b monotherapy induction results expected in H2 2027 and monotherapy maintenance results expected in 2028",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526425684/odtx-ex99_2.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "monotherapy maintenance results",
+   "date_quote": "Phase 2b monotherapy induction results expected in H2 2027 and monotherapy maintenance results expected in 2028",
+   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The presentation line is on its \u201cMultiple Opportunities\u201d slide. The induction readout of the same Phase 2b (second half of 2027) is already listed as readout_odtx_2027-12-31; this row is the maintenance readout only. Odyssey's release of November 4, 2026 (GlobeNewswire, \u201cBOSTON, Nov. 04, 2026\u201d) repeats the induction timing and gives no maintenance timing, and does not withdraw it; EDGAR full text: no Odyssey filing Nov 5, 2026 to Jan 4, 2027 other than a Schedule 13G/A.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.2 (corporate presentation) 2026-10-20)"
+    }
+   ],
+   "ta_basis": "indication named in company source: ulcerative colitis",
+   "listing": "Nasdaq: ODTX (Odyssey release, November 4, 2026: \u201c(Nasdaq: ODTX)\u201d)"
   }
  }
 ];
