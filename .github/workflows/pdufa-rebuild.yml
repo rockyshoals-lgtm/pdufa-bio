@@ -691,6 +691,12 @@ jobs:
       - name: "Mergers and acquisitions: /acquisitions from the deals file"
         run: python build_acquisitions.py
 
+      # 2027-01-02 (David: "find more readouts we might have missed ... find source for everything"): Phase 3 primary
+      # results announced in 2025, from phase3_results_2025.json (read by hand from company releases and SEC filings, no
+      # network), and its card on /research. Guard: tests/test_phase3_results.py.
+      - name: "Phase 3 results of 2025: /research/phase-3-results-2025"
+        run: python build_phase3_results.py
+
       - name: "Quarantine: record held leads, one issue per new lead, escalate after 2 held runs"
         env:
           GH_TOKEN: ${{ github.token }}
@@ -1878,6 +1884,7 @@ jobs:
           git add -f pdufa_site_src/earnings/data/earnings-dates.csv 2>/dev/null || true   # /earnings download (*.csv is ignored)
           git add -f pdufa_site_src/devices/decisions/data/device-decisions.csv 2>/dev/null || true   # /devices/decisions download (*.csv is ignored)
           git add -f pdufa_site_src/acquisitions/data/biotech-acquisitions.csv 2>/dev/null || true   # /acquisitions download (*.csv is ignored)
+          git add -f pdufa_site_src/research/phase-3-results-2025/phase-3-results-2025.csv 2>/dev/null || true   # its CSV download (*.csv is ignored)
           git add -f pdufa_site_src/research/conference-runup/conference-runup-company-releases.csv 2>/dev/null || true   # study page's company-release rows download (*.csv is ignored)
           # the FDA CRL snapshot capture_crl_corpus.py writes only when the release changed: committed, so a run that cannot
           # reach openFDA reads the newest release, not the August 2026 file (red team of /crl/data, Nov 22)
