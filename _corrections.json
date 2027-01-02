@@ -4315,6 +4315,13 @@
   },
   {
    "date": "2027-01-02",
+   "page": "/api/v1/calendar.ics",
+   "was": "The keyed Pro calendar feed (/api/v1/calendar.ics) put three FDA approvals whose sponsors stated no PDUFA goal date on the day the approval was announced, or on the first trading day after it, until January 2, 2027, though the FDA acted a day earlier: Novartis's Khondaya (ianalumab-bdux) sat on December 15, 2026 though the FDA approved it on December 14; Merck's Lipfendra (enlicitide) sat on July 16, 2026 though the FDA's approval letter is dated July 15; UCB's KYGEVVI (doxecitine and doxribtimine) sat on November 4, 2025 though the FDA's approval letter is dated November 3.",
+   "now": "Each of these entries sits on the FDA's own action day, and its notes name that day and the FDA record for it. A decision known only from the sponsor's announcement would stay on that day with a title that says \"FDA decision announced\" (none in the feed today). Each entry keeps its calendar id and now carries a SEQUENCE number that rises when the entry changes, so a subscriber's calendar moves the existing entry rather than adding a second one. The free feeds (/calendar/pdufa.ics, /calendar.ics and the per-ticker feeds) were corrected the same way the same day.",
+   "source": "FDA Novel Drug Approvals for 2026, no. 59, Khondaya (ianalumab-bdux), approval date 12/14/2026: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026 ; FDA approval letter to Merck Sharp & Dohme, NDA 220848 (Lipfendra), signed 07/15/2026: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220848Orig1s000ltr.pdf ; FDA approval letter to UCB, NDA 219792 (Kygevvi), signed 11/03/2025: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf"
+  },
+  {
+   "date": "2027-01-02",
    "page": "/login",
    "was": "Four contact points named pdufa.bio addresses that no one reads, not the site's working contact mailbox: the sign-in page's error message (shown when sign-in email is not set up), the Pro waitlist service's error message (shown when its storage is down), the contact line in /llms.txt and the contact line in /.well-known/security.txt. A note sent to any of them would have gone unanswered.",
    "now": "All four name the site's working contact mailbox, info at pdufa.bio.",
