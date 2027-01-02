@@ -65539,5 +65539,46 @@ export default [
    "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch."
   },
   "oc": "Met primary endpoint"
+ },
+ {
+  "id": "pdufa_rhhby_2027-07-31_vamikibart",
+  "t": "RHHBY",
+  "company": "Roche Holding AG",
+  "d": "2027-07-31",
+  "dp": "month",
+  "dm": "2027-07",
+  "name": "Vamikibart - uveitic macular edema (MEERKAT, SANDCAT) (BLA)",
+  "type": "PDUFA",
+  "ta": "Ophthalmology",
+  "cap": "Large",
+  "st": "Upcoming",
+  "ua": "2027-01-02T10:30:07Z",
+  "url": "/pdufa/RHHBY-vamikibart",
+  "_d": {
+   "indication": "Uveitic macular edema (UME) in adults",
+   "inn": "vamikibart",
+   "trial": "MEERKAT and SANDCAT",
+   "event_slug": "RHHBY-vamikibart",
+   "source": "Roche media release 2026-10-10 (BLA accepted)",
+   "source_url": "https://www.roche.com/media/releases/med-cor-2026-10-10",
+   "source_quote": "The FDA has accepted Roche's Biologics License Application (BLA), with an approval decision expected by July 2027",
+   "source_note": "Month precision: Roche states that the FDA decision is expected by July 2027, not a day. Read on Roche's own release.",
+   "date_note": "Roche stated the FDA decision as expected by July 2027, with no day. The row is keyed to the month's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "July 2027 (expected by, month stated by the sponsor)",
+   "app_type": "BLA",
+   "app_type_quote": "the U.S. Food and Drug Administration (FDA) has accepted Roche's Biologics License Application (BLA) for vamikibart",
+   "filed_indication": "Uveitic macular edema (UME)",
+   "indication_quote": "Biologics License Application (BLA) for vamikibart for the treatment of UME",
+   "verified_at": "2027-01-02",
+   "listing": "SIX: RO, ROP; OTCQX: RHHBY",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-07-31",
+     "note": "created 2027-01-02 from the sponsor's own statement (release 2026-10-10): by July 2027, month only"
+    }
+   ],
+   "runup_summary": null
+  }
  }
 ];
