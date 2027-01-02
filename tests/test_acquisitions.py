@@ -189,6 +189,10 @@ def main():
     else:
         g, n = page_checks(deals, plant=os.environ.get("PLANT") == "1")
         f += g
+    # *.csv is ignored by git: without its own "git add -f" line the rebuild drops the download and its link is a 404 live
+    wf = io.open(os.path.join(os.path.dirname(SITE), ".github", "workflows", "pdufa-rebuild.yml"), encoding="utf-8").read()
+    if "git add -f pdufa_site_src/acquisitions/data/biotech-acquisitions.csv" not in wf:
+        f.append("the workflow does not force-add biotech-acquisitions.csv")
     for x in f[:40]:
         print("FAIL", x)
     print(f"{'FAIL' if f else 'PASS'}: {len(deals)} deals, {n} pages name one, {len(f)} problem(s)")
