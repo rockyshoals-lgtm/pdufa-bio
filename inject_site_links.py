@@ -85,6 +85,8 @@ SITE_LINKS = [
     # 2026-11-26 (moat: device decisions): FDA device approvals and De Novo grants since 2010, from FDA records
     ("Device approvals", "/devices/decisions"),
     ("Readouts", "/readouts"), ("Conferences", "/conferences"), ("Corrections", "/corrections"),
+    # 2027-01-01 (David: "build out our ... mergers and acquisitions"): biotech deals with terms, status and sources
+    ("Biotech mergers", "/acquisitions"),
     # 2026-12-06 (David's Dec 2 search audit, A9): /llms.txt, the site's guide for AI assistants, was linked only from
     # /developers; a site-wide link lets crawlers and assistants find it from any page (the homepage also sends a
     # Link header to it, pdufa_site_src/vercel.json)
@@ -99,7 +101,7 @@ SITE_LINKS = [
 # tests/test_browse_footer.py fails if one does not.
 SITE_GROUPS = [
     ("Calendar", ["/calendar", "/calendar/2027", "/calendar/2026", "/calendar/2025", "/fda-decisions-today", "/fda-approval-decisions-this-week",
-                  "/fda-this-month", "/earnings", "/learn/what-is-a-pdufa-date"]),
+                  "/fda-this-month", "/earnings", "/acquisitions", "/learn/what-is-a-pdufa-date"]),
     ("Decisions", ["/decisions/2026", "/decisions/2025", "/pdufa-date-changes", "/fda-approval-letters",
                    "/fda-approval-rate"]),
     ("Approvals", ["/fda-approvals", "/fda-approvals/companies", "/fda-approvals/drugs", "/fda-approvals/types",

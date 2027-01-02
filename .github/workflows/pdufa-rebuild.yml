@@ -676,6 +676,12 @@ jobs:
         continue-on-error: true
         run: python build_device_decisions.py || echo "::warning::/devices/decisions not rebuilt this run"
 
+      # 2027-01-01 (David: "build out our into moat of ... mergers and acquisitions"): /acquisitions and its year pages
+      # from acquisitions.json (read by hand from company releases and SEC filings, no network) and this build's dataset,
+      # so the FDA dates shown with a deal move with the calendar. Guard: tests/test_acquisitions.py.
+      - name: "Mergers and acquisitions: /acquisitions from the deals file"
+        run: python build_acquisitions.py
+
       - name: "Quarantine: record held leads, one issue per new lead, escalate after 2 held runs"
         env:
           GH_TOKEN: ${{ github.token }}
@@ -1566,6 +1572,11 @@ jobs:
       # in their browser. After build_follow.py (the hub box sits under the Follow strip). tests/test_changes_box.py.
       - name: "Latest additions box: home, calendar and ticker hubs"
         run: python build_changes_box.py
+
+      # 2027-01-01: each company hub, decision page and goal-date page a deal on /acquisitions touches names that deal
+      # and its status. After build_follow.py, whose strip it sits above. Guard: tests/test_acquisitions.py.
+      - name: "Mergers and acquisitions: name the deal on ticker, decision and goal-date pages"
+        run: python build_acquisitions.py --links
 
       # 2026-11-27: the FDA label record on each approval page matches its page to the dataset, which later steps
       # (fix_dead_internal_links.py, the held-row quarantine) can still change. Write it once more from the final
