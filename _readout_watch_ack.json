@@ -454,7 +454,7 @@
   },
   {
    "id": "readout_sln_2026-12-15",
-   "reason": "2026-12-15: no company results release or company-posted poster found for this presentation (two independent hand passes); served 'Scheduled date passed, no company results release as of 2026-12-15'. Re-checked by resolve_past_readouts.py once December closes and by hand on OMW sweeps; drop this ack when a company result is recorded."
+   "reason": "2027-01-02: presentation given and posted by the company (Oral, Publication 928, Monday, December 14, 2026, session 2:45-4:15 p.m. per the ASH online program; talk 3:30 PM-3:45 PM CT per Silence's Nov 4 release); served as 'Company-posted presentation 2026-12-14' (resolution reviewed by hand and by an independent red team 2027-01-02)."
   },
   {
    "id": "readout_crbu_2026-12-14",

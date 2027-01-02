@@ -82,6 +82,8 @@
   "lorigerlimab-linnet": "/ticker/MGNX",
   "prula-cel": "/ticker/ACET",
   "olevaprubart": "/ticker/IMA",
-  "volrustomig": "/ticker/AZN"
+  "volrustomig": "/ticker/AZN",
+  "tapinarof": "/ticker/OGN",
+  "pediatric-plaque-psoriasis": "/ticker/OGN"
  }
 }
