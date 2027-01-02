@@ -1025,6 +1025,10 @@ jobs:
           # 2026-11-25: /fda-approvals/types (original approvals under the NDA classification code Drugs@FDA prints,
           # with the FDA's MAPP 5018.2 meanings, CSV) from the same cache. tests/test_fda_approvals_types.py.
           python build_fda_approvals_types.py || echo "::warning::/fda-approvals/types not rebuilt this run; tests/test_fda_approvals_types.py checks it against the cache"
+          # 2027-01-02: /fda-approvals/novel (every novel drug CDER approved since 2009, CSV) from
+          # novel_approvals_since_2009.json and _fda_novel_approvals.json; application numbers of new rows come from
+          # the month cache above. tests/test_novel_approvals_since_2009.py.
+          python build_novel_approvals.py || echo "::warning::/fda-approvals/novel not rebuilt this run; tests/test_novel_approvals_since_2009.py checks it against the data"
           python build_fda_approval_weekdays.py || echo "::warning::/research/fda-approval-weekdays not rebuilt"
           # 2026-12-31 (OMW): /research/fda-decisions-2026, the year 2026 summed up from /decisions' rows, the date-changes
           # sources, the 2026 timing census CSV (build_early_decisions.py, above), _fda_novel_approvals.json and the CRL
@@ -1885,6 +1889,7 @@ jobs:
           git add -f pdufa_site_src/devices/decisions/data/device-decisions.csv 2>/dev/null || true   # /devices/decisions download (*.csv is ignored)
           git add -f pdufa_site_src/acquisitions/data/biotech-acquisitions.csv 2>/dev/null || true   # /acquisitions download (*.csv is ignored)
           git add -f pdufa_site_src/research/phase-3-results-2025/phase-3-results-2025.csv 2>/dev/null || true   # its CSV download (*.csv is ignored)
+          git add -f pdufa_site_src/fda-approvals/novel/fda-novel-drug-approvals-since-2009.csv 2>/dev/null || true   # /fda-approvals/novel download (*.csv is ignored)
           git add -f pdufa_site_src/research/conference-runup/conference-runup-company-releases.csv 2>/dev/null || true   # study page's company-release rows download (*.csv is ignored)
           # the FDA CRL snapshot capture_crl_corpus.py writes only when the release changed: committed, so a run that cannot
           # reach openFDA reads the newest release, not the August 2026 file (red team of /crl/data, Nov 22)
