@@ -52,6 +52,24 @@ URL:https://www.pdufa.bio/fda-decision/VNDA-2026-12-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_vnda_2026-10-27-nereus3601@pdufa.bio
+DTSTAMP:20270102T100225Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T100225Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:VNDA Readout: tradipitant (NEREUS) Phase III Study 3601 results (GL
+ P-1-induced vomiting)
+DESCRIPTION:Confirmed date. Area: Gastroenterology. Status: Reported. Outco
+ me: Positive results (company's words). Primary source: https://www.prnews
+ wire.com/news-releases/vanda-pharmaceuticals-announces-positive-results-fr
+ om-study-3601-of-nereus-tradipitant-for-prevention-of-glp-1induced-vomitin
+ g-302920054.html Source: pdufa.bio. Informational only\, not investment ad
+ vice.
+URL:https://www.pdufa.bio/ticker/VNDA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_vnda_2027-09-15@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

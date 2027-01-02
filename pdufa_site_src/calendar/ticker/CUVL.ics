@@ -30,4 +30,20 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_cuvl_2026-12-16-cuv105@pdufa.bio
+DTSTAMP:20270102T100225Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T100225Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:CUVL Readout: afamelanotide (SCENESSE) Phase III CUV105 topline (vi
+ tiligo)
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: N
+ o statistically significant benefit (company's words). Primary source: htt
+ ps://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm
+  Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/CUVL
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

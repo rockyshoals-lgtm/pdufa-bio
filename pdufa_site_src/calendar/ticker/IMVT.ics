@@ -49,4 +49,20 @@ DESCRIPTION:Company guidance or FDA action window is known to the month onl
 URL:https://www.pdufa.bio/ticker/IMVT
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_imvt_2026-11-09-d2tra@pdufa.bio
+DTSTAMP:20270102T100225Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T100225Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:IMVT Readout: IMVT-1402 Phase 2b difficult-to-treat rheumatoid arth
+ ritis Period 2 primary endpoint results
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Outcome: Me
+ t primary endpoint (600 mg dose). Primary source: https://www.sec.gov/Arch
+ ives/edgar/data/1764013/000176401326000121/exhibit9912026119.htm Source: p
+ dufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/IMVT
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

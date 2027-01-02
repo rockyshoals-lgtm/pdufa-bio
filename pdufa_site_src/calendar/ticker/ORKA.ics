@@ -31,6 +31,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_orka_2026-10-26-everlastb@pdufa.bio
+DTSTAMP:20270102T100225Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T100225Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:ORKA Readout: ORKA-001 Phase 2b EVERLAST-B Week 16 results (psorias
+ is)
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: P
+ ositive Week 16 results (company's words). Primary source: https://www.sec
+ .gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm S
+ ource: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ORKA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_orka_2026-12-31@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

@@ -4395,3 +4395,22 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_vxrt_2027-12-31-oral,VXRT,oral COVID-19 vaccine (VXA-CoV2-3.3) Phase 2b COVID-19 trial (sentinel cohort plus main…,row,,left,Guided,
 2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_xbio_2027-06-30-dnase-cart,XBIO,"DNase I with CD19 CAR-T, initial efficacy data, investigator-initiated Phase 1 (large B-cell lymphoma)",row,,entered,,Guided
 2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_xlo_2027-12-31-xtx501,XLO,XTX501 initial Phase 1 data (metastatic non-small cell lung cancer),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_cuvl_2026-12-16-cuv105,CUVL,afamelanotide (SCENESSE) Phase III CUV105 topline (vitiligo),row,,entered,,Reported
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_imvt_2026-11-09-d2tra,IMVT,IMVT-1402 Phase 2b difficult-to-treat rheumatoid arthritis Period 2 primary endpoint results,row,,entered,,Reported
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_jnj_2026-11-10-caplyta452,JNJ,lumateperone (CAPLYTA) Phase 3 Study 452 topline (bipolar mania),row,,entered,,Reported
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_knsa_2027-12-31-pastorale,KNSA,KPL-387 Phase 3 PASTORALE data (recurrent pericarditis),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_mirm_2026-10-12-expand,MIRM,maralixibat (LIVMARLI) Phase 3 EXPAND topline (cholestatic pruritus),row,,entered,,Reported
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_orka_2026-10-26-everlastb,ORKA,ORKA-001 Phase 2b EVERLAST-B Week 16 results (psoriasis),row,,entered,,Reported
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2027-12-31-brivekimig,SNY,brivekimig Phase 2 data (hidradenitis suppurativa),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2027-12-31-fitusiran,SNY,"fitusiran Phase 3 data, 12 years and older (hemophilia A/B)",row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2027-12-31-lunsekimig,SNY,lunsekimig Phase 2 data (high-risk asthma),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2027-12-31-riliprubart,SNY,riliprubart Phase 3 data (CIDP),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2027-12-31-sp0202,SNY,SP0202 pneumococcal vaccine Phase 3 data,row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2027-12-31-sp0218,SNY,SP0218 yellow fever vaccine Phase 3 data,row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2028-12-31-duvakitug,SNY,duvakitug Phase 3 data (ulcerative colitis),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2028-12-31-frexalimab-rms,SNY,frexalimab Phase 3 data (relapsing multiple sclerosis),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2028-12-31-frexalimab-spms,SNY,frexalimab Phase 3 data (secondary progressive multiple sclerosis),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2028-12-31-sarclisa-smm,SNY,Sarclisa (isatuximab) Phase 3 data (smouldering multiple myeloma),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2028-12-31-wayrilz-igg4,SNY,Wayrilz (rilzabrutinib) Phase 3 data (IgG4-related disease),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_sny_2028-12-31-wayrilz-waiha,SNY,Wayrilz (rilzabrutinib) Phase 3 data (warm autoimmune hemolytic anemia),row,,entered,,Guided
+2027-01-02 04:32 ET,4957a2201072c3bd7dabfeeb3b99a454615319fb,readout_vnda_2026-10-27-nereus3601,VNDA,tradipitant (NEREUS) Phase III Study 3601 results (GLP-1-induced vomiting),row,,entered,,Reported

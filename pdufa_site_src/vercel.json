@@ -3835,11 +3835,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/fitusiran",
-   "destination": "/drug/qfitlia",
-   "permanent": true
-  },
-  {
    "source": "/drug/fixed-duration-monotherapy",
    "destination": "/drug/zynlonta",
    "permanent": true
@@ -4025,6 +4020,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/isatuximab",
+   "destination": "/drug/sarclisa",
+   "permanent": true
+  },
+  {
    "source": "/drug/isatuximab-irfc",
    "destination": "/drug/sarclisa-escena",
    "permanent": true
@@ -4155,11 +4155,6 @@
    "permanent": true
   },
   {
-   "source": "/drug/lumateperone",
-   "destination": "/drug/caplyta",
-   "permanent": true
-  },
-  {
    "source": "/drug/lunsotogene-parvec-cwha",
    "destination": "/drug/otarmeni",
    "permanent": true
@@ -4177,11 +4172,6 @@
   {
    "source": "/drug/mar002-phase",
    "destination": "/drug/mar002",
-   "permanent": true
-  },
-  {
-   "source": "/drug/maralixibat",
-   "destination": "/drug/livmarli",
    "permanent": true
   },
   {
