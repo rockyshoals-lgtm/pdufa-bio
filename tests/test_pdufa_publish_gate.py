@@ -81,6 +81,8 @@ SPONSOR_HOSTS = {
     "AZN": ("astrazeneca.com",),
     # 2026-12-26 (OMW 2027 mining): zasocitinib NDA cited to Takeda's own release
     "TAK": ("takeda.com",),
+    # 2027-01-01 (OMW 2027 mining): MIUDELLA sNDA (PDUFA Q2 2027) cited to Organon's own release
+    "OGN": ("organon.com",),
 }
 
 SUPP = re.compile(r"\bs(?:nda|bla)s?\b|\bsupplemental\s+(?:nda|bla|new drug application|biologics? license application)", re.I)

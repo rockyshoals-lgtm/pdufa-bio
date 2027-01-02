@@ -393,6 +393,7 @@ def meta(url_path):
                            ("/decisions", ("daily", "0.9")),
                            ("/readouts", ("daily", "0.8")),
                            ("/adcomm", ("daily", "0.8")),
+                           ("/acquisitions", ("daily", "0.7")),
                            ("/fda-decision/", ("monthly", "0.7")),
                            ("/pdufa/", ("weekly", "0.7")),
                            ("/ticker/", ("weekly", "0.5")),

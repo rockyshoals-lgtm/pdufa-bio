@@ -41076,8 +41076,8 @@ export default [
   "ta": "Immunology",
   "cap": "",
   "st": "Guided",
-  "url": "https://ir.abivax.com/news-releases/news-release-details/abivax-presents-business-updates-and-first-half-2026-financial",
-  "ua": "2026-11-27T00:36:09Z",
+  "url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm",
+  "ua": "2027-01-02T07:30:00Z",
   "_d": {
    "nct_id": null,
    "indication": "Crohn's disease",
@@ -41087,20 +41087,30 @@ export default [
    "guided_precision": "year",
    "guided_window": "2027",
    "guided_label": "Mid-2027",
-   "guided_form": "press release",
-   "guided_filed": "2026-09-21",
+   "guided_form": "6-K exhibit (third quarter 2026 results release)",
+   "guided_filed": "2026-12-14",
    "guidance_text": "Mid-2027 \u2013 Topline results from the Phase 2b ENHANCE-CD induction trial evaluating obefazimod in CD",
-   "source_url": "https://ir.abivax.com/news-releases/news-release-details/abivax-presents-business-updates-and-first-half-2026-financial",
-   "source": "company guidance (company release)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm",
+   "source": "company guidance (SEC filing)",
    "readout_described": "topline results",
-   "red_team": "2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Re-opened Abivax's own release dated Sept 21, 2026: 'Mid-2027 \u2013 Topline results from the Phase 2b ENHANCE-CD induction trial evaluating obefazimod in CD'. Checked the Nov 20 and Nov 24 2026 releases: no different ENHANCE-CD timing.",
+   "red_team": "2027-01-02: re-read Abivax's Q3 2026 results release (6-K; Paris, December 14, 2026, 10:05 PM CET; Euronext Paris and Nasdaq: ABVX): it lists one 2027 readout, the same ENHANCE-CD line. 2026-11-26: source re-opened by an independent red-team pass; quote, program, timing and date checked. Re-opened Abivax's own release dated Sept 21, 2026: 'Mid-2027 \u2013 Topline results from the Phase 2b ENHANCE-CD induction trial evaluating obefazimod in CD'. Checked the Nov 20 and Nov 24 2026 releases: no different ENHANCE-CD timing.",
    "date_history": [
     {
      "date": "2027-12-31",
      "note": "created 2026-11-26 from the company's own statement (press release 2026-09-21)"
+    },
+    {
+     "date": "2027-12-31",
+     "changed": "2027-01-02",
+     "why": "Re-sourced to the company's newer statement (6-K, Q3 2026 results release, December 14, 2026), which repeats the milestone word for word; was the September 21, 2026 release; window unchanged."
     }
    ],
-   "ta_basis": "Company release: indication stated as Crohn's disease"
+   "ta_basis": "Company release: indication stated as Crohn's disease",
+   "prior_source": {
+    "url": "https://ir.abivax.com/news-releases/news-release-details/abivax-presents-business-updates-and-first-half-2026-financial",
+    "filed": "2026-09-21",
+    "form": "press release"
+   }
   }
  },
  {
@@ -59085,6 +59095,59 @@ export default [
     "quote": "(Optimizing Acute Stress Reaction Interventions With TNX-102 SL - OASIS)",
     "note": "Registry record for OASIS (phase PHASE2, sponsor University of North Carolina, Chapel Hill; Tonix a collaborator).",
     "checked": "2027-01-01"
+   }
+  }
+ },
+ {
+  "id": "readout_stok_2027-09-30-emperor",
+  "t": "STOK",
+  "company": "Stoke Therapeutics, Inc.",
+  "d": "2027-09-30",
+  "dp": "quarter",
+  "name": "zorevunersen (STK-001) Phase 3 EMPEROR data readout (Dravet syndrome)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526437775/stok-ex99_1.htm",
+  "ua": "2027-01-02T07:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Dravet syndrome",
+   "market_cap_usd": null,
+   "program": "zorevunersen (STK-001)",
+   "trial": "EMPEROR (Phase 3, NCT06872125)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q3",
+   "guided_label": "in the third quarter of 2027",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-10-29",
+   "guidance_text": "a data readout is anticipated in the third quarter of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1623526/000119312526437775/stok-ex99_1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "data readout from the primary analysis population",
+   "date_quote": "a data readout is anticipated in the third quarter of 2027.",
+   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own filing. The release (\u201cBEDFORD, Mass., October 29, 2026\u201d) says enrollment of the 162 patients in the primary analysis population (U.S., U.K. and Japan) completed in June 2026 and that \u201ca data readout from these patients is anticipated in the third quarter of 2027\u201d; its \u201cAbout the Phase 3 EMPEROR Study\u201d paragraph names \u201cThe Phase 3 EMPEROR Study (NCT06872125)\u201d, a global, double-blind, sham-controlled study with a Week 28 primary endpoint in the U.S.; Europe and China finished enrolling in August and October 2026. The CEO quote reads \u201cWe look forward to the Phase 3 data readout in the third quarter of 2027\u201d. Stoke develops zorevunersen with Biogen (Stoke: U.S., Canada, Mexico; Biogen: rest of world); Biogen's own row readout_biib_2027-09-30 gives the same quarter from Biogen's release. EDGAR full-text search for zorevunersen, Nov 1, 2026 to Jan 4, 2027: only Stoke's 10-Q of Nov 3, 2026; no later timing. ClinicalTrials.gov NCT06872125 (read 2027-01-02): Phase 3, Active, not recruiting, sponsor Stoke, enrollment 170 (estimated), primary completion 2027-03 (estimated, record verified 2026-08).",
+   "date_history": [
+    {
+     "date": "2027-09-30",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-10-29)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Dravet syndrome",
+   "listing": "Nasdaq: STOK (Stoke 8-K exhibit 99.1, October 29, 2026: \u201cStoke Therapeutics, Inc. (Nasdaq: STOK)\u201d)",
+   "registry_context": {
+    "nct": "NCT06872125",
+    "phase": "PHASE3",
+    "sponsor": "Stoke Therapeutics, Inc",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "pcd": "2027-03",
+    "checked": "2027-01-02",
+    "note": "context only; the row's window is the company's statement"
+   },
+   "partner_row": {
+    "id": "readout_biib_2027-09-30",
+    "note": "same trial listed under Biogen (partner) from Biogen's own release"
    }
   }
  }
