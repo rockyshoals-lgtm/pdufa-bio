@@ -61,3 +61,31 @@ def label(row):
     """'FDA decision expected by January 10, 2027, per Genentech' or None."""
     x = expected_by(row)
     return f"FDA decision expected by {long_day(x['day'])}, per {x['who']}" if x else None
+
+
+# ---- decided rows (2027-01-02, coordinator's call after #1113) -------------------------------------------------
+# A company's exact "expected to decide by" day stays in the early-or-late count as the goal date (the FDA's
+# giredestrant + everolimus notice, "4 weeks ahead of the FDA goal date", matches Genentech's "by December 18"),
+# but the pages say what the day is: "before the October 9, 2026 date Genentech expected a decision by". A row where
+# the FDA itself names the goal (_d.goal_named_by_fda, the FDA's own words) keeps "goal date".
+
+
+def expected_by_day(row):
+    """{'who', 'quote', 'day'} for any day-precision PDUFA row (open or decided) whose date source is only an
+    expected-by line, unless the FDA itself names the goal. None otherwise."""
+    if not row or row.get("type") != "PDUFA" or str(row.get("dp") or "day") != "day":
+        return None
+    d = row.get("_d") or {}
+    if d.get("goal_unsourced") or d.get("goal_named_by_fda"):
+        return None
+    quotes = [str(d.get(k) or "") for k in ("source_quote", "date_quote", "goal_source_quote")]
+    quotes = [q for q in quotes if q]
+    if not quotes or any(GOAL_WORDS.search(q) for q in quotes) or not EXPECTED_BY.search(quotes[0]):
+        return None
+    return {"who": _who(d.get("source")), "quote": quotes[0], "day": str(row.get("d") or "")[:10]}
+
+
+def by_phrase(row):
+    """'the October 9, 2026 date Genentech expected a decision by' or None."""
+    x = expected_by_day(row)
+    return f"the {long_day(x['day'])} date {x['who']} expected a decision by" if x else None

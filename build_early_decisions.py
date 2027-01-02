@@ -30,6 +30,7 @@ except Exception:
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
 sys.path.insert(0, HERE)
+import goal_wording as GW  # noqa: E402  (2027-01-02 OMW)
 from site_windows import earliness_allowed  # noqa: E402  -- the one owner of "may we measure"
 from copyright_year import COPYRIGHT_YEAR   # footer year = build's Eastern year (2027-01-01)
 OUT = os.path.join(SITE, "research", "fda-decision-timing")
@@ -204,6 +205,8 @@ def collect(year):
                     "slug": f"{tk}-{actual}",
                     "fda_url": dd.get("fda_action_source_url") or "",
                     "fda_record": dd.get("fda_action_record") or "",
+                    # 2027-01-02 (coordinator's call): the company gave only a day it expected a decision by
+                    "expected_by": (GW.expected_by_day(r) or {}).get("who", ""),
                     # one FDA action = one observation (see below)
                     "key": dd.get("fda_action_record") and (dd.get("fda_action_record"), measured)
                            or (goal, measured, re.sub(r"[^a-z]", "", str(r.get("name") or "").lower())[:12])})
@@ -272,6 +275,18 @@ def main():
         + "; ".join(f'<b>{esc(r["ticker"])}</b> <a href="{esc(r["fda_url"])}" rel="noopener">'
                     f'{esc(r["fda_record"] or "FDA record")}</a>' for r in rec if r.get("fda_url"))
         + '. The full list, with every letter: <a href="/fda-approval-letters">FDA approval letters</a>.</div>')
+    # 2027-01-02 (coordinator's call): say which goal dates are a company's "expected to decide by" day
+    _eb = [r for r in rec if r.get("expected_by")]
+    records += (
+        f'<h2>Where each goal date comes from</h2><div class="note" style="font-size:13.5px;color:#9db3d4;'
+        f'line-height:1.8">Goal dates come from the company\'s own filing or release. Where a company gave only an exact '
+        f'day by which it expected an FDA decision, without calling it a PDUFA date or goal date, that day is used as '
+        f'the goal date'
+        + (f': {len(_eb)} of the {n} decisions here. '
+           + "; ".join(f'<b>{esc(r["ticker"])}</b> <a href="/fda-decision/{esc(r["slug"])}">{esc(str(r["drug"])[:40])}</a> '
+                       f'({esc(r["expected_by"])}, {esc(pretty(r["goal"]))})' for r in _eb)
+           + '.' if _eb else '; none of the decisions here rests on such a day.')
+        + ' Their pages name the day as the date the company expected a decision by. A month alone is never used.</div>')
     if enough:
         # 2026-12-24 (SEO thread): AI answers to "what percentage of drugs are approved on their PDUFA date" quote a
         # share; the counts now carry theirs. Shares of these decisions' timing only: approvals and CRLs alike, not a rate

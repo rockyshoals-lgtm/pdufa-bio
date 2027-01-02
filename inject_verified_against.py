@@ -32,6 +32,8 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
+sys.path.insert(0, HERE)
+import goal_wording as GW  # noqa: E402  (2027-01-02 OMW)
 B, E = "<!--VERIFIED:BEGIN-->", "<!--VERIFIED:END-->"
 MON = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
        "November", "December"]
@@ -93,7 +95,11 @@ def line(r):
         parts.append(a)
     goal = r.get("d")
     if goal and str(r.get("dp") or "day") == "day" and not d.get("goal_unsourced") and (d.get("source") or d.get("source_url")):
-        parts.append(f"Goal date {pretty(goal)} ({link(short_source(d.get('source') or 'sponsor filing'), d.get('source_url'))})")
+        _eb = GW.expected_by_day(r)
+        # 2027-01-02 (coordinator's call): the early-or-late figures use the company's expected-by day as the goal
+        # date; the line says what that day is
+        parts.append(f"Goal date {pretty(goal)}" + (f", the day {_eb['who']} expected a decision by" if _eb else "")
+                     + f" ({link(short_source(d.get('source') or 'sponsor filing'), d.get('source_url'))})")
     elif goal and str(r.get("dp") or "day") == "day" and not d.get("goal_unsourced"):
         parts.append(f"Goal date {pretty(goal)} (source not recorded on this row)")
     elif (goal and str(r.get("dp")) == "month" and not d.get("goal_unsourced") and (d.get("source") or d.get("source_url"))

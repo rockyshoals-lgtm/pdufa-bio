@@ -182,6 +182,9 @@ MORE_HUBS = [
     ("/research/phase-3-results-2025", "Phase 3 and Phase 2/3 trials whose primary result was announced in 2025: company, "
                                        "drug, trial, registry number, date, whether the primary endpoint was met, the "
                                        "result in one sentence, and the company release or SEC filing for each (CSV)"),
+    ("/fda-approvals/novel", "every novel drug the FDA's drug center (CDER) has approved since 2009, by year: brand, active "
+                             "ingredient, approval date, application number linked to its FDA record, and the count for "
+                             "each year (CSV)"),
     ("/fda-application", "one page per FDA application (/fda-application/nda-NNNNNN): brand, ingredient, code names, "
                          "FDA applicant and owner, FDA facts from the Orange Book"),
     ("/condition", "upcoming PDUFA decisions and readouts grouped by therapeutic area"),
