@@ -53,6 +53,16 @@ def pretty(iso):
     return f"{MON[m - 1]} {d}, {y}"
 
 
+def act_day(r):
+    """The day that puts a decision in a year: the FDA's recorded action day, else the day held on the row.
+
+    2027-01-01: the year was read off the page's own date (the announcement day where the two differ), so an FDA
+    action of December 31 announced on January 4 would have been counted in the new year and been missing from the
+    year the FDA acted in. The since-2024 page already counts by the FDA's day."""
+    fda = str((r.get("_d") or {}).get("fda_action_date") or "")[:10]
+    return fda if re.match(r"^\d{4}-\d{2}-\d{2}$", fda) else str(r.get("dcd") or "")[:10]
+
+
 def collect_all(year):
     """Every `year` Decided row carrying both dates, sourced or not, with the reason if not.
 
@@ -70,7 +80,7 @@ def collect_all(year):
         if r.get("dp") != "day":
             continue                       # see collect(): precision, not format
         if not re.match(r"^\d{4}-\d{2}-\d{2}$", goal) or \
-           not re.match(r"^\d{4}-\d{2}-\d{2}$", actual) or not actual.startswith(str(year)):
+           not re.match(r"^\d{4}-\d{2}-\d{2}$", actual) or not act_day(r).startswith(str(year)):
             continue
         tk = str(r.get("t") or "").upper()
         page = os.path.join(SITE, "fda-decision", f"{tk}-{actual}", "index.html")
@@ -99,7 +109,7 @@ def provenance_exclusions(year):
     for r in rows:
         if r.get("type") != "PDUFA" or str(r.get("st", "")).lower() != "decided":
             continue
-        if not str(r.get("dcd") or "").startswith(str(year)):
+        if not act_day(r).startswith(str(year)):
             continue
         d = r.get("_d") or {}
         tk = str(r.get("t") or "").upper()
@@ -162,7 +172,7 @@ def collect(year):
         if not re.match(r"^\d{4}-\d{2}-\d{2}$", goal) or \
            not re.match(r"^\d{4}-\d{2}-\d{2}$", actual):
             continue
-        if not actual.startswith(str(year)):
+        if not act_day(r).startswith(str(year)):
             continue
         tk = str(r.get("t") or "").upper()
         page = os.path.join(SITE, "fda-decision", f"{tk}-{actual}", "index.html")
@@ -346,6 +356,27 @@ def main():
               f'came before the goal date; for the rest we do not know, and we would rather say '
               f'so than publish a number that reads better than the evidence.</div>')
 
+    # 2027-01-01 (David: "look at the quotes we are getting and buildout around that"): writers quote this page's count,
+    # often an earlier size of it. Once the year is over the page says so, says what can still join, says which months
+    # the count leans on, and lists every size it has had with the day it was first published (timing_versions.py).
+    from site_dates import eastern_today
+    from timing_versions import record, table
+    built = eastern_today().isoformat()
+    closed = built[:4] > str(a.year)
+    versions = record(str(a.year), n, len(early), len(onday), len(late), built, write=not a.dry_run)
+    june = sum(1 for r in rec if r["actual"] >= f"{a.year}-06-01")
+    first = min(r["actual"] for r in rec)
+    status = (f'<p class="sub" data-timing="closed">{a.year} is a finished year: this count covers FDA actions dated '
+              f'January 1 to December 31, {a.year}, as of {esc(pretty(built))}. A decision from {a.year} can still join if '
+              f'the FDA posts its record of the action day later; every earlier size of the count is listed '
+              f'<a href="#versions">below</a>. '
+              f'Decisions the FDA makes in {a.year + 1} are counted in '
+              f'<a href="/research/fda-decision-timing/{a.year + 1}">the {a.year + 1} running count</a>.</p>'
+              if closed else "")
+    status += (f'<p class="note" data-timing="coverage">The earliest FDA action counted is dated {esc(pretty(first))}, and '
+               f'{june} of the {n} are dated June {a.year} or later: this archive holds few day-exact goal dates for '
+               f'decisions made before then, so the count says little about the first months of {a.year}.</p>')
+
     # 2026-12-07: within Bing's 70 characters (title_fit.TITLE_LIMIT)
     title = f"Does the FDA decide on the PDUFA date? {a.year} goal date vs actual"
     desc = (f"For {n} sourced {a.year} FDA decisions we hold both the PDUFA goal date and the "
@@ -428,7 +459,8 @@ def main():
         f'is its row count; every earlier version stays at its own address'
         + (": " + ", ".join(f'<a href="/research/fda-decision-timing/{v_}">{re.search(r"-(v\d+)\.csv$", v_).group(1)}</a>'
                            for v_ in older) if older else "")
-        + '.</div>')
+        + '.</div>'
+        + table(versions, a.year, "/research/fda-decision-timing/fda-decision-timing-{y}-v{n}.csv", SITE))
     jsonld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage",
                          "mainEntity": [{"@type": "Question", "name": q,
                                          "acceptedAnswer": {"@type": "Answer",
@@ -440,7 +472,7 @@ def main():
         f'<div style="color:#9db3d4;font-size:14px;margin-top:6px">{ans}</div></div>'
         for q, ans in qa)
 
-    page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="https://www.pdufa.bio/research/fda-decision-timing"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#02060d"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="https://www.pdufa.bio/research/fda-decision-timing"><style>*{{box-sizing:border-box}}body{{margin:0;background:#02060d;color:#f2f6fc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.5}}a{{color:#6fb6ff;text-decoration:none}}a:hover{{text-decoration:underline}}.wrap{{max-width:820px;margin:0 auto;padding:22px 18px 60px}}.top{{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1a3358;padding-bottom:12px}}.brand{{font-size:19px;font-weight:800}}.brand b{{color:#e3ba5e}}.nav a{{color:#a7bcd9;font-size:13px;margin-left:14px}}h1{{font-size:27px;line-height:1.18;margin:10px 0 6px}}h2{{font-size:18px;color:#e3ba5e;margin:26px 0 8px}}.bc{{font-size:12px;color:#94a9c9;margin:16px 0 4px}}.bc a{{color:#94a9c9}}.sub{{color:#a7bcd9;font-size:15px}}.note{{font-size:12px;color:#94a9c9;line-height:1.6}}footer{{border-top:1px solid #1a3358;margin-top:34px;padding-top:16px;font-size:11.5px;color:#94a9c9;line-height:1.6}}footer b{{color:#a7bcd9}}</style><script type="application/ld+json">{jsonld}</script><script type="application/ld+json">{json.dumps(ds_ld, ensure_ascii=False)}</script></head><body><div class="wrap"><div class="top"><a class="brand" href="/">pdufa<b>.bio</b></a><div class="nav"><a href="/calendar">Calendar</a><a href="/decisions">Decisions</a><a href="/readouts">Readouts</a><a href="/research">Research</a></div></div><div class="bc"><a href="/">Home</a> &rsaquo; <a href="/research">Research</a> &rsaquo; Decision timing</div><h1>Does the FDA decide on the PDUFA date?</h1><div class="sub">{headline}{med}</div><h2>Every {a.year} sourced decision, goal date vs actual</h2>{rows}{records}<div class="note" style="margin-top:10px"><b>What is counted:</b> {a.year} decisions where this archive holds the PDUFA goal date, the actual FDA action date, and a primary source we link on the decision page. Decisions inferred from share-price behaviour are excluded. 2024 and 2025 are counted on <a href="/research/fda-decision-timing/since-2024">a separate page</a>, from a census researched for that purpose with its own candidate list and a comparable two-document rule; this page's 2026 rows are included there unchanged.</div>{disclosure}<h2>Questions</h2>{faq}<p class="note">Historical record of specific decisions, each linked to its source. Not a prediction about any pending application, and not investment advice.</p><footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is an independent publication with no affiliation with, endorsement by, sponsorship by, or connection to the U.S. Food and Drug Administration. <b>Informational and educational purposes only. Not investment advice.</b> Verify every date and outcome against primary FDA, SEC or company filings.<br><br>&copy; {COPYRIGHT_YEAR} pdufa.bio. All rights reserved.</footer></div><script src="/cmdk.js" defer></script></body></html>"""
+    page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="https://www.pdufa.bio/research/fda-decision-timing"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#02060d"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="https://www.pdufa.bio/research/fda-decision-timing"><style>*{{box-sizing:border-box}}body{{margin:0;background:#02060d;color:#f2f6fc;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.5}}a{{color:#6fb6ff;text-decoration:none}}a:hover{{text-decoration:underline}}.wrap{{max-width:820px;margin:0 auto;padding:22px 18px 60px}}.top{{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1a3358;padding-bottom:12px}}.brand{{font-size:19px;font-weight:800}}.brand b{{color:#e3ba5e}}.nav a{{color:#a7bcd9;font-size:13px;margin-left:14px}}h1{{font-size:27px;line-height:1.18;margin:10px 0 6px}}h2{{font-size:18px;color:#e3ba5e;margin:26px 0 8px}}.bc{{font-size:12px;color:#94a9c9;margin:16px 0 4px}}.bc a{{color:#94a9c9}}.sub{{color:#a7bcd9;font-size:15px}}.note{{font-size:12px;color:#94a9c9;line-height:1.6}}footer{{border-top:1px solid #1a3358;margin-top:34px;padding-top:16px;font-size:11.5px;color:#94a9c9;line-height:1.6}}footer b{{color:#a7bcd9}}</style><script type="application/ld+json">{jsonld}</script><script type="application/ld+json">{json.dumps(ds_ld, ensure_ascii=False)}</script></head><body><div class="wrap"><div class="top"><a class="brand" href="/">pdufa<b>.bio</b></a><div class="nav"><a href="/calendar">Calendar</a><a href="/decisions">Decisions</a><a href="/readouts">Readouts</a><a href="/research">Research</a></div></div><div class="bc"><a href="/">Home</a> &rsaquo; <a href="/research">Research</a> &rsaquo; Decision timing</div><h1>Does the FDA decide on the PDUFA date?</h1><div class="sub">{headline}{med}</div>{status}<h2>Every {a.year} sourced decision, goal date vs actual</h2>{rows}{records}<div class="note" style="margin-top:10px"><b>What is counted:</b> {a.year} decisions where this archive holds the PDUFA goal date, the actual FDA action date, and a primary source we link on the decision page. Decisions inferred from share-price behaviour are excluded. 2024 and 2025 are counted on <a href="/research/fda-decision-timing/since-2024">a separate page</a>, from a census researched for that purpose with its own candidate list and a comparable two-document rule; this page's 2026 rows are included there unchanged.</div>{disclosure}<h2>Questions</h2>{faq}<p class="note">Historical record of specific decisions, each linked to its source. Not a prediction about any pending application, and not investment advice.</p><footer><b>Not affiliated with or endorsed by the FDA.</b> pdufa.bio is an independent publication with no affiliation with, endorsement by, sponsorship by, or connection to the U.S. Food and Drug Administration. <b>Informational and educational purposes only. Not investment advice.</b> Verify every date and outcome against primary FDA, SEC or company filings.<br><br>&copy; {COPYRIGHT_YEAR} pdufa.bio. All rights reserved.</footer></div><script src="/cmdk.js" defer></script></body></html>"""
 
     if a.dry_run:
         print("DRY RUN -- not written")
