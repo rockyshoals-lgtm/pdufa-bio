@@ -874,6 +874,14 @@ jobs:
       - name: Rebuild the ticker hubs (decided events must leave the upcoming lists)
         run: python build_ticker_hubs.py
 
+      # 2027-01-02 (upkeep red team of the 1096-1099 batch): a device row links its company's ticker hub only when the
+      # hub exists, and the device step above runs before the step that writes new hubs. A batch that gives a device
+      # company its first hub (TFX, OPK) then left the year pages one link short of the rows tests/test_device_decisions.py
+      # rebuilds at the end, and the guard blocked the run. Build the device pages again once the hubs exist.
+      - name: "Device decisions again, now that this run's new ticker hubs exist"
+        continue-on-error: true
+        run: python build_device_decisions.py || echo "::warning::/devices/decisions not rebuilt after the ticker hubs"
+
       # 2026-11-25 (red team): the /tickers A-Z index was built by hand in August and never in this
       # workflow, so it showed 26 goal dates that had passed as each company's next catalyst and listed
       # 208 of 367 ticker hubs. --refresh rewrites only its counts and rows; the normalisers below keep the
