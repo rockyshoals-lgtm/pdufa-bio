@@ -1868,6 +1868,7 @@ jobs:
           git add -f pdufa_site_src/fda-approvals/data/approvals-by-type.csv 2>/dev/null || true   # /fda-approvals/types download (*.csv is ignored)
           git add -f pdufa_site_src/earnings/data/earnings-dates.csv 2>/dev/null || true   # /earnings download (*.csv is ignored)
           git add -f pdufa_site_src/devices/decisions/data/device-decisions.csv 2>/dev/null || true   # /devices/decisions download (*.csv is ignored)
+          git add -f pdufa_site_src/acquisitions/data/biotech-acquisitions.csv 2>/dev/null || true   # /acquisitions download (*.csv is ignored)
           git add -f pdufa_site_src/research/conference-runup/conference-runup-company-releases.csv 2>/dev/null || true   # study page's company-release rows download (*.csv is ignored)
           # the FDA CRL snapshot capture_crl_corpus.py writes only when the release changed: committed, so a run that cannot
           # reach openFDA reads the newest release, not the August 2026 file (red team of /crl/data, Nov 22)
