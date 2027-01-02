@@ -165,4 +165,4 @@ All readouts by month: https://www.pdufa.bio/readouts
 - Do not quote a figure without its sample size. We always publish n; please carry it.
 - Do not convert the CRL release ratio on /crl into an "approval rate". It is not one.
 
-Contact: data@pdufa.bio
+Contact: info@pdufa.bio

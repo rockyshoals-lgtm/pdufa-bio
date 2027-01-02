@@ -14,6 +14,9 @@ Rules, the same as /calendar.ics (build_calendar_feed.py):
   * All-day events on the Eastern date the FDA goal is published for. A goal known only to a month or quarter spans
     that whole window and its title starts with "~"; it is never put on an invented day. A goal known only to a year,
     or not announced, is left out of the calendar (the page still lists it).
+  * A decided goal's entry sits on the FDA's own action day wherever an FDA letter or record gives one
+    (_d.fda_action_date), with the sponsor's announcement day named in the notes; a decision known only from the
+    announcement stays on that day and its title says "announced" (2027-01-01, decision_day).
   * The UID is one per application (ticker + drug), never the date, so a moved or extended goal date updates the
     same event in a subscriber's calendar instead of adding a second one, and a decision replaces it with the outcome.
   * Every event's notes carry the primary source for the date (and for the outcome, once decided) and the
@@ -87,6 +90,24 @@ def uid(r, seen):
         key += "|" + str(r.get("d") or "")
     seen.add(key)
     return "pdufa-" + hashlib.sha1(key.encode("utf-8")).hexdigest()[:20] + "@pdufa.bio"
+
+
+def decision_day(r):
+    """(event day, announcement day, announced_only) for a decided row.
+
+    2027-01-01 (OMW): the event sits on the FDA's own action day wherever an FDA letter or record gives one
+    (_d.fda_action_date), so a calendar app that shows only titles no longer puts Praxis's relutrigine CRL on Dec 15
+    (the release) though the FDA's letter is dated Dec 14. The announcement day is named in the notes. A row dated only
+    by the sponsor's announcement (_d.decision_date_unsourced) stays on that day and is labelled "announced". The
+    event's UID is the row's, never the date, so moving it updates the same entry in a subscriber's calendar."""
+    dd = r.get("_d") or {}
+    ann = str(dd.get("announcement_date") or r.get("dcd") or r.get("d") or "")[:10]
+    fad = str(dd.get("fda_action_date") or "")[:10]
+    if dd.get("decision_date_unsourced"):
+        return ann, ann, True
+    if DAY.match(fad):
+        return fad, ann, False
+    return ann, ann, False
 
 
 def page_url(r):
@@ -173,9 +194,11 @@ def event(r, kind, today, uid_, partners=()):
         tk_all = tk
 
     if kind == "decided":
-        when = str(dd.get("announcement_date") or r.get("dcd") or d)[:10]
-        pkey = str(r.get("dcd") or d)[:10]   # 2026-12-24 (OMW): the page key; the event sits on the release's own day
-        s, end = dt.date.fromisoformat(when), dt.date.fromisoformat(when) + dt.timedelta(days=1)
+        # 2027-01-01 (OMW): the event sits on the FDA's action day where an FDA letter or record gives one, else on
+        # the announcement day (decision_day); `when` stays the announcement day the notes name
+        on, when, announced_only = decision_day(r)
+        pkey = str(r.get("dcd") or d)[:10]   # 2026-12-24 (OMW): the page key
+        s, end = dt.date.fromisoformat(on), dt.date.fromisoformat(on) + dt.timedelta(days=1)
         k = decision_kind(r)
         dsrc = U.https(dd.get("decision_source_url")) or U.https(dd.get("fda_action_source_url"))
         caveat = {"inferred": ", inferred from the stock's move, not read from a document",
@@ -199,7 +222,7 @@ def event(r, kind, today, uid_, partners=()):
         dpage = os.path.join(SITE, "fda-decision", f"{tk}-{pkey}", "index.html")
         if os.path.exists(dpage):
             page = f"{BASE}/fda-decision/{tk}-{pkey}"
-        summary = f"{tk_all} FDA decision ({r.get('oc')}{caveat}): {drug}"
+        summary = f"{tk_all} FDA decision{' announced' if announced_only else ''} ({r.get('oc')}{caveat}): {drug}"
         # 2026-12-11 (red team, LLY Foundayo T2D): a row whose sponsor stated no goal date (goal_unsourced) was
         # given "The PDUFA goal date was December 11" -- its announcement day. Say no goal date is on record.
         # 2026-12-11 (red team): a decision known only from the sponsor's announcement (decision_date_unsourced)
@@ -219,6 +242,10 @@ def event(r, kind, today, uid_, partners=()):
                         else f"The PDUFA goal date was {goal}."))
         if dsrc:
             notes.append(f"Source for the decision: {dsrc}")
+        # 2027-01-01 (OMW): the FDA record that gives the entry's day, when it is not the decision source itself
+        fsrc = U.https(dd.get("fda_action_source_url"))
+        if not announced_only and on != when and fsrc and fsrc != dsrc:
+            notes.append(f"Source for the FDA's action day: {fsrc}")
     elif kind == "withdrawn":
         s, end = window(d, dp)
         wd = str(dd.get("withdrawn_date") or "")[:10]
