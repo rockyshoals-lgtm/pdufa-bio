@@ -3208,6 +3208,15 @@
   "record": "NDA 218772 original application",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218772Orig1s000ltr.pdf"
  },
+ "SCPH-2025-03-06": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-03-06",
+  "name": "Furoscix (furosemide injection)",
+  "oc": "Approved",
+  "record": "NDA 209988 supplement 3",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s003ltr.pdf"
+ },
  "SLNO-2025-03-26": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",

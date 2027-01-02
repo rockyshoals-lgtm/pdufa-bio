@@ -54654,7 +54654,7 @@ export default [
    "source": "company guidance (company release)",
    "readout_described": "Topline results and additional analyses (ASH 2026 LBA-3)",
    "date_quote": "Tuesday, December 15, 8:00 \u2013 8:15am CT",
-   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: Dec 7 release verbatim, Tue Dec 15 8:00 CT; topline was released Oct 19, so readout reworded as a presentation.",
+   "red_team": "2026-12-11: source re-opened by an independent red-team pass; quote, program, timing and date checked. Independent check: Dec 7 release verbatim, Tue Dec 15 8:00 CT; topline was released Oct 19, so readout reworded as a presentation. 2027-01-02: checked against readout_iron_2026-10-19-apollo (APOLLO topline, Disc 8-K exhibit 99.1, Oct 19, 2026): this row is the ASH 2026 LBA-3 oral presentation of Dec 15, 2026, a separate event by its own definition, not a duplicate; it is already resolved by the company's Dec 15 results release (resolution, sponsor_release). Nothing published was wrong.",
    "date_history": [
     {
      "date": "2026-12-15",
@@ -63696,6 +63696,633 @@ export default [
     "checked": "2027-01-02",
     "note": "context only; the row's window is the company's statement"
    }
+  }
+ },
+ {
+  "id": "readout_lly_2026-10-19-shine2",
+  "t": "LLY",
+  "company": "Eli Lilly and Company",
+  "d": "2026-10-19",
+  "dp": "day",
+  "name": "mirikizumab (Omvoh) Phase 3 SHINE-2 one-year results (pediatric ulcerative colitis)",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/lillys-omvoh-mirikizumab-mrkz-meets-primary-endpoint-of-clinical-remission-and-is-the-first-il-23p19-inhibitor-to-report-one-year-phase-3-results-in-pediatric-ulcerative-colitis-302911320.html",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderately to severely active ulcerative colitis in pediatric patients",
+   "market_cap_usd": null,
+   "program": "mirikizumab (Omvoh)",
+   "trial": "SHINE-2 (Phase 3, single-arm, open-label)",
+   "source_url": "https://www.prnewswire.com/news-releases/lillys-omvoh-mirikizumab-mrkz-meets-primary-endpoint-of-clinical-remission-and-is-the-first-il-23p19-inhibitor-to-report-one-year-phase-3-results-in-pediatric-ulcerative-colitis-302911320.html",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Eli Lilly and Company reported this readout on 2026-10-19: \u201cLilly's Omvoh (mirikizumab-mrkz) meets primary endpoint of clinical remission and is the first IL-23p19 inhibitor to report one-year Phase 3 results in pediatric ulcerative colitis\u201d (Lilly release, \u201cINDIANAPOLIS, Oct. 19, 2026 /PRNewswire/\u201d, 04:40 ET). Per the company, \u201cAmong responders, 50% achieved clinical remission at Week 52, meeting the study's primary endpoint.\u201d The release says the primary endpoint was judged against a pre-specified benchmark based on the adult placebo remission rate, and that the one-year results were presented at UEG Week 2026.",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/lillys-omvoh-mirikizumab-mrkz-meets-primary-endpoint-of-clinical-remission-and-is-the-first-il-23p19-inhibitor-to-report-one-year-phase-3-results-in-pediatric-ulcerative-colitis-302911320.html",
+   "date_history": [
+    {
+     "date": "2026-10-19",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-19 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderately to severely active ulcerative colitis in pediatric patients",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial."
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_lly_2026-10-28-transcendt2d2",
+  "t": "LLY",
+  "company": "Eli Lilly and Company",
+  "d": "2026-10-28",
+  "dp": "day",
+  "name": "retatrutide vs Ozempic 2 mg Phase 3 TRANSCEND-T2D-2 topline (type 2 diabetes)",
+  "type": "Readout",
+  "ta": "Metabolic",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-delivered-greater-a1c-reduction-and-more-than-double-the-weight-loss-of-ozempics-highest-approved-dose-in-head-to-head-trial-302921328.html",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Type 2 diabetes inadequately controlled with metformin, with or without an SGLT2 inhibitor",
+   "market_cap_usd": null,
+   "program": "retatrutide",
+   "trial": "TRANSCEND-T2D-2 (Phase 3, NCT06260722)",
+   "source_url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-delivered-greater-a1c-reduction-and-more-than-double-the-weight-loss-of-ozempics-highest-approved-dose-in-head-to-head-trial-302921328.html",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Eli Lilly and Company reported this readout on 2026-10-28: \u201cLilly's retatrutide delivered greater A1C reduction and more than double the weight loss of Ozempic's highest approved dose in head-to-head trial\u201d (Lilly release, \u201cINDIANAPOLIS, Oct 28, 2026 /PRNewswire/\u201d, 06:45 ET). Per the company, \u201cAt 80 weeks, retatrutide met the primary and all key secondary endpoints\u201d.",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-delivered-greater-a1c-reduction-and-more-than-double-the-weight-loss-of-ozempics-highest-approved-dose-in-head-to-head-trial-302921328.html",
+   "date_history": [
+    {
+     "date": "2026-10-28",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-28 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Type 2 diabetes inadequately controlled with metformin, with or without an SGLT2 inhibitor",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT06260722"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_lly_2026-11-09-attainosa",
+  "t": "LLY",
+  "company": "Eli Lilly and Company",
+  "d": "2026-11-09",
+  "dp": "day",
+  "name": "orforglipron (Foundayo) Phase 3 ATTAIN-OSA results (obstructive sleep apnea)",
+  "type": "Readout",
+  "ta": "Respiratory",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-apnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-loss-302932877.html",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderate-to-severe obstructive sleep apnea in adults with obesity or overweight",
+   "market_cap_usd": null,
+   "program": "orforglipron (Foundayo)",
+   "trial": "ATTAIN-OSA (Phase 3, NCT06649045)",
+   "source_url": "https://www.prnewswire.com/news-releases/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-apnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-loss-302932877.html",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Eli Lilly and Company reported this readout on 2026-11-09: \u201cLilly's Foundayo (orforglipron) significantly reduced obstructive sleep apnea severity, reinforcing its potential to improve health beyond weight loss\u201d (Lilly release, \u201cINDIANAPOLIS, Nov. 9, 2026 /PRNewswire/\u201d, 09:30 ET). Per the company, \u201cAt 52 weeks, Foundayo met the primary endpoint, significantly reducing the apnea-hypopnea index (AHI)\u201d. The release says the trial comprised two pivotal studies (without and with PAP therapy) and that the results were presented at the American Heart Association Scientific Sessions 2026 that day.",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-apnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-loss-302932877.html",
+   "date_history": [
+    {
+     "date": "2026-11-09",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-09 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderate-to-severe obstructive sleep apnea in adults with obesity or overweight",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT06649045"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_pfe_2026-10-27-magnetismm32",
+  "t": "PFE",
+  "company": "Pfizer Inc.",
+  "d": "2026-10-27",
+  "dp": "day",
+  "name": "elranatamab (ELREXFIO) Phase 3 MagnetisMM-32 topline (relapsed or refractory multiple myeloma)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-elrexfio-outperforms-standard-regimens-and-meets",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsed or refractory multiple myeloma after anti-CD38 therapy and lenalidomide",
+   "market_cap_usd": null,
+   "program": "elranatamab (ELREXFIO)",
+   "trial": "MagnetisMM-32 (Phase 3, NCT06152575)",
+   "source_url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-elrexfio-outperforms-standard-regimens-and-meets",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Pfizer Inc. reported this readout on 2026-10-27: \u201cPfizer's ELREXFIO Outperforms Standard Regimens and Meets Primary Endpoint in Phase 3 Study in Relapsed or Refractory Multiple Myeloma\u201d (Pfizer release, Business Wire, \u201cTuesday, October 27, 2026 - 06:45am\u201d as printed on pfizer.com). Per the company, \u201cAt the pre-specified interim analysis for efficacy, the study met its primary endpoint of progression-free survival (PFS)\u201d. The NCT number is stated in Pfizer's Dec 15, 2026 release of the detailed results.",
+   "reported_source_url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizers-elrexfio-outperforms-standard-regimens-and-meets",
+   "date_history": [
+    {
+     "date": "2026-10-27",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-27 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Relapsed or refractory multiple myeloma after anti-CD38 therapy and lenalidomide",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT06152575"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_mrk_2026-11-20-trofuse015",
+  "t": "MRK",
+  "company": "Merck & Co., Inc.",
+  "d": "2026-11-20",
+  "dp": "day",
+  "name": "sacituzumab tirumotecan (sac-TMT) Phase 3 TroFuse-015 overall survival (third-line or later gastroesophageal adenocarcinoma)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.merck.com/news/merck-announces-trofuse-015-trial-evaluating-sacituzumab-tirumotecan-sac-tmt-met-primary-endpoint-of-overall-survival-os-in-third-line-or-later-locally-advanced-unresectable-or-metastatic-gastroes/",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Locally advanced unresectable or metastatic gastroesophageal adenocarcinoma after two or more prior lines of systemic therapy",
+   "market_cap_usd": null,
+   "program": "sacituzumab tirumotecan (sac-TMT), licensed from Kelun-Biotech",
+   "trial": "TroFuse-015 (pivotal Phase 3, NCT06356311)",
+   "source_url": "https://www.merck.com/news/merck-announces-trofuse-015-trial-evaluating-sacituzumab-tirumotecan-sac-tmt-met-primary-endpoint-of-overall-survival-os-in-third-line-or-later-locally-advanced-unresectable-or-metastatic-gastroes/",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Merck & Co., Inc. reported this readout on 2026-11-20: \u201cMerck Announces TroFuse-015 Trial Evaluating Sacituzumab Tirumotecan (Sac-TMT) Met Primary Endpoint of Overall Survival (OS) in Third-Line or Later Locally Advanced Unresectable or Metastatic Gastroesophageal Adenocarcinoma\u201d (Merck release, Business Wire, \u201cNovember 20, 2026 6:45 am EST\u201d). Per the company, the trial \u201cmet its primary endpoint of overall survival (OS)\u201d.",
+   "reported_source_url": "https://www.merck.com/news/merck-announces-trofuse-015-trial-evaluating-sacituzumab-tirumotecan-sac-tmt-met-primary-endpoint-of-overall-survival-os-in-third-line-or-later-locally-advanced-unresectable-or-metastatic-gastroes/",
+   "date_history": [
+    {
+     "date": "2026-11-20",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-20 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Locally advanced unresectable or metastatic gastroesophageal adenocarcinoma after two or more prior lines of systemic therapy",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT06356311"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_mrk_2026-12-15-atlasuc",
+  "t": "MRK",
+  "company": "Merck & Co., Inc.",
+  "d": "2026-12-15",
+  "dp": "day",
+  "name": "tulisokibart Phase 3 ATLAS-UC Study 1 (induction and maintenance) topline (ulcerative colitis)",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.merck.com/news/mercks-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc/",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderately to severely active ulcerative colitis",
+   "market_cap_usd": null,
+   "program": "tulisokibart",
+   "trial": "ATLAS-UC Study 1, induction and maintenance (Phase 3, NCT06052059)",
+   "source_url": "https://www.merck.com/news/mercks-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc/",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Merck & Co., Inc. reported this readout on 2026-12-15: \u201cMerck's Tulisokibart Met Primary and Ranked Secondary Endpoints in Phase 3 ATLAS-UC Induction and Maintenance Study in Patients With Moderately to Severely Active Ulcerative Colitis (UC)\u201d (Merck release, Business Wire, \u201cDecember 15, 2026 6:45 am EST\u201d). Per the company, \u201cThe study met its primary endpoint of clinical remission according to the Modified Mayo Score (MMS) at week 12\u201d. The sentence goes on to name week 52 (maintenance). The release says ATLAS-UC Study 2 (induction only) was announced earlier.",
+   "reported_source_url": "https://www.merck.com/news/mercks-tulisokibart-met-primary-and-ranked-secondary-endpoints-in-phase-3-atlas-uc-induction-and-maintenance-study-in-patients-with-moderately-to-severely-active-ulcerative-colitis-uc/",
+   "date_history": [
+    {
+     "date": "2026-12-15",
+     "note": "created 2027-01-02 from the company's own release of 2026-12-15 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderately to severely active ulcerative colitis",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT06052059"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_mrk_2026-12-16-coralreefcombo",
+  "t": "MRK",
+  "company": "Merck & Co., Inc.",
+  "d": "2026-12-16",
+  "dp": "day",
+  "name": "enlicitide (LIPFENDRA) + rosuvastatin Phase 3 CORALreef Combination topline (hypercholesterolemia)",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Adults with hypercholesterolemia not receiving lipid-lowering therapy at enrollment",
+   "market_cap_usd": null,
+   "program": "enlicitide (LIPFENDRA) coadministered with rosuvastatin",
+   "trial": "CORALreef Combination (Phase 3, NCT07216482)",
+   "source_url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Merck & Co., Inc. reported this readout on 2026-12-16: \u201cMerck's LIPFENDRA\u00ae (enlicitide) Coadministered with Rosuvastatin Met All Primary and Key Secondary Endpoints in Phase 3 CORALreef Combination Study in Adults with Hypercholesterolemia\u201d (Merck release, Business Wire, \u201cDecember 16, 2026, 6:45 am EST\u201d). Per the company, \u201cCORALreef Combination successfully met its primary endpoint of mean percent change from baseline in LDL-C at week 8\u201d.",
+   "reported_source_url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-coadministered-with-rosuvastatin-met-all-primary-and-key-secondary-endpoints-in-phase-3-coralreef-combination-study-in-adults-with-hypercholesterolemia/",
+   "date_history": [
+    {
+     "date": "2026-12-16",
+     "note": "created 2027-01-02 from the company's own release of 2026-12-16 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Adults with hypercholesterolemia not receiving lipid-lowering therapy at enrollment",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT07216482"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_jnj_2026-11-07-iconicpsa1",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-11-07",
+  "dp": "day",
+  "name": "icotrokinra (ICOTYDE) Phase 3 ICONIC-PsA 1 results (psoriatic arthritis)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Active psoriatic arthritis in biologic-naive adults",
+   "market_cap_usd": null,
+   "program": "icotrokinra (ICOTYDE)",
+   "trial": "ICONIC-PsA 1 (Phase 3, NCT06878404)",
+   "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Johnson & Johnson reported this readout on 2026-11-07: \u201cJohnson & Johnson announces ICOTYDE\u00ae (icotrokinra) delivers significant improvement in psoriatic arthritis disease activity among biologic-naive patients with once-daily targeted oral peptide\u201d (Johnson & Johnson release, \u201cNew Brunswick, N.J. (November 7, 2026)\u201d, no time printed). Per the company, \u201cThe Phase 3 ICONIC-PsA 1 study met its primary endpoint\u201d. The release says the data were presented as a late-breaking poster at ACR Convergence 2026.",
+   "reported_source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide",
+   "date_history": [
+    {
+     "date": "2026-11-07",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-07 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Active psoriatic arthritis in biologic-naive adults",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT06878404"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_abbv_2026-10-22-intrepid",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-10-22",
+  "dp": "day",
+  "name": "lutikizumab Phase 3 INTREPID topline (hidradenitis suppurativa)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://news.abbvie.com/2026-10-22-AbbVie-Announces-Topline-Results-from-the-Phase-3-INTREPID-Trial-Showing-Lutikizumab-Significantly-Improved-Signs-and-Symptoms-of-Disease-in-Patients-with-Hidradenitis-Suppurativa",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderate to severe hidradenitis suppurativa in adults and adolescents",
+   "market_cap_usd": null,
+   "program": "lutikizumab",
+   "trial": "INTREPID (Phase 3, NCT06468228)",
+   "source_url": "https://news.abbvie.com/2026-10-22-AbbVie-Announces-Topline-Results-from-the-Phase-3-INTREPID-Trial-Showing-Lutikizumab-Significantly-Improved-Signs-and-Symptoms-of-Disease-in-Patients-with-Hidradenitis-Suppurativa",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "AbbVie reported this readout on 2026-10-22: \u201cAbbVie Announces Topline Results from the Phase 3 INTREPID Trial Showing Lutikizumab Significantly Improved Signs and Symptoms of Disease in Patients with Hidradenitis Suppurativa\u201d (AbbVie release, \u201cNORTH CHICAGO, Ill., Oct. 22, 2026 /PRNewswire/\u201d, no time printed). Per the company, \u201cThe study met its primary endpoint and 8 ranked secondary endpoints.\u201d",
+   "reported_source_url": "https://news.abbvie.com/2026-10-22-AbbVie-Announces-Topline-Results-from-the-Phase-3-INTREPID-Trial-Showing-Lutikizumab-Significantly-Improved-Signs-and-Symptoms-of-Disease-in-Patients-with-Hidradenitis-Suppurativa",
+   "date_history": [
+    {
+     "date": "2026-10-22",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-22 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderate to severe hidradenitis suppurativa in adults and adolescents",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT06468228"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_abbv_2026-12-14-stepuphs",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2026-12-14",
+  "dp": "day",
+  "name": "upadacitinib (RINVOQ) Phase 3 Step-Up HS Period 1 topline (hidradenitis suppurativa)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderate to severe hidradenitis suppurativa after inadequate response or intolerance to biologic therapy",
+   "market_cap_usd": null,
+   "program": "upadacitinib (RINVOQ)",
+   "trial": "Step-Up HS, Period 1 (Phase 3, NCT05889182)",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "AbbVie reported this readout on 2026-12-14: \u201cAbbVie's Upadacitinib (RINVOQ\u00ae) Succeeds at Week 16 in Phase 3 Study of Patients with Moderate to Severe Hidradenitis Suppurativa Where Limited Treatment Options Exist\u201d (AbbVie release, \u201cNorth Chicago, Ill., December 14, 2026 /PRNewswire/\u201d, 08:30 ET). Per the company, \u201cThe study met its primary endpoint of HiSCR 50 at Week 16 and all ranked secondary endpoints\u201d.",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
+   "date_history": [
+    {
+     "date": "2026-12-14",
+     "note": "created 2027-01-02 from the company's own release of 2026-12-14 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderate to severe hidradenitis suppurativa after inadequate response or intolerance to biologic therapy",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT05889182"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_bmy_2026-10-12-aloftipf",
+  "t": "BMY",
+  "company": "Bristol-Myers Squibb Company",
+  "d": "2026-10-12",
+  "dp": "day",
+  "name": "admilparant Phase 3 ALOFT-IPF topline (idiopathic pulmonary fibrosis)",
+  "type": "Readout",
+  "ta": "Respiratory",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Idiopathic pulmonary fibrosis",
+   "market_cap_usd": null,
+   "program": "admilparant",
+   "trial": "ALOFT-IPF (pivotal Phase 3, NCT06003426)",
+   "source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-10-12: \u201cBristol Myers Squibb Announces Phase 3 ALOFT-IPF Trial Evaluating Admilparant in Adults with Idiopathic Pulmonary Fibrosis Met Primary Endpoint\u201d (Bristol Myers Squibb release, Business Wire, \u201cPRINCETON, N.J.\u201d, October 12, 2026, no time printed). Per the company, \u201cThe trial met its primary endpoint at the 60 mg dose\u201d. Per the release, the result at the 120 mg dose was not statistically significant.",
+   "reported_source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Phase-3-ALOFT-IPF-Trial-Evaluating-Admilparant-in-Adults-with-Idiopathic-Pulmonary-Fibrosis-Met-Primary-Endpoint/default.aspx",
+   "date_history": [
+    {
+     "date": "2026-10-12",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-12 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Idiopathic pulmonary fibrosis",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT06003426"
+  },
+  "oc": "Met primary endpoint (60 mg dose)"
+ },
+ {
+  "id": "readout_bmy_2026-11-25-poetyksle1",
+  "t": "BMY",
+  "company": "Bristol-Myers Squibb Company",
+  "d": "2026-11-25",
+  "dp": "day",
+  "name": "deucravacitinib (Sotyktu) Phase 3 POETYK SLE-1 topline (systemic lupus erythematosus)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Systemic lupus erythematosus",
+   "market_cap_usd": null,
+   "program": "deucravacitinib (Sotyktu)",
+   "trial": "POETYK SLE-1 (Phase 3, NCT05617677)",
+   "source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-11-25: \u201cBristol Myers Squibb Announces Results from Phase 3 POETYK SLE-1 and POETYK SLE-2 Trials Evaluating Sotyktu (deucravacitinib) in Systemic Lupus Erythematosus\u201d (Bristol Myers Squibb release, Business Wire, \u201cPRINCETON, N.J.\u201d, November 25, 2026, no time printed). Per the company, \u201cThe POETYK SLE-1 trial met the primary endpoint\u201d. The same release reports POETYK SLE-2 (NCT05620407), whose primary endpoint was not met.",
+   "reported_source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
+   "date_history": [
+    {
+     "date": "2026-11-25",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-25 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Systemic lupus erythematosus",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT05617677"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_bmy_2026-11-25-poetyksle2",
+  "t": "BMY",
+  "company": "Bristol-Myers Squibb Company",
+  "d": "2026-11-25",
+  "dp": "day",
+  "name": "deucravacitinib (Sotyktu) Phase 3 POETYK SLE-2 topline (systemic lupus erythematosus)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Systemic lupus erythematosus",
+   "market_cap_usd": null,
+   "program": "deucravacitinib (Sotyktu)",
+   "trial": "POETYK SLE-2 (Phase 3, NCT05620407)",
+   "source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Bristol-Myers Squibb Company reported this readout on 2026-11-25: \u201cBristol Myers Squibb Announces Results from Phase 3 POETYK SLE-1 and POETYK SLE-2 Trials Evaluating Sotyktu (deucravacitinib) in Systemic Lupus Erythematosus\u201d (Bristol Myers Squibb release, Business Wire, \u201cPRINCETON, N.J.\u201d, November 25, 2026, no time printed). Per the company, in POETYK SLE-2, \u201cthe primary endpoint was not met due to a higher placebo response than was seen in POETYK SLE-1.\u201d The same release reports POETYK SLE-1 (NCT05617677), which met its primary endpoint.",
+   "reported_source_url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
+   "date_history": [
+    {
+     "date": "2026-11-25",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-25 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Systemic lupus erythematosus",
+   "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
+   "nct_stated": "NCT05620407"
+  },
+  "oc": "Did not meet primary endpoint"
+ },
+ {
+  "id": "readout_abbv_2027-12-31-stepuphs",
+  "t": "ABBV",
+  "company": "AbbVie",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "upadacitinib (RINVOQ) Phase 3 Step-Up HS additional data (hidradenitis suppurativa)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
+  "ua": "2027-01-02T10:40:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderate to severe hidradenitis suppurativa after inadequate response or intolerance to biologic therapy",
+   "market_cap_usd": null,
+   "program": "upadacitinib (RINVOQ)",
+   "trial": "Step-Up HS (Phase 3, NCT05889182)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "expected in 2027",
+   "guided_form": "press release",
+   "guided_filed": "2026-12-14",
+   "guidance_text": "Additional data from the study are expected in 2027 and may be used to support regulatory submissions for upadacitinib in hidradenitis suppurativa.",
+   "source_url": "https://www.prnewswire.com/news-releases/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-patients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-treatment-options-exist-302966149.html",
+   "source": "company guidance (company release)",
+   "readout_described": "additional data",
+   "date_quote": "Additional data from the study are expected in 2027 and may be used to support regulatory submissions for upadacitinib in hidradenitis suppurativa.",
+   "red_team": "2027-01-02: window quoted word for word from AbbVie's release of 2026-12-14 (re-opened by a red-team pass); the Period 1 topline of the same release is row readout_abbv_2026-12-14-stepuphs.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (press release 2026-12-14)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderate to severe hidradenitis suppurativa after inadequate response or intolerance to biologic therapy",
+   "listing": "NYSE: ABBV"
+  }
+ },
+ {
+  "id": "readout_tars_2029-12-31-northstar",
+  "t": "TARS",
+  "company": "Tarsus Pharmaceuticals, Inc.",
+  "d": "2029-12-31",
+  "dp": "year",
+  "name": "gildeuretinol Phase 3 Northstar topline results (Stargardt disease)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Stargardt disease",
+   "market_cap_usd": null,
+   "program": "gildeuretinol (once-daily oral)",
+   "trial": "Northstar (global Phase 3)",
+   "guided_precision": "year",
+   "guided_window": "2029",
+   "guided_label": "in 2029",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-03",
+   "guidance_text": "Gildeuretinol: Enrollment continues to progress in the global Phase 3 Northstar trial for the potential treatment of Stargardt disease, with topline results expected in 2029.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1819790/000181979026000074/exhibit991tarsus1132026.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "Gildeuretinol: Enrollment continues to progress in the global Phase 3 Northstar trial for the potential treatment of Stargardt disease, with topline results expected in 2029.",
+   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The release (\u201cIRVINE, Calif., November 3, 2026\u201d) says gildeuretinol came with Tarsus's acquisition of Alkeus Pharmaceuticals (closed Sep 4, 2026, acquisitions.json) and that enrollment is ongoing. EDGAR full-text search for gildeuretinol, Nov 4, 2026 to Jan 4, 2027: no hits, so no newer timing.",
+   "date_history": [
+    {
+     "date": "2029-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-03)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Stargardt disease",
+   "listing": "Nasdaq: TARS (Tarsus 8-K exhibit 99.1, November 3, 2026: \u201cNASDAQ: TARS\u201d)"
+  }
+ },
+ {
+  "id": "readout_entx_2028-12-31-eb613",
+  "t": "ENTX",
+  "company": "Entera Bio Ltd.",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "EB613 Phase 3 topline results (postmenopausal osteoporosis)",
+  "type": "Readout",
+  "ta": "Musculoskeletal",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005056/exhibit_99-1.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "postmenopausal osteoporosis",
+   "market_cap_usd": null,
+   "program": "EB613 (oral PTH(1-34))",
+   "trial": "EB613 Phase 3 (about 900 postmenopausal women, randomized 2:1)",
+   "guided_precision": "half",
+   "guided_window": "2028-H2",
+   "guided_label": "second half of 2028",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-06",
+   "guidance_text": "Entera is preparing to activate the first clinical site for the Phase 3 study in late 2026, with topline results anticipated in the second half of 2028.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1638097/000117891326005056/exhibit_99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "Entera is preparing to activate the first clinical site for the Phase 3 study in late 2026, with topline results anticipated in the second half of 2028.",
+   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The release (\u201cTEL AVIV, Israel, November 6, 2026\u201d) says the study \u201cis expected to enroll approximately 900 postmenopausal women with osteoporosis, randomized 2:1 to EB613 (N ~ 600) or placebo (N ~ 300)\u201d, with a primary endpoint of percent change from baseline in total hip BMD at Month 12 that the FDA accepted in June 2026 as able to support the NDA. EDGAR full-text search for EB613, Nov 7, 2026 to Jan 4, 2027: no hits. Entera's 8-K of November 24, 2026 (shareholder meeting) lists the Ordinary Shares (ENTX) on the Nasdaq Capital Market.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-06)"
+    }
+   ],
+   "ta_basis": "indication named in company source: postmenopausal osteoporosis",
+   "listing": "Nasdaq: ENTX (Entera 8-K exhibit 99.1, November 6, 2026: \u201cEntera Bio Ltd. (NASDAQ: ENTX)\u201d)"
+  }
+ },
+ {
+  "id": "readout_abeo_2028-12-31-abo801",
+  "t": "ABEO",
+  "company": "Abeona Therapeutics Inc.",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "ABO-801 Phase 3 topline results (eosinophilic esophagitis)",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/ex99-1.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "eosinophilic esophagitis (EoE)",
+   "market_cap_usd": null,
+   "program": "ABO-801 (formerly APT-1011, fluticasone propionate ODT)",
+   "trial": "planned Phase 3 (start planned Q2 2027)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "by the end of 2028",
+   "guided_form": "8-K exhibit 99.1 (acquisition of APT-1011)",
+   "guided_filed": "2026-11-09",
+   "guidance_text": "Abeona anticipates initiating the planned Phase 3 study in the second quarter of 2027 and, subject to the timing of study initiation and enrollment, currently anticipates topline results by the end of 2028.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318306/000149315226050606/ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline results",
+   "date_quote": "Abeona anticipates initiating the planned Phase 3 study in the second quarter of 2027 and, subject to the timing of study initiation and enrollment, currently anticipates topline results by the end of 2028.",
+   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The release (\u201cCLEVELAND, November 9, 2026\u201d; headline \u201cAbeona Therapeutics\u00ae Acquires Phase 3-Ready APT-1011, Now ABO-801, and Enters Into Agreement for $30 Million Private Placement\u201d) describes ABO-801 as \u201ca once-daily oral disintegrating tablet formulation of fluticasone propionate being developed for EoE\u201d. The study has not started (planned Q2 2027), and the company makes the timing subject to study start and enrollment. EDGAR full-text search for ABO-801, Nov 10, 2026 to Jan 4, 2027: an S-3 (Nov 18) and a Schedule 13D (Dec 30) only, no new timing.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (acquisition of APT-1011) 2026-11-09)"
+    }
+   ],
+   "ta_basis": "indication named in company source: eosinophilic esophagitis (EoE)",
+   "listing": "Nasdaq: ABEO (Abeona 8-K exhibit 99.1, November 9, 2026: \u201cAbeona Therapeutics Inc. (Nasdaq: ABEO)\u201d)"
   }
  }
 ];

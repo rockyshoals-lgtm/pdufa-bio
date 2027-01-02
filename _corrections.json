@@ -4494,6 +4494,13 @@
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's December 16, 2025 approval of Fesilty (Grifols SA), so /decisions and the 2025 counts left it out.",
    "now": "Added: the FDA approved FESILTY (fibrinogen, human-chmt) for acute bleeding episodes in pediatric and adult patients with congenital fibrinogen deficiency on December 16, 2025 (STN 125833/0, a CBER original BLA approval); Grifols release, December 19, 2025. The decision has its own page at /fda-decision/GRFS-2025-12-19 and a row on /decisions.",
    "source": "FDA CBER approval letter, December 16, 2025: https://www.fda.gov/media/190222/download; Grifols release, December 19, 2025: https://www.grifols.com/de/view-news/-/news/grifols-receives-us-fda-approval-for-new-fibrinogen-concentrate-fesiltytm-fibrinogen-human-chmt"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/SCPH-2025-03-06",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 6, 2025 approval of Furoscix (scPharmaceuticals Inc.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a supplemental application revising the FUROSCIX (furosemide injection) indication to add use in patients with chronic kidney disease, including the nephrotic syndrome on March 6, 2025 (NDA 209988 supplement 3); scPharmaceuticals release (GlobeNewswire), March 6, 2025. The decision has its own page at /fda-decision/SCPH-2025-03-06 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s003ltr.pdf; scPharmaceuticals release (GlobeNewswire), March 6, 2025: https://www.globenewswire.com/news-release/2025/03/06/3038597/0/en/scPharmaceuticals-Announces-FDA-Approval-of-Supplemental-New-Drug-Application-Expanding-the-FUROSCIX-Indication-to-Include-the-Treatment-of-Edema-in-Patients-with-Chronic-Kidney-Di.html; MannKind release, October 7, 2025: https://investors.mannkindcorp.com/node/20771"
   }
  ],
  "legacy": [
