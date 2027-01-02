@@ -65281,5 +65281,263 @@ export default [
    "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not in acquisitions.json; no partner or sponsor row for the trial, and none on PR 1097's branch."
   },
   "oc": "Did not achieve statistical significance on primary endpoint (company's words)"
+ },
+ {
+  "id": "readout_nvs_2026-09-04-lpahorizon",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-09-04",
+  "dp": "day",
+  "name": "pelacarsen Phase 3 Lp(a)HORIZON topline (elevated Lp(a), established cardiovascular disease)",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005896/f6k_090426.htm",
+  "ua": "2027-01-02T14:45:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Elevated lipoprotein(a) with established cardiovascular disease",
+   "market_cap_usd": null,
+   "program": "pelacarsen (licensed from Ionis)",
+   "trial": "Lp(a)HORIZON (Phase 3 cardiovascular outcomes trial, NCT04023552)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005896/f6k_090426.htm",
+   "source": "company release (SEC filing, Form 6-K)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Novartis Ag reported this readout on 2026-09-04: \u201cNovartis announces Lp(a)HORIZON Phase III topline results for pelacarsen in patients with elevated Lp(a) and established cardiovascular disease (CVD)\u201d (Novartis release, Basel, September 4, 2026; distributed 22:30 CEST, which is 4:30 PM ET, after the US market close). Per the company, \u201cNovartis today announced that the pelacarsen phase III Lp(a)HORIZON trial, a pioneering cardiovascular outcomes study, did not meet its primary endpoint of reducing the risk of cardiovascular events\u201d. The primary endpoint was a composite of cardiovascular death, non-fatal myocardial infarction, non-fatal stroke and urgent coronary revascularization requiring hospitalization, compared with placebo; the trial enrolled 8,323 patients. Novartis holds global rights to pelacarsen under a license and collaboration agreement with Ionis Pharmaceuticals, whose own release of the same day is listed under IONS.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005896/f6k_090426.htm",
+   "date_history": [
+    {
+     "date": "2026-09-04",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-09-04"
+    }
+   ],
+   "ta_basis": "indication named in company source: Elevated lipoprotein(a) with established cardiovascular disease",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch.",
+   "nct_stated": "NCT04023552",
+   "partner_row": {
+    "id": "readout_ions_2026-09-04-lpahorizon",
+    "note": "same trial listed under Ionis (licensor) from Ionis's own release"
+   }
+  },
+  "oc": "Did not meet primary endpoint"
+ },
+ {
+  "id": "readout_ions_2026-09-04-lpahorizon",
+  "t": "IONS",
+  "company": "Ionis Pharmaceuticals Inc.",
+  "d": "2026-09-04",
+  "dp": "day",
+  "name": "pelacarsen Phase 3 Lp(a)HORIZON topline, run by partner Novartis (elevated Lp(a), cardiovascular disease)",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126035802/ef20081690_ex99-1.htm",
+  "ua": "2027-01-02T14:45:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Elevated lipoprotein(a) with established cardiovascular disease",
+   "market_cap_usd": null,
+   "program": "pelacarsen (partnered with Novartis)",
+   "trial": "Lp(a)HORIZON (Phase 3 cardiovascular outcomes trial, NCT04023552)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126035802/ef20081690_ex99-1.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Ionis Pharmaceuticals Inc. reported this readout on 2026-09-04: \u201cIonis partner Novartis announces Lp(a)HORIZON Phase 3 topline results for pelacarsen ...\u201d (Ionis release, Carlsbad, Calif., September 4, 2026, no time printed; the 8-K's files are stamped 17:00 ET that day, after the US market close). Per Ionis, the trial \u201cdid not meet its primary endpoint of reducing the risk of cardiovascular events\u201d. Ionis describes Lp(a)HORIZON as a Phase 3, randomized, placebo-controlled, double-blind, parallel-group, multi-center global cardiovascular outcomes trial (NCT04023552). Novartis licensed pelacarsen from Ionis and runs the trial; its own release of the same day is listed under NVS.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126035802/ef20081690_ex99-1.htm",
+   "date_history": [
+    {
+     "date": "2026-09-04",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-09-04"
+    }
+   ],
+   "ta_basis": "indication named in company source: Elevated lipoprotein(a) with established cardiovascular disease",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch.",
+   "nct_stated": "NCT04023552",
+   "partner_row": {
+    "id": "readout_nvs_2026-09-04-lpahorizon",
+    "note": "same trial listed under Novartis (licensee, runs the trial) from Novartis's own release"
+   }
+  },
+  "oc": "Did not meet primary endpoint"
+ },
+ {
+  "id": "readout_nvs_2026-09-01-remodel",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-09-01",
+  "dp": "day",
+  "name": "remibrutinib Phase 3 REMODEL-1 and REMODEL-2 topline (relapsing multiple sclerosis)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005824/f6k_090126.htm",
+  "ua": "2027-01-02T14:45:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Relapsing multiple sclerosis (RMS)",
+   "market_cap_usd": null,
+   "program": "remibrutinib (Rhapsido)",
+   "trial": "REMODEL-1 and REMODEL-2 (two identical Phase 3 trials, NCT05147220 and NCT05156281)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005824/f6k_090126.htm",
+   "source": "company release (SEC filing, Form 6-K)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Novartis Ag reported this readout on 2026-09-01: \u201cNovartis remibrutinib, a high-efficacy oral BTK inhibitor, significantly reduces relapse rates and shows favorable safety profile in Phase III RMS trials\u201d (Novartis release, Basel, September 1, 2026, no time printed). Per the company, \u201cREMODEL-1/-2 trials met their primary endpoint, significantly reducing annualized relapse rate (ARR) vs teriflunomide in people living with relapsing multiple sclerosis (RMS)\u201d. The release describes REMODEL-1 and REMODEL-2 as identical multicenter, randomized, double-blind, active comparator-controlled Phase III studies in which approximately 2,000 patients were randomized 1:1 to remibrutinib 100 mg or teriflunomide.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005824/f6k_090126.htm",
+   "date_history": [
+    {
+     "date": "2026-09-01",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-09-01"
+    }
+   ],
+   "ta_basis": "indication named in company source: Relapsing multiple sclerosis (RMS)",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch.",
+   "nct_stated": "NCT05147220, NCT05156281"
+  },
+  "oc": "Met primary endpoint (both trials)"
+ },
+ {
+  "id": "readout_nvs_2026-09-08-harbor",
+  "t": "NVS",
+  "company": "Novartis Ag",
+  "d": "2026-09-08",
+  "dp": "day",
+  "name": "del-desiran (delpacibart etedesiran) Phase 3 HARBOR topline (myotonic dystrophy type 1)",
+  "type": "Readout",
+  "ta": "Rare disease",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm",
+  "ua": "2027-01-02T14:45:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Myotonic dystrophy type 1 (DM1)",
+   "market_cap_usd": null,
+   "program": "delpacibart etedesiran (del-desiran)",
+   "trial": "HARBOR (global Phase 3, NCT06411288)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm",
+   "source": "company release (SEC filing, Form 6-K)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Novartis Ag reported this readout on 2026-09-08: \u201cNovartis provides update on delpacibart etedesiran (del-desiran) Phase III HARBOR study\u201d (Novartis release, Basel, September 8, 2026, no time printed). Per the company, \u201cNovartis today announced that the global Phase III HARBOR study evaluating del-desiran in people living with myotonic dystrophy type 1 (DM1) did not demonstrate statistically significant improvement versus placebo on the primary endpoint of video hand opening time (vHOT), a novel measure of hand myotonia.\u201d The release describes HARBOR as a randomized, double-blind, placebo-controlled study of about 150 participants over 54 weeks and says evidence of clinical activity was observed in secondary endpoints and exploratory analyses.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326005908/f6k_090826.htm",
+   "date_history": [
+    {
+     "date": "2026-09-08",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-09-08"
+    }
+   ],
+   "ta_basis": "indication named in company source: Myotonic dystrophy type 1 (DM1)",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch.",
+   "nct_stated": "NCT06411288"
+  },
+  "oc": "No statistically significant improvement on primary endpoint (company's words)"
+ },
+ {
+  "id": "readout_nvo_2026-07-31-zeus",
+  "t": "NVO",
+  "company": "Novo Nordisk A/S",
+  "d": "2026-07-31",
+  "dp": "day",
+  "name": "ziltivekimab Phase 3 ZEUS cardiovascular outcomes results (ASCVD, CKD and inflammation)",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005109/f6k_073126.htm",
+  "ua": "2027-01-02T14:45:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Atherosclerotic cardiovascular disease with chronic kidney disease and inflammation",
+   "market_cap_usd": null,
+   "program": "ziltivekimab",
+   "trial": "ZEUS (Phase 3 event-driven cardiovascular outcomes trial)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005109/f6k_073126.htm",
+   "source": "company release (SEC filing, Form 6-K)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Novo Nordisk A/S reported this readout on 2026-07-31: \u201cNovo Nordisk provides update on the ZEUS phase 3 trial in people with ASCVD, CKD and inflammation\u201d (Novo Nordisk company announcement No 45 / 2026, Bagsv\u00e6rd, 31 July 2026, published 11:21 UTC, which is 7:21 AM ET, before the US market open). Per the company, ziltivekimab showed target engagement, but \u201cthis did not translate into major adverse cardiovascular events (MACE) risk reduction versus placebo\u201d. The announcement gives a hazard ratio of 0.99 (95% confidence interval 0.88 to 1.11) in more than 6,300 people with ASCVD, CKD and inflammation (hsCRP of 2 mg/L or more) treated with once-monthly ziltivekimab 15 mg or placebo. Novo Nordisk's Q3 2026 report (company announcement No 65 / 2026, Form 6-K, November 4, 2026) states \u201cZiltivekimab phase 3 trials ZEUS and HERMES did not meet the primary endpoint\u201d.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005109/f6k_073126.htm",
+   "date_history": [
+    {
+     "date": "2026-07-31",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-07-31"
+    }
+   ],
+   "ta_basis": "indication named in company source: Atherosclerotic cardiovascular disease with chronic kidney disease and inflammation",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch.",
+   "outcome_source_url": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm"
+  },
+  "oc": "Did not meet primary endpoint"
+ },
+ {
+  "id": "readout_dftx_2026-08-12-voyage",
+  "t": "DFTX",
+  "company": "Definium Therapeutics, Inc.",
+  "d": "2026-08-12",
+  "dp": "day",
+  "name": "DT120 ODT Phase 3 Voyage topline (generalized anxiety disorder)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926094528/tm2622948d1_ex99-1.htm",
+  "ua": "2027-01-02T14:45:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Generalized anxiety disorder (GAD)",
+   "market_cap_usd": null,
+   "program": "DT120 ODT",
+   "trial": "Voyage (Phase 3, randomized, double-blind, placebo-controlled)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926094528/tm2622948d1_ex99-1.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Definium Therapeutics, Inc. reported this readout on 2026-08-12: \u201cDefinium Therapeutics Announces Positive Topline Results from Phase 3 Voyage Study of DT120 ODT in Generalized Anxiety Disorder\u201d (Definium release, Business Wire, New York, August 12, 2026 (date from the 8-K); webcast 8:00 a.m. EDT that day, before the US market open). Per the company, \u201cVoyage met its primary endpoint, demonstrating a statistically significant and clinically meaningful improvement from baseline compared with placebo\u201d. The release says the study met its primary and all key secondary efficacy endpoints; it enrolled 214 adults given a single 100 \u00b5g dose of DT120 ODT or placebo, with change from baseline in HAM-A total score at Week 12 as the primary endpoint.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926094528/tm2622948d1_ex99-1.htm",
+   "date_history": [
+    {
+     "date": "2026-08-12",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-08-12"
+    }
+   ],
+   "ta_basis": "indication named in company source: Generalized anxiety disorder (GAD)",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch."
+  },
+  "oc": "Met primary and all key secondary endpoints"
+ },
+ {
+  "id": "readout_dftx_2026-06-22-emerge",
+  "t": "DFTX",
+  "company": "Definium Therapeutics, Inc.",
+  "d": "2026-06-22",
+  "dp": "day",
+  "name": "DT120 ODT Phase 3 Emerge topline (major depressive disorder)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926076091/tm2618434d1_ex99-1.htm",
+  "ua": "2027-01-02T14:45:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Major depressive disorder (MDD)",
+   "market_cap_usd": null,
+   "program": "DT120 ODT",
+   "trial": "Emerge (Phase 3, randomized, double-blind, placebo-controlled)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926076091/tm2618434d1_ex99-1.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Definium Therapeutics, Inc. reported this readout on 2026-06-22: \u201cDefinium Therapeutics Announces Positive Topline Results from Phase 3 Emerge Study of DT120 Orally Disintegrating Tablet (ODT) in Major Depressive Disorder\u201d (Definium release, New York, June 22, 2026 (date from the 8-K); webcast 8:00 a.m. EDT that day, before the US market open). Per the company, \u201cEmerge met its primary endpoint, demonstrating a statistically significant and clinically meaningful improvement\u201d. The release says the study enrolled 149 adults across 20 sites given a single 100 \u00b5g dose of DT120 ODT or placebo, with change from baseline in MADRS total score at Week 6 as the primary endpoint.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926076091/tm2618434d1_ex99-1.htm",
+   "date_history": [
+    {
+     "date": "2026-06-22",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-06-22"
+    }
+   ],
+   "ta_basis": "indication named in company source: Major depressive disorder (MDD)",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch."
+  },
+  "oc": "Met primary endpoint"
  }
 ];
