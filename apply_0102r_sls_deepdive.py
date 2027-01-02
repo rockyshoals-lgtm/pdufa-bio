@@ -33,7 +33,7 @@ COMMON = [
     ('<div class="big">78 / 80</div><div class="note">as of May 11, 2026</div>',
      '<div class="big">80 / 80</div><div class="note">reached Oct 28, 2026 (78 as of May 11, 2026)</div>'),
     ('<div class="big">$107.1M</div><div class="note">at Mar 31, 2026 (+$7.5M warrants)</div>',
-     '<div class="big">$134.7M</div><div class="note">at Sep 30, 2026 (Q3 10-Q) &middot; before the Nov 20 offering, about $161.8M net</div>'),
+     '<div class="big">$134.7M</div><div class="note">at Sep 30, 2026 (Q3 10-Q) &middot; does not include the Nov 20 offering (about $161.8M net, after this date)</div>'),
     ('<h2>Documented bull and bear facts</h2>',
      '<h2>Documented facts, grouped</h2>'),
     ('<h3>Facts cited by the bull case</h3>', '<h3>Program strengths on record</h3>'),
@@ -122,7 +122,7 @@ KV = [
     ("""<h2>Primary sources</h2>\n<ul>\n""",
      """<h2>Primary sources</h2>\n<ul>\n"""
      f"""<li><a href="{LETTER}">SEC 8-K Exhibit 99.1: shareholder letter (Dec 28, 2026)</a>: full REGAL data at a major medical meeting in mid-2027; BLA submission targeted within the first half of 2027.</li>\n"""
-     f"""<li><a href="{G4}">SELLAS: SLS009 Group 4 preliminary Phase 2 data (Dec 14, 2026)</a>: 89% ORR (8/9) vs 40% (4/10) in TP53-mutated newly diagnosed AML.</li>\n"""
+     f"""<li><a href="{G4}">SELLAS: SLS009 Group 4 preliminary Phase 2 data (Dec 14, 2026)</a>: 89% response rate (8/9) with SLS009 added vs 40% (4/10) on aza/ven alone, among evaluable newly diagnosed patients with TP53-mutated AML.</li>\n"""
      f"""<li><a href="{CLOSE}">SELLAS: offering closed (Nov 20, 2026)</a>: 13,269,231 shares at $13.00, $172.5M gross.</li>\n"""
      f"""<li><a href="{PRICE8K}">SEC Form 8-K, filed Nov 20, 2026</a>: underwriting agreement; about $161.8M net with the underwriters' option.</li>\n"""
      f"""<li><a href="{TOP}">SEC 8-K Exhibit 99.1: REGAL topline (Nov 17, 2026)</a>: median OS 24.0 vs 14.7 months, HR 0.59, p=0.035; 126 patients randomized.</li>\n"""

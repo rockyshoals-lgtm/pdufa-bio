@@ -391,8 +391,8 @@ Patients are randomized 1:1 to GPS versus investigator's choice of best availabl
 analysis plan triggers the final analysis only once <b>80 events (deaths)</b> have occurred across both arms
 pooled. Per the company's May 12, 2026 disclosure, reaching the 80th event triggers, in order: database lock
 &rarr; blinded data review &rarr; statistical analysis &rarr; unblinding &rarr; disclosure of topline results.</p>
-<p>Two facts govern how the running count should be read. <b>SELLAS states it remains blinded</b> to all
-efficacy and survival outcomes, so the disclosed counts are pooled totals that cannot distinguish the GPS arm
+<p>Until the Nov 17, 2026 topline, two facts governed how the running count should be read. <b>SELLAS stated it was blinded</b> to all
+efficacy and survival outcomes, so the disclosed counts were pooled totals that could not distinguish the GPS arm
 from the control arm. And the company stated that because no outcomes analyses were performed, the one-time
 aggregate update <b>incurred no statistical penalty</b>.</p>
 
@@ -515,17 +515,17 @@ five sessions later versus that same prior close. Computed from FMP split-adjust
 <div class="card">
 <div class="fact">Across 21 dated events since Nov 2024, the <b>mean absolute day-of move was 6.1%</b>; only <b>8 of 21 (38%)</b> closed higher on the day.</div>
 <div class="fact">Mean signed day-of move was <b>&minus;1.1%</b>, while the mean move five sessions later was <b>+9.5%</b>; the drift after these events was consistently larger and more positive than the day-of reaction.</div>
-<div class="fact">The two most positive-sounding REGAL headlines were sold on the day: the 60th-event interim-analysis trigger (Dec 10, 2024) closed <b>&minus;4.6%</b> and fell a further 17.8% the next session; the positive interim-analysis outcome (Jan 23, 2025) closed <b>&minus;13.3%</b> on <b>17.4&times;</b> average volume: then was +16.7% five sessions later.</div>
+<div class="fact">The two most positive-sounding REGAL headlines closed lower on the day: the 60th-event interim-analysis trigger (Dec 10, 2024) closed <b>&minus;4.6%</b> and fell a further 17.8% the next session; the positive interim-analysis outcome (Jan 23, 2025) closed <b>&minus;13.3%</b> on <b>17.4&times;</b> average volume: then was +16.7% five sessions later.</div>
 <div class="fact">The Dec 29, 2025 release disclosing that the 80th event had <b>not</b> arrived on schedule closed <b>+16.7%</b> on 4.3&times; volume, and was <b>+42.9%</b> five sessions later.</div>
 <div class="fact">REGAL/IDMC events (n=5) averaged a 7.2% absolute day-of move and <b>+16.5%</b> at +5d; SLS009 and conference-data events (n=9) averaged 4.0% day-of and +3.1% at +5d.</div>
 <div style="margin-top:12px"><a href="/research/sls-deep-dive" style="font-weight:700">Full event-by-event table with volume multiples &rarr;</a></div>
 </div>
 
-<h2>5. Documented bull and bear facts</h2>
-<p>Both columns contain only statements traceable to a primary source or computed from market data, presented
-without weighting. Neither column is a recommendation.</p>
+<h2>5. Documented facts, grouped</h2>
+<p>Both columns contain only statements traceable to a primary source or computed from market data, grouped
+without weighting. Neither column is a recommendation, and neither says what the stock will do.</p>
 <div class="grid2">
-<div class="card bull"><h3>Cited by the bull case</h3>
+<div class="card bull"><h3>Program strengths on record</h3>
 <div class="fact">The pre-specified <b>60-event interim analysis was passed</b> (futility, efficacy, safety): announced Jan 23, 2025.</div>
 <div class="fact">At that analysis, <b>pooled median survival appeared to be at least 13.5 months</b> against an expected ~6 months in a comparable population.</div>
 <div class="fact">The <b>IDMC recommended continuation without modification</b> in August 2025, with no safety concerns identified.</div>
@@ -539,18 +539,13 @@ without weighting. Neither column is a recommendation.</p>
 <div class="fact">SLS009 at ASH 2025: <b>46% ORR</b> across cohorts, 58% in patients with one prior line, median OS 8.9 months in the least pre-treated cohort vs a stated ~2.5-month historical benchmark.</div>
 <div class="fact">SLS009 in newly diagnosed AML (Phase 2, Group 4, preliminary, Dec 14, 2026 release): in TP53-mutated patients, <b>89% ORR (8 of 9)</b> with SLS009 plus azacitidine/venetoclax vs 40% (4 of 10) with azacitidine/venetoclax alone; 75% vs 63% across all 39 evaluable. The groups are small and no survival data were reported; Group 5 is enrolling.</div>
 </div>
-<div class="card bear"><h3>Cited by the bear case</h3>
+<div class="card bear"><h3>Risks and costs on record</h3>
 <div class="fact"><b>The timeline has slipped repeatedly.</b> The 80th event was expected before year-end 2025; as of {VERIFIED_TXT} it is unannounced, {DAYS_SINCE} days past the 78-event as-of date and beyond all three windows implied by the company's own disclosed pace.</div>
-<div class="fact"><b>Blinded pooled counts cannot distinguish the arms.</b> Longer pooled survival could reflect the control arm, the GPS arm, or both; SELLAS is blinded and cannot say.</div>
 <div class="fact"><b>REGAL is open-label</b>, a 1:1 randomized comparison against investigator's choice, not a blinded placebo-controlled design.</div>
 <div class="fact"><b>The share count keeps growing</b>: shares outstanding 153.1M at Dec 31, 2025 to <b>203.5M at Sep 30, 2026</b>, mostly from warrant exercises (Q3 10-Q), then 13.3M more sold at $13.00 in the offering that closed Nov 20.</div>
 <div class="fact">The <b>$150M ATM</b> (unused as of Nov 12) is authorized future dilution on top of that increase, and 33.7M further shares were reserved for warrants, options, RSUs and plan issuance at Sep 30 (Q3 10-Q).</div>
 <div class="fact"><b>Losses are widening</b>: net loss $10.1M in Q3 2026 vs $6.8M in Q3 2025 ($28.1M vs $19.2M for the first nine months); accumulated deficit $303.1M at Sep 30, 2026.</div>
 <div class="fact"><b>The 3D Medicines arbitration was lost.</b> On Jul 24, 2026 the sole HKIAC arbitrator dismissed SELLAS's claims (which sought, among other things, $13.0M of disputed milestone payments) and allocated roughly $1.0M of 3D Medicines' legal and administrative costs to SELLAS, taken as a Q2 charge (Jul 27, 2026 8-K; Q2 10-Q note 5).</div>
-<div class="fact"><b>The interim analysis was a continuation decision, not a success declaration</b>: it permitted the trial to continue; it did not establish the primary endpoint will be met.</div>
-<div class="fact"><b>Positive REGAL headlines have historically been sold</b> (see the reaction record above).</div>
-<div class="fact"><b>Part of the mid-2026 move was not clinical</b>, coverage attributed the June 25 surge substantially to the change-of-control amendment being read as merger preparation, and to retail/WallStreetBets momentum.</div>
-<div class="fact"><b>Expectations are elevated</b>: the stock closed at ${last:.2f} on {lastd} against a 52-week range of ${lo52:.2f}: ${hi52:.2f}, {yr_txt}.</div>
 </div>
 </div>
 
