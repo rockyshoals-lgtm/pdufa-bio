@@ -4403,6 +4403,13 @@
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's December 18, 2026 approval of Cablivi (Sanofi), so /decisions and the 2026 counts left it out.",
    "now": "Added: the FDA approved an expanded CABLIVI (caplacizumab-yhdp) indication for adults with acquired thrombotic thrombocytopenic purpura, with immunosuppressive therapy, with or without plasma exchange on December 18, 2026 (BLA 761112 supplement 22); Sanofi release (PR Newswire), December 22, 2026, 08:00 ET. The decision has its own page at /fda-decision/SNY-2026-12-22 and a row on /decisions.",
    "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761112Orig1s022ltr.pdf; Sanofi release (PR Newswire), December 22, 2026, 08:00 ET: https://www.prnewswire.com/news-releases/sanofis-cablivi-approved-in-the-us-for-attpittp-with-or-without-plasma-exchange-in-adults-302973110.html"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/ticker/VXRT",
+   "was": "Vaxart's oral COVID-19 vaccine Phase 2b topline was listed twice, once in a window ending June 30, 2027 and once in a window ending December 31, 2027.",
+   "now": "Listed once, in the first half of 2027. Vaxart's third quarter release of November 5, 2026 says “by mid-year 2027”.",
+   "source": "https://www.sec.gov/Archives/edgar/data/72444/000143774926035275/ex_1039446.htm"
   }
  ],
  "legacy": [
