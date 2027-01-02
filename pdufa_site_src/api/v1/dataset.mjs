@@ -58796,5 +58796,44 @@ export default [
     "note": "same trial listed under Biogen (partner) from Biogen's own release"
    }
   }
+ },
+ {
+  "id": "pdufa_ogn_2027-06-30_miudella",
+  "t": "OGN",
+  "company": "Organon & Co.",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "dm": "2027-06",
+  "name": "MIUDELLA (copper intrauterine system) - extended duration of use up to 6 years (sNDA)",
+  "type": "PDUFA",
+  "ta": "Women's Health",
+  "cap": "",
+  "st": "Upcoming",
+  "ua": "2027-01-02T05:31:28Z",
+  "url": "/pdufa/OGN-miudella-6-year",
+  "_d": {
+   "indication": "Prevention of pregnancy: extending MIUDELLA's approved duration of use from 3 to 6 years",
+   "event_slug": "OGN-miudella-6-year",
+   "source": "Organon release, September 14, 2026, 7:30 am EDT (Business Wire; sNDA accepted for review)",
+   "source_url": "https://www.organon.com/news/organon-announces-us-fda-has-accepted-for-review-a-supplemental-new-drug-application-for-miudella-a-hormone-free-intrauterine-device/",
+   "source_quote": "with Prescription Drug User Fee Act (PDUFA) action expected in the second quarter of calendar year 2027.",
+   "source_note": "Found 2027-01-01 (ET) by an OMW sweep of SEC filings, press wires and sponsor releases for 2027 PDUFA dates, and read on Organon's own release page; the quarter is the sponsor's own statement.",
+   "date_note": "Organon stated the PDUFA action as expected in the second quarter of calendar year 2027, with no day. The row is keyed to the quarter's last day as a sort key only; it is not a stated goal day.",
+   "goal_date": "Q2 2027 (quarter stated by the sponsor)",
+   "applicant_note": "The sNDA was submitted by Sebela Women's Health (private); Organon (NYSE: OGN) holds the exclusive global license to MIUDELLA and announced the acceptance.",
+   "app_type": "sNDA",
+   "app_type_quote": "Sebela Women\u2019s Health\u2019s supplemental New Drug Application (sNDA) for MIUDELLA\u00ae (copper intrauterine system)",
+   "filed_indication": "Prevention of pregnancy, extended duration of use for up to 6 years",
+   "indication_quote": "for an extended duration of use for up to 6 years",
+   "review_type": "unstated",
+   "verified_at": "2027-01-01",
+   "runup_note": "Run-up is measured for day-dated goals and decided events only",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2027-01-01 from the sponsor's own statement (2026-09-14): quarter only"
+    }
+   ]
+  }
  }
 ];
