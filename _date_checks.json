@@ -9725,11 +9725,11 @@
    }
   },
   "readout_nvct_2027-06-30": {
-   "checked": "2026-12-24",
+   "checked": "2027-01-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.globenewswire.com/news-release/2026/11/04/3395165/0/en/nuvectis-pharma-reports-third-quarter-2026-financial-results-and-business-highlights.html",
-   "by": "auto re-check (recheck_upcoming_dates.py)",
-   "note": "source still carries the quoted date, and no SEC filing since names this drug, its code or its trial",
+   "source": "https://www.biospace.com/press-releases/nuvectis-pharma-highlights-recent-pipeline-progress-and-outlines-2027-development-plans",
+   "by": "manual",
+   "note": "Re-read 2027-01-02 ~04:10 UTC (Jan 1, 11:10 PM ET). Nuvectis Dec 31, 2026 release (GLOBE NEWSWIRE, read on its BioSpace copy): \"updates on the osimertinib and lorlatinib NXP900 combinations are expected in the first half of 2027.\" First half of 2027 holds.",
    "sig": "3d298b70254f3c85",
    "prior": {
     "checked": "2026-11-26",
@@ -12534,26 +12534,34 @@
    }
   },
   "readout_igc_2027-01-31-calma": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
+   "source": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006336/igcs3122926.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC, afternoon). IGC Nov 18, 2026: the Company \"anticipates reporting topline results during the December 2026/January 2027 timeframe.\" IGC's 8-K filed Dec 28, 2026 (Item 1.01 services agreement) does not mention CALMA or IGC-AD1.",
+   "note": "Re-read 2027-01-02 ~04:10 UTC (Jan 1, 11:10 PM ET). IGC Form S-3 filed Dec 31, 2026: the company \"anticipated reporting topline results during the December 2026/January 2027 timeframe\"; \"The trial remains ongoing\". No CALMA results release found; window holds.",
    "sig": "00f3ccd8bbccca89",
    "prior": {
     "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
     "by": "manual",
-    "note": "Re-read 2026-12-30 (UTC). IGC Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 3 and Dec 4, 2026 8-Ks give no new timing; no result found.",
+    "note": "Re-read 2026-12-30 (UTC, afternoon). IGC Nov 18, 2026: the Company \"anticipates reporting topline results during the December 2026/January 2027 timeframe.\" IGC's 8-K filed Dec 28, 2026 (Item 1.01 services agreement) does not mention CALMA or IGC-AD1.",
     "sig": "00f3ccd8bbccca89",
     "prior": {
-     "checked": "2026-12-28",
+     "checked": "2026-12-30",
      "verdict": "CONFIRMED",
      "source": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
      "by": "manual",
-     "note": "Re-read 2026-12-28 (UTC). IGC release Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 23, 2026 8-K (notes) gives no new timing.",
-     "sig": "00f3ccd8bbccca89"
+     "note": "Re-read 2026-12-30 (UTC). IGC Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 3 and Dec 4, 2026 8-Ks give no new timing; no result found.",
+     "sig": "00f3ccd8bbccca89",
+     "prior": {
+      "checked": "2026-12-28",
+      "verdict": "CONFIRMED",
+      "source": "https://www.accessnewswire.com/newsroom/en/biotechnology/igc-pharma-completes-dosing-in-phase-2-calma-trial-of-igc-ad1-for-agitation-in-alzhei-1253231",
+      "by": "manual",
+      "note": "Re-read 2026-12-28 (UTC). IGC release Nov 18, 2026: \"The Company anticipates reporting topline results during the December 2026/January 2027 timeframe\". IGC's Dec 23, 2026 8-K (notes) gives no new timing.",
+      "sig": "00f3ccd8bbccca89"
+     }
     }
    }
   },
