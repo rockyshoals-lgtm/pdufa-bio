@@ -103,7 +103,15 @@ def line(r):
         # naming; it is still not a day, so no margin is computed anywhere and this line says "month". A row
         # whose `source` is its own decision letter (HYRNUO: date_note "never sourced") does not qualify.
         y, m = (int(x) for x in str(goal)[:7].split("-"))
-        parts.append(f"Goal month {MON[m]} {y}, no day stated ({link(short_source(d.get('source') or 'sponsor filing'), d.get('source_url'))})")
+        sq = str(d.get("source_quote") or "")
+        if EXPECTED_BY.search(sq) and not GOAL_WORDS.search(sq):
+            # 2027-01-02 (OMW, red team on Roche vamikibart): Genentech's "is expected to make a decision on approval
+            # by November 2026" names no goal date or goal month; a decision "by" a month can come before it. The
+            # line states the company's expectation in its own terms instead of calling it a goal month.
+            parts.append(f"Decision expected by {MON[m]} {y}, no goal date stated "
+                         f"({link(short_source(d.get('source') or 'sponsor filing'), d.get('source_url'))})")
+        else:
+            parts.append(f"Goal month {MON[m]} {y}, no day stated ({link(short_source(d.get('source') or 'sponsor filing'), d.get('source_url'))})")
     elif (goal and str(r.get("dp")) == "quarter" and not d.get("goal_unsourced") and (d.get("source") or d.get("source_url"))
           and d.get("source_url") not in (d.get("decision_source_url"), d.get("fda_action_source_url"))
           and re.search(r"quarter", str(d.get("date_note") or "") + str(d.get("source_quote") or ""), re.I)
@@ -119,6 +127,11 @@ def line(r):
         parts.append("Goal date: none on record")
     return (f'{B}<p class="note" style="margin:6px 0 10px;font-size:12.5px;color:#a7bcd9">'
             f'<b style="color:#cfe0f5">Verified against:</b> ' + " &middot; ".join(parts) + f'.</p>{E}')
+
+
+# 2027-01-02: a month-precision source line that only says a decision is expected by/in a month, with no goal wording.
+EXPECTED_BY = re.compile(r"\b(?:expected|anticipated)\b[^.]{0,80}\b(?:decision|action|approval)\b[^.]{0,40}\b(?:by|in)\b", re.I)
+GOAL_WORDS = re.compile(r"PDUFA|goal|target action|action date|user fee|target date", re.I)
 
 
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
