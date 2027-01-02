@@ -1,8 +1,10 @@
 # -*- coding: utf-8 -*-
-"""apply_0102g_readouts.py -- 42 company-stated 2027 readouts pdufa.bio did not list, and one duplicate removed (Jan 2, 2027 ET).
+"""apply_0102m_readouts.py -- 35 company-stated 2027 readouts from seven larger companies (Jan 2, 2027 ET).
 
-Companies whose 2027 readouts were missing: most had no row on the site at all. Found by checking company releases,
-SEC filings and decks name by name on Jan 2, 2027.
+AbbVie (pipeline deck as of Oct 30, 2026, 2027 column of 'Anticipated Key Pipeline Events'), AstraZeneca (Q3 2026
+clinical trials appendix, the trial's own 'Data anticipated' line), Novartis, Roche, Sarepta and Telix decks.
+Left out: every volrustomig trial (AstraZeneca stopped the program on Dec 22, 2026, after the appendix was
+published), trials already listed under a partner, and early trials whose first results are already public.
 
 How each row was checked: one reader found the company's newest statement and wrote the row; a second reader, given
 only the ticker, drug, trial and source link (not the timing), opened the source and wrote down the timing it states.
@@ -10,9 +12,9 @@ Only rows where both readings agree are here. The second reader also looked for 
 results already out, company bought or delisted) and read the ClinicalTrials.gov record where one is given; the
 registry is context only, the window is always the company's own.
 
-Rows live in apply_0102g_rows.json. Idempotent. Facts only, not investment advice.
+Rows live in apply_0102m_rows.json. Idempotent. Facts only, not investment advice.
 
-    python apply_0102g_readouts.py [--dry-run]
+    python apply_0102m_readouts.py [--dry-run]
 """
 import io
 import json
@@ -21,24 +23,11 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATASET = os.path.join(HERE, "pdufa_site_src", "api", "v1", "dataset.mjs")
-ROWS = os.path.join(HERE, "apply_0102g_rows.json")
+ROWS = os.path.join(HERE, "apply_0102m_rows.json")
 CORR = os.path.join(HERE, "_corrections.json")
 DRY = "--dry-run" in sys.argv
 DAY = "2027-01-02"   # Eastern day the sources were read (fixed, so a rerun writes the same)
 UA = "2027-01-02T10:00:00Z"
-
-# Vaxart's oral COVID-19 Phase 2b readout was listed twice from the same Nov 5, 2026 release ("by mid-year 2027").
-# The row whose window ends June 30, 2027 is right; this one ran to Dec 31, 2027.
-DROP = "readout_vxrt_2027-12-31-oral"
-ENTRY = {
-    "date": DAY,
-    "page": "/ticker/VXRT",
-    "was": ("Vaxart's oral COVID-19 vaccine Phase 2b topline was listed twice, once in a window ending June 30, 2027 "
-            "and once in a window ending December 31, 2027."),
-    "now": ("Listed once, in the first half of 2027. Vaxart's third quarter release of November 5, 2026 says \u201cby "
-            "mid-year 2027\u201d."),
-    "source": "https://www.sec.gov/Archives/edgar/data/72444/000143774926035275/ex_1039446.htm",
-}
 
 
 def build(o):
@@ -75,25 +64,10 @@ def main():
             continue
         rows.append(build(o))
         ch.append("+ " + o["id"])
-    for r in rows:   # one spelling per company: the one Lisata's own releases use
-        if r["t"] == "LSTA" and r["company"] != "Lisata Therapeutics, Inc.":
-            r["company"] = "Lisata Therapeutics, Inc."
-            ch.append("~ company name " + r["id"])
-    if any(r["id"] == DROP for r in rows):
-        rows = [r for r in rows if r["id"] != DROP]
-        ch.append("- " + DROP)
     if ch and not DRY:
         out = src[:i] + json.dumps(rows, indent=1, ensure_ascii=asc) + src[j:]
         json.loads(out[out.index("["):out.rindex("]") + 1])
         io.open(DATASET, "w", encoding="utf-8", newline="").write(out)
-    raw = io.open(CORR, encoding="utf-8").read()
-    c = json.loads(raw)
-    if not any(e.get("page") == ENTRY["page"] and e.get("was") == ENTRY["was"] for e in c["entries"]):
-        c["entries"].append(ENTRY)
-        ch.append("+ correction " + ENTRY["page"])
-        if not DRY:
-            io.open(CORR, "w", encoding="utf-8").write(json.dumps(c, indent=1, ensure_ascii=False) +
-                                                      ("\n" if raw.endswith("\n") else ""))
     for x in ch:
         print("  " + x)
     print("%d change(s)%s" % (len(ch), " (dry run)" if DRY else ""))
