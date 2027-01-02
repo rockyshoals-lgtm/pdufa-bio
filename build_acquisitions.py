@@ -206,7 +206,14 @@ def title_of(d, S=None):
     return f"{b} offers to buy {t}" if d.get("verb") == "offer" else f"{b} to buy {t}"
 
 
+def told_late(d):
+    """True when a party first announced the deal after it had closed (the two days would otherwise read as an error)."""
+    return bool(d["status"] == "closed" and d_of(d["closed"]) and d["closed"] < d["announced"])
+
+
 def status_words(d):
+    if told_late(d):
+        return f"Closed {esc(closed_words(d))}, before it was announced"
     if d["status"] == "closed":
         return f"Closed {esc(closed_words(d))}" if d["closed"] or not d.get("closed_text") \
             else f"Closed ({esc(d['closed_text'])})"
@@ -346,7 +353,7 @@ def hub_page(deals, S):
     B += [f'<h2 id="closed">Latest {min(RECENT_CLOSED, len(cl))} closed deals</h2>'
           '<table><tr><th>Closed</th><th>Deal</th><th>Announced</th><th>Source</th></tr>']
     B += [f'<tr data-deal-row="{esc(d["id"])}"><td class="dt">{esc(short(d["closed"]) or closed_words(d))}</td><td><a href="{year_path(d)}">'
-          f'{title_of(d)}</a></td><td>{esc(short(d["announced"]))}</td><td><a href="{esc(latest_source(d))}" '
+          f'{title_of(d)}</a></td><td>{esc(short(d["announced"]))}{" (after it closed)" if told_late(d) else ""}</td><td><a href="{esc(latest_source(d))}" '
           f'rel="noopener nofollow">Source</a></td></tr>' for d in cl[:RECENT_CLOSED]]
     B.append('</table>')
     if en:
