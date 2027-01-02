@@ -27,7 +27,7 @@ export default async (req, res) => {
   if (!RESEND) {
     console.error('auth_request_unconfigured: RESEND_API_KEY unset');
     return res.status(503).json({ error: { code: 'unconfigured',
-      message: 'Email sign-in is not configured yet. Please contact support@pdufa.bio and we will send your key.' } });
+      message: 'Email sign-in is not configured yet. Please email info@pdufa.bio and we will send your key.' } });
   }
 
   // Always answer the same way — never reveal whether an email has an account.

@@ -4314,7 +4314,14 @@
    "source": "FDA complete response letter to Praxis, NDA 221226, signed 12/14/2026: https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf ; FDA approval letter to Takeda, BLA 125476/S-067 and 761133/S-015, signed 12/18/2026: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125476Orig1s067;761133Orig1s015ltr.pdf ; FDA Novel Drug Approvals for 2026, Khondaya (ianalumab-bdux), approval date 12/14/2026: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
+   "page": "/login",
+   "was": "Four contact points named pdufa.bio addresses that no one reads, not the site's working contact mailbox: the sign-in page's error message (shown when sign-in email is not set up), the Pro waitlist service's error message (shown when its storage is down), the contact line in /llms.txt and the contact line in /.well-known/security.txt. A note sent to any of them would have gone unanswered.",
+   "now": "All four name the site's working contact mailbox, info at pdufa.bio.",
+   "source": "pdufa.bio mailbox list, January 2, 2027"
+  },
+  {
+   "date": "2027-01-02",
    "page": "/decisions/2025",
    "was": "The 2025 decisions page linked our 2026 decision timing study as the page that counts the 2025 decisions against their goal dates. That study counts 2026 only.",
    "now": "It links the count of decisions since January 2024, which holds the 2025 decisions: 122 counted, 76 before the goal date, 37 on it and 9 after it.",
