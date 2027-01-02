@@ -1367,52 +1367,6 @@
    "read_notes": ""
   },
   {
-   "id": "halozyme-surf-bio-2026-01-28",
-   "kind": "acquisition",
-   "buyer": "Halozyme Therapeutics, Inc.",
-   "buyer_short": "Halozyme Therapeutics",
-   "buyer_listing": "Nasdaq: HALO",
-   "buyer_ticker": "HALO",
-   "target": "Surf Bio, Inc.",
-   "target_short": "Surf Bio",
-   "target_listing": "private",
-   "target_ticker": "",
-   "announced": "2026-01-28",
-   "announced_source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000011/ex991guidance2026pressrele.htm",
-    "what": "Halozyme release, 8-K Ex 99.1",
-    "quote": "The Company also announced it acquired Surf Bio, Inc. (\"Surf Bio\"), a biopharmaceutical company with an innovative, biologic hyperconcentration technology seeking to transform the delivery of antibodies and biologics, in December 2025."
-   },
-   "status": "closed",
-   "terms": "Halozyme paid $300 million upfront, subject to price adjustments, plus up to $100 million in milestone payments tied to product development and regulatory approval, for up to $400 million in total.",
-   "terms_quote": "The Company acquired Surf Bio for an upfront payment of $300 million, subject to customary purchase price adjustments, and up to $100 million milestone payments contingent on product development and regulatory approval milestones, for a total consideration of up to $400 million.",
-   "expected_close": "",
-   "expected_close_source": {},
-   "closed": "2025-12",
-   "closed_text": "",
-   "closed_source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000023/ex991q420258-k.htm",
-    "what": "Halozyme full-year 2025 results, 8-K Ex 99.1",
-    "quote": "In December 2025, Halozyme completed the acquisition of Surf Bio, Inc. (\"Surf Bio\"), subsequently renamed Halozyme Surf Bio, Inc."
-   },
-   "ended": "",
-   "ended_why": "",
-   "ended_source": {},
-   "after": "",
-   "drugs": [],
-   "status_note": "",
-   "next_dates": [],
-   "site": {
-    "all_rows_of": [],
-    "tickers": [
-     "HALO"
-    ],
-    "terms": []
-   },
-   "checked": "2027-01-01",
-   "read_notes": "First disclosed January 28, 2026, after it had closed in December 2025; sources read give the month only. A 2025 closing, so decide whether it belongs in a 2026 list. Halozyme's Q3 2026 10-Q now calls the technology Aerocon."
-  },
-  {
    "id": "medtronic-cathworks-2026-02-03",
    "kind": "acquisition",
    "buyer": "Medtronic plc",
@@ -2860,7 +2814,7 @@
     "quote": "announced that it has signed a definitive agreement to acquire Amplitude Vascular Systems, Inc. (AVS)"
    },
    "status": "closed",
-   "terms": "Terms were not disclosed.",
+   "terms": "Stryker's announcement gave no price.",
    "terms_quote": "",
    "expected_close": "",
    "expected_close_source": {},
@@ -3551,7 +3505,7 @@
   {
    "id": "archimed-esperion-2026-05-01",
    "kind": "acquisition",
-   "buyer": "ARCHIMED (funds managed by; healthcare investment firm)",
+   "buyer": "Funds managed by ARCHIMED (healthcare investment firm)",
    "buyer_short": "ARCHIMED",
    "buyer_listing": "private",
    "buyer_ticker": "",
@@ -7828,7 +7782,7 @@
    "buyer_ticker": "",
    "target": "Karyopharm Therapeutics Inc.",
    "target_short": "Karyopharm Therapeutics",
-   "target_listing": "Nasdaq: KPTI",
+   "target_listing": "OTC: KPTIQ (delisted from Nasdaq)",
    "target_ticker": "KPTI",
    "announced": "2026-11-02",
    "announced_source": {
