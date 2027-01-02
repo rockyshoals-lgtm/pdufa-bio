@@ -131,7 +131,16 @@ def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
     inr = lambda d, a, b: a.isoformat() <= str(d or "")[:10] <= b.isoformat()  # noqa: E731
 
     def res(r):
-        return (r.get("_d") or {}).get("resolution") or {}
+        x = r.get("_d") or {}
+        if x.get("resolution"):
+            return x["resolution"]
+        # 2027-01-01: a row marked Reported carries its day in d and its release in reported_source_url, with no
+        # resolution block, so the week of Dec 28 said "No tracked company has reported a readout this week" while
+        # Oculis had reported PREDICT-1 on Dec 31. Read those rows too.
+        if r.get("type") == "Readout" and r.get("st") == "Reported" and r.get("dp") == "day" and x.get("reported_source_url"):
+            return {"state": "sponsor_release", "date": str(r.get("d")), "url": x["reported_source_url"],
+                    "headline": str(r.get("name") or "")}
+        return {}
 
     def href(r):
         tk = str(r.get("t") or "")
@@ -199,7 +208,44 @@ def readout_sections(rows, mon, sun, nmon, nsun, today, esc, pretty):
            + ("".join(row(r, "window ends " + pretty(wend(r)), str((r.get("_d") or {}).get("guided_label") or _wl(r)),
                           "#9ec5ff") for r in closing)
               or '<p class="sub">No company readout window closes by then.</p>') + "</div>"]
+    WEEK["reported"] = [(str(r.get("t")), name(r), str(res(r).get("date"))) for r in reported]
+    WEEK["dated"] = [(str(r.get("t")), name(r), str(r.get("d"))) for r in dated]
     return out, len(reported), len(dated), len(closing)
+
+
+WEEK = {"reported": [], "dated": []}     # the last readout_sections() lists, for the page's catalyst answer
+
+
+def meetings(mon, nsun, today):
+    """Medical meetings on file that open this week or next and are not over: (name with year, start, end, page)."""
+    import build_conferences as BC
+    out = []
+    for c in json.load(io.open(os.path.join(HERE, "conferences.json"), encoding="utf-8"))["conferences"]:
+        if mon.isoformat() <= c["start"] <= nsun.isoformat() and c["end"] >= today.isoformat():
+            out.append((BC.name_year(c), c["start"], c["end"]))
+    return sorted(out, key=lambda x: x[1])
+
+
+def catalyst_answer(pending, nxt, decided, mon, nsun, today):
+    """2027-01-01 (search round): "what biotech catalysts are there this week" goes to other trackers in ChatGPT on
+    Dec 25 and Jan 1. The page already holds the parts; this says them in one answer, each from the lists above it."""
+    def lst(items, n=8):
+        s = "; ".join(items[:n])
+        return s + (f"; and {len(items) - n} more listed above" if len(items) > n else "")
+    goals = [f"{r.get('t')} {_dname(r)}, {pretty(r.get('d'))}" for r in pending + nxt]
+    parts = [f"From {pretty(mon.isoformat())} to {pretty(nsun.isoformat())}, as of {pretty(today.isoformat())}: "
+             + (f"{len(goals)} FDA goal date{'s' if len(goals) != 1 else ''} still ahead ({lst(goals)})" if goals
+                else "no FDA goal date still ahead") + "."]
+    rep = [f"{t} {n}, {pretty(d)}" for t, n, d in WEEK["reported"]]
+    parts.append(f"Readout{'s' if len(rep) != 1 else ''} reported this week: {lst(rep)}." if rep else
+                 "No tracked readout has been reported this week so far.")
+    dat = [f"{t} {n}, {pretty(d)}" for t, n, d in WEEK["dated"]]
+    parts.append(f"Readout{'s' if len(dat) != 1 else ''} a company has dated to a day: {lst(dat)}." if dat else
+                 "No company has dated a tracked readout to a day in these two weeks.")
+    mt = [f"{n}, {pretty(a)} to {pretty(b)}" for n, a, b in meetings(mon, nsun, today)]
+    if mt:
+        parts.append(f"Medical meetings opening: {lst(mt)}.")
+    return " ".join(parts)
 
 
 def main():
@@ -319,8 +365,9 @@ def main():
            ("Which FDA decisions are still due this week?",
             (f"{n_pend} goal date{'s' if n_pend != 1 else ''}: " + "; ".join(f"{r.get('t')} {_dname(r)} on {pretty(r.get('d'))}" for r in pending)
              if pending else "No further goal dates fall in this week.") + " A goal date is the FDA's target, not a promise of a decision that day."),
+           ("What biotech catalysts are there this week and next?", catalyst_answer(pending, nxt, decided, mon, nsun, today)),
            ("Where do these dates come from?",
-            "From the FDA's approval letters, Drugs@FDA and FDA notices for decisions, and from SEC filings and company releases for goal dates. Each row links its page and source.")]
+            "From the FDA's approval letters, Drugs@FDA and FDA notices for decisions, and from SEC filings and company releases for goal dates and readouts. Each row links its page and source.")]
     faq_ld = ('<script type="application/ld+json">' + json.dumps(
         {"@context": "https://schema.org", "@type": "FAQPage", "url": f"{BASE}/{PATH}",
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},

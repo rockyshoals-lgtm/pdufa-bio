@@ -80,7 +80,7 @@ def main():
                    editions[-1] if editions else None)
         if not nxt:
             continue
-        code = nxt.get("code") or code          # the organiser's casing (ObesityWeek, IDWeek, ESMO Asia)
+        code = BC.label(nxt) if nxt.get("code") else code          # the organiser's casing (ObesityWeek, IDWeek, ESMO Asia)
         name = nxt.get("name") or code
         year = str(nxt.get("start", ""))[:4]
 
@@ -144,7 +144,7 @@ def main():
         try:
             S = json.load(open(os.path.join(HERE, "_conference_runup_stats.json"),
                                encoding="utf-8"))
-            cs = S["by_conference"].get(code)
+            cs = S["by_conference"].get(nxt.get("code") or code)
         except Exception:
             cs = None
         if cs and "runup_10d" in cs and "post_5d" in cs:
