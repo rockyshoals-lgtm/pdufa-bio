@@ -4522,6 +4522,13 @@
    "was": "The BIS-001ER (huperzine A) readout row (NCT03474770) named the company Supernus Pharmaceuticals, Inc.",
    "now": "The row names the company Supernus, Inc., the name the combined company of Supernus Pharmaceuticals and Indivior Pharmaceuticals has used since the merger closed on November 2, 2026. The ticker is still SUPN.",
    "source": "Supernus, Inc. press release, November 2, 2026 (GlobeNewswire, BioSpace copy): https://biospace.com/press-releases/supernus-and-indivior-complete-merger-creating-a-diversified-cns-biopharmaceutical-leader"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/ticker/SLN",
+   "was": "Silence Therapeutics' oral presentation of the Phase 2 SANRECO trial of divesiran at ASH 2026 (Publication 928, December 14, 2026) was listed as “Scheduled date passed; no company results release found”.",
+   "now": "The presentation was given on December 14, 2026 (ASH online program, abstract 928, oral session 634) and Silence posted the slides: “88% patients maintained Hct<45% and did not have phlebotomies during weeks 18-36 (p<0.0001)”. The row now shows “Company-posted presentation 2026-12-14”. Silence issued no press release on the talk; it presented the SANRECO topline results in a webcast on August 10, 2026.",
+   "source": "Silence Therapeutics ASH 2026 oral presentation (company-posted PDF): https://s27.q4cdn.com/622061554/files/doc_news/2026/12/Oral_Presentation-ASH-Sanreco_2026-2-Dec07.pdf ; ASH 2026 online program, abstract 928: https://onlineprogram.hematology.org/paper-details.aspx?pid=693466"
   }
  ],
  "legacy": [

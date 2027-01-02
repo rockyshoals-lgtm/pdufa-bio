@@ -31430,9 +31430,16 @@ export default [
    ],
    "ta_basis": "Company release: indication stated as Polycythemia vera",
    "resolution": {
-    "state": "no_topline",
+    "state": "sponsor_release",
+    "date": "2026-12-14",
+    "headline": "SANRECO Phase 2 randomized, double-blind trial of divesiran in patients with Polycythemia Vera (ASH 2026 oral presentation)",
+    "url": "https://s27.q4cdn.com/622061554/files/doc_news/2026/12/Oral_Presentation-ASH-Sanreco_2026-2-Dec07.pdf",
     "checked": "2027-01-02",
-    "searched": "17 sponsor press releases (FMP) through 2027-01-02"
+    "reviewed": "2027-01-02",
+    "basis": "company's own posting of the presentation, read by hand and re-read by an independent red team; the date is the ASH program's (the deck prints no meeting or date)",
+    "kind": "presentation",
+    "quote": "88% patients maintained Hct<45% and did not have phlebotomies during weeks 18-36 (p<0.0001)",
+    "session": "Oral, Publication 928, session 634, Monday, December 14, 2026, 2:45-4:15 p.m., MCCNO Hall B, New Orleans (ASH online program: https://onlineprogram.hematology.org/paper-details.aspx?pid=693466); talk 3:30 PM-3:45 PM CT per Silence's Nov 4, 2026 release; no company press release on the talk (EDGAR full text through Jan 4, 2027)"
    }
   }
  },
