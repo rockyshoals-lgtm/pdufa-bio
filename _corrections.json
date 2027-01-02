@@ -4333,6 +4333,13 @@
    "was": "The 2025 decisions page linked our 2026 decision timing study as the page that counts the 2025 decisions against their goal dates. That study counts 2026 only.",
    "now": "It links the count of decisions since January 2024, which holds the 2025 decisions: 122 counted, 76 before the goal date, 37 on it and 9 after it.",
    "source": "https://www.pdufa.bio/research/fda-decision-timing/since-2024"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/earnings/SLGL",
+   "was": "The SLGL earnings page named the company Sol-Gel Technologies. The company changed its corporate name to Sol-Gel Therapeutics Ltd., and its shares began trading on Nasdaq under the new name on December 31, 2026.",
+   "now": "It names the company Sol-Gel Therapeutics Ltd. The ticker stays SLGL, as the company's release says.",
+   "source": "Sol-Gel Form 6-K, exhibit 99.1, December 30, 2026: https://www.sec.gov/Archives/edgar/data/1684693/000117891326005937/exhibit_99-1.htm"
   }
  ],
  "legacy": [
