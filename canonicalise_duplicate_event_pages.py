@@ -120,16 +120,16 @@ def main():
                 _iso = re.search(r"\d{4}-\d{2}-\d{2}", bm.group(0).replace(day, "")) if day else None
                 import datetime as _dt
                 _dcd = _dt.datetime.strptime(day, "%B %d, %Y").date().isoformat() if day else ""
-                _goal = (re.search(r'<span>FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})</b>', t) or [None, ""])[1]
+                _goal = (re.search(r'<span>(?:FDA PDUFA target date|FDA decision expected by)</span><b>(\d{4}-\d{2}-\d{2})</b>', t) or [None, ""])[1]
                 if _dcd:
                     t = _M.decided_language(t, _tk, _drug, word, _dcd, _goal, False, goal_sourced=bool(_goal))
             except Exception as _e:  # noqa: BLE001
                 print(f"  (decided_language on /pdufa/{dup} skipped: {_e})")
             # 2026-12-07: the heading reads as the decision, as on the primary (mark_event_pages_decided.py).
-            t = re.sub(r'(<h1>[^<]{1,40}?) PDUFA Date:( <span class="g">)', r'\1 FDA decision:\2', t, count=1)
+            t = re.sub(r'(<h1>[^<]{1,40}?) (?:PDUFA Date|FDA Decision Expected):( <span class="g">)', r'\1 FDA decision:\2', t, count=1)
             t = re.sub(r"\bis under FDA review\b", f"{'was approved by the FDA' if word == 'Approved' else 'received a Complete Response Letter'}"
                        + (f" ({'announced' if 'announced on' in bm.group(0) else 'on'} {day})" if day else ""), t)
-            t = re.sub(r"<title>([A-Z]{1,6}(?: / [A-Z]{1,6})?) PDUFA date: (.+?), [A-Z][a-z]{2} \d{1,2},? \d{4}( \| pdufa\.bio)?</title>",
+            t = re.sub(r"<title>([A-Z]{1,6}(?: / [A-Z]{1,6})?) (?:PDUFA date|FDA decision expected): (.+?), (?:by )?[A-Z][a-z]{2} \d{1,2},? \d{4}( \| pdufa\.bio)?</title>",
                        lambda m: f"<title>{m.group(1)} FDA decision: {m.group(2)}, {word}{' ' + day if day else ''}{m.group(3) or ''}</title>", t)
         io.open(p, "w", encoding="utf-8").write(t)
         print(f"/pdufa/{dup}: canonical -> /pdufa/{prim} ({n1}), robots noindex,follow ({n2})"

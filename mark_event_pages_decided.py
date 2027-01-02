@@ -156,7 +156,7 @@ def archive_candidates(archive, tk, drug_part, doc0):
     # with no tag in it, and a quarter label ends it like a month does.
     tm = re.search(r"<title[^>]*>[A-Z]{1,6} PDUFA date:\s*([^<]+?),\s*(?:[A-Z][a-z]{2}|Q[1-4]\b)", doc0)
     ttoks = toks(tm.group(1)) if tm else set()
-    gm = re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})</b>',
+    gm = re.search(r'<div class="kv"><span>(?:FDA PDUFA target date|FDA decision expected by)</span><b>(\d{4}-\d{2}-\d{2})</b>',
                    doc0)
     goal = dt.date.fromisoformat(gm.group(1)) if gm else None
     goal_lo = goal
@@ -164,14 +164,14 @@ def archive_candidates(archive, tk, drug_part, doc0):
     # lupus (SLE) application. With no day to parse, the window below was skipped, and once /decisions named the
     # Oct 20, 2025 Gazyva lupus nephritis approval (it read "price-only" before), that 14-month-old approval was
     # stamped on the page and the rebuild's guards failed. A "Mon YYYY" target bounds the window by its month.
-    mm = None if gm else re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>([A-Z][a-z]{2}) (\d{4})</b>',
+    mm = None if gm else re.search(r'<div class="kv"><span>(?:FDA PDUFA target date|FDA decision expected by)</span><b>([A-Z][a-z]{2}) (\d{4})</b>',
                                    doc0)
     if mm and mm.group(1) in _MONTHS:
         y, mo = int(mm.group(2)), _MONTHS.index(mm.group(1)) + 1
         goal_lo = dt.date(y, mo, 1)
         goal = (dt.date(y + (mo == 12), mo % 12 + 1, 1) - dt.timedelta(days=1))
     # A QUARTER TARGET IS STILL A TARGET (2026-12-13, AZN Orpathys "Q2 2027"): bound the window by the quarter.
-    qm = None if (gm or mm) else re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>Q([1-4]) (\d{4})',
+    qm = None if (gm or mm) else re.search(r'<div class="kv"><span>(?:FDA PDUFA target date|FDA decision expected by)</span><b>Q([1-4]) (\d{4})',
                                            doc0)
     if qm:
         y, q = int(qm.group(2)), int(qm.group(1))
@@ -196,7 +196,7 @@ def archive_candidates(archive, tk, drug_part, doc0):
 
 def decided_heading(doc):
     """'<h1>{TK} PDUFA Date: <span class="g">' -> '<h1>{TK} FDA decision: <span class="g">' (idempotent)."""
-    return re.sub(r'(<h1>[^<]{1,40}?) PDUFA Date:( <span class="g">)', r'\1 FDA decision:\2', doc, count=1)
+    return re.sub(r'(<h1>[^<]{1,40}?) (?:PDUFA Date|FDA Decision Expected):( <span class="g">)', r'\1 FDA decision:\2', doc, count=1)
 
 
 def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=True, goal_window=""):
@@ -245,13 +245,13 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
     doc = doc.replace(" is under FDA review to treat", f" {verb_story}")
     doc = doc.replace(" is under FDA review for", f" {verb_story.replace(' to treat', ' for')}")
     # 2. sub line under the h1
-    doc = re.sub(r'<div class="sub">FDA decision \(PDUFA\) target <b>[^<]{6,24}</b>',
+    doc = re.sub(r'<div class="sub">FDA decision (?:\(PDUFA\) target|expected by) <b>[^<]{6,24}</b>',
                  f'<div class="sub">FDA decision <b>{_html.escape(word)} {P}</b>', doc)
     # 3. key facts. 2026-09-15: the fact may hold a WINDOW LABEL or "Date not sourced" rather
     # than an ISO day -- fix_event_page_windows.py rewrote GILD-trodelvy and
     # RHHBY-lunsumio-polivy that way before the decided-skip existed, and the banner then
     # sat over a page still in the pending tense. Any fact value is replaced by the decision.
-    doc = re.sub(r'<div class="kv"><span>FDA PDUFA target date</span><b>[^<]{4,24}</b></div>',
+    doc = re.sub(r'<div class="kv"><span>(?:FDA PDUFA target date|FDA decision expected by)</span><b>[^<]{4,24}</b></div>',
                  f'<div class="kv"><span>FDA decision</span><b>{_html.escape(word)} {P}</b></div>'
                  + goal_kv, doc)
     # 4. FAQ question + answer (HTML and JSON-LD carry the same strings)
@@ -312,11 +312,11 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
     # on the same run, so a page decided on a later day than its title was fitted (GILD
     # bictegravir/lenacapavir, RARE DTX401) never matched here and kept "PDUFA date:" over an
     # Approved body. test_no_past_target_pending_pages.py now fails that shape.
-    tm = re.search(r"<title>([A-Z]{1,6} PDUFA date: (.+?), ([A-Z][a-z]{2} \d{1,2},? \d{4}))(?: \| pdufa\.bio)?</title>", doc)
+    tm = re.search(r"<title>([A-Z]{1,6} (?:PDUFA date|FDA decision expected): (.+?), (?:by )?([A-Z][a-z]{2} \d{1,2},? \d{4}))(?: \| pdufa\.bio)?</title>", doc)
     if not tm:
         # 2026-09-15: a title fix_event_page_windows.py already stripped the date from
         # ("GILD PDUFA date: Trodelvy | pdufa.bio") or fitted with a window label
-        tm = re.search(r"<title>([A-Z]{1,6} PDUFA date: (.+?)(?:, (?:Q[1-4] \d{4}|[A-Z][a-z]{2,8} \d{4}))?)(?: \| pdufa\.bio)?</title>", doc)
+        tm = re.search(r"<title>([A-Z]{1,6} (?:PDUFA date|FDA decision expected): (.+?)(?:, (?:by )?(?:Q[1-4] \d{4}|[A-Z][a-z]{2,8} \d{4}))?)(?: \| pdufa\.bio)?</title>", doc)
     if tm:
         old_title, tdrug = tm.group(1), tm.group(2)
         new_title = f"{tk} FDA decision: {tdrug}, {word} {P}"
@@ -534,7 +534,7 @@ def main():
                          for d, o, g in archive.get(tk, []) if d == want]
             # a bannered page whose banner names a DIFFERENT application's decision (the
             # CORT-relacorilant case: page target 12-17, banner goal 07-11) loses the banner
-            tgt = re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})</b>', doc0)
+            tgt = re.search(r'<div class="kv"><span>(?:FDA PDUFA target date|FDA decision expected by)</span><b>(\d{4}-\d{2}-\d{2})</b>', doc0)
             if tgt and cands and not cands[0].get("_archive"):
                 td = dt.date.fromisoformat(tgt.group(1))
                 cands = [r for r in cands if re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("d")))
@@ -572,7 +572,7 @@ def main():
             # own target date; a dataset candidate whose goal date is not that date (within
             # WINDOW) is a different application. Moved dates are already re-stamped by
             # refresh_moved_pdufa_pages before this runs, so the page's date is current.
-            tgt = re.search(r'<div class="kv"><span>FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})</b>', doc0)
+            tgt = re.search(r'<div class="kv"><span>(?:FDA PDUFA target date|FDA decision expected by)</span><b>(\d{4}-\d{2}-\d{2})</b>', doc0)
             if tgt and cands:
                 td = dt.date.fromisoformat(tgt.group(1))
                 cands = [r for r in cands if re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("d")))

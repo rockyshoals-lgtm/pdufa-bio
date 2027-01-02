@@ -50,6 +50,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
 sys.path.insert(0, HERE)
 import build_upcoming_csv as U  # noqa: E402
+import goal_wording as GW  # noqa: E402
 from build_calendar_feed import esc, fold, window  # noqa: E402
 import ics_seq  # noqa: E402
 
@@ -262,8 +263,14 @@ def event(r, kind, today, uid_, partners=()):
             notes.append(f"Source for the withdrawal: {wsrc}")
     else:
         s, end = window(d, dp)
-        summary = f"{'' if dp == 'day' else '~'}{tk} PDUFA: {drug}"
-        notes.append(f"FDA PDUFA goal date: {goal}." + (" " + PRECISION[dp] if PRECISION.get(dp) else ""))
+        eb = GW.expected_by(r)
+        if eb:
+            # 2027-01-02 (OMW): the company said only that it expects an FDA decision by this day (goal_wording.py)
+            summary = f"{tk} FDA decision expected (per {eb['who']}): {drug}"
+            notes.append(f"{GW.label(r)}. {eb['who']} has not called this day a PDUFA goal date.")
+        else:
+            summary = f"{'' if dp == 'day' else '~'}{tk} PDUFA: {drug}"
+            notes.append(f"FDA PDUFA goal date: {goal}." + (" " + PRECISION[dp] if PRECISION.get(dp) else ""))
         passed = (dp == "day" and d < today.isoformat()) or \
             (dp != "day" and U.window_end(d, dp) and U.window_end(d, dp) < today)
         notes.append("Status: awaiting the FDA decision (goal date passed)." if passed else

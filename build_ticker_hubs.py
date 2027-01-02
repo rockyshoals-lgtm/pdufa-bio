@@ -54,7 +54,7 @@ except Exception:  # noqa: BLE001
 
 
 
-_TGT = re.compile(r'<span>FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})')
+_TGT = re.compile(r'<span>(?:FDA PDUFA target date|FDA decision expected by)</span><b>(\d{4}-\d{2}-\d{2})')
 
 
 def _page_target(slug):

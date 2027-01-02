@@ -324,7 +324,10 @@ def main():
     qa = [("What did the FDA approve today?",
            lede),
           ("When is the next FDA decision?",
-           (f"The next scheduled PDUFA date is {nxt.get('t')}'s "
+           (f"The next scheduled FDA decision: {__import__('goal_wording').expected_by(nxt)['who']} expects one on "
+            f"{nxt.get('t')}'s {_cdn(nxt.get('name'))} by {pretty(nxt.get('d'))}; it has not called that day a PDUFA "
+            f"goal date." if nxt and __import__('goal_wording').expected_by(nxt) else
+            f"The next scheduled PDUFA date is {nxt.get('t')}'s "
             f"{_cdn(nxt.get('name'))} on {pretty(nxt.get('d'))}." + announced_miss_note(nxt)
             if nxt else "No day-precision PDUFA date is currently scheduled.")
            + " The FDA can act before a goal date; in this archive's sourced 2026 "

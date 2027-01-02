@@ -126,7 +126,7 @@ def key_facts(doc, row):
                              new, count=1, flags=re.S)
             doc = doc[:c0] + new + doc[c1:]
     if comp and comp.upper() != tk:
-        doc = re.sub(r'(FDA decision \(PDUFA\) target <b>[^<]*</b> &middot; )' + re.escape(esc(tk)) + r'(</div>)',
+        doc = re.sub(r'(FDA decision (?:\(PDUFA\) target|expected by) <b>[^<]*</b> &middot; )' + re.escape(esc(tk)) + r'(</div>)',
                      lambda m: m.group(1) + esc(comp) + ((" &middot; " + esc(ind)) if ind else "") + m.group(2),
                      doc, count=1)
         doc = _rep_ctx(doc, f"{tk} ({tk})", f"{tk} ({comp})")

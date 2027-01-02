@@ -136,6 +136,13 @@ def ev_sentence(r, decided=False):
         return (f'<p><b>{MONTHS[day.month]} {day.day}</b>: the FDA goal date for '
                 f'<a class="lit" href="{esc(href)}">{who}</a>{ind_txt}. On {MONTHS[_md.month]} {_md.day} the sponsor '
                 f"said the FDA will not act by that date; the review is ongoing.</p>")
+    import goal_wording as _gw
+    _x = _gw.expected_by(r)
+    if _x:
+        # 2027-01-02 (OMW): the company only expects a decision by this day; it names no PDUFA goal date
+        return (f'<p><b>{MONTHS[day.month]} {day.day}</b>: {esc(_x["who"])} expects an FDA decision on '
+                f'<a class="lit" href="{esc(href)}">{who}</a>{ind_txt} by this day. It has not called it a PDUFA '
+                f"goal date; the agency can act earlier or later.</p>")
     return (f'<p><b>{MONTHS[day.month]} {day.day}</b>: the FDA is due to decide on '
             f'<a class="lit" href="{esc(href)}">{who}</a>{ind_txt}. That is the goal '
             f"date; the agency can act earlier or extend it.</p>")

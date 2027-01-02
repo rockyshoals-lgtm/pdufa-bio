@@ -37,6 +37,7 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 sys.path.insert(0, HERE)
 from readout_tip import is_tip, LABEL as TIP_LABEL  # noqa: E402
 from readout_interim import interim as _interim, words as _interim_words  # noqa: E402
+import goal_wording as _gw  # noqa: E402
 DATASET = os.path.join(SITE, "api", "v1", "dataset.mjs")
 STATS = os.path.join(HERE, "runup_study_stats.json")
 OUT = os.path.join(SITE, "calendar.ics")
@@ -198,6 +199,11 @@ def row_event(e, today, cutoff, runup_note, stamp):
         summary = f"{tick} {typ} WITHDRAWN{(' ' + wd) if wd else ''} (no FDA decision): {name}".strip()
 
     desc = [PRECISION_NOTE.get(dp, "")]
+    _eb = _gw.label(e)
+    if _eb:
+        # 2027-01-02 (OMW): the company said only that it expects an FDA decision by this day (goal_wording.py)
+        summary = f"{tick} FDA decision expected: {name}".strip()
+        desc = [f"{_eb}; not stated as a PDUFA goal date."]   # not "Confirmed date."
     if e.get("ta"):
         desc.append(f"Area: {e['ta']}.")
     past_lab = _past_readout_label(e, end, today) if typ == "Readout" else ""

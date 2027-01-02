@@ -23,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import build_today_page as T  # noqa: E402
 from site_dates import eastern_today  # noqa: E402
+import goal_wording as _gw  # noqa: E402  (2027-01-02 OMW)
 
 SITE = T.SITE
 BASE = "https://www.pdufa.bio"
@@ -232,10 +233,12 @@ def catalyst_answer(pending, nxt, decided, mon, nsun, today):
     def lst(items, n=8):
         s = "; ".join(items[:n])
         return s + (f"; and {len(items) - n} more listed above" if len(items) > n else "")
-    goals = [f"{r.get('t')} {_dname(r)}, {pretty(r.get('d'))}" for r in pending + nxt]
+    # 2027-01-02 (OMW): a day the company only expects a decision by is named in its words, not as a goal date
+    goals = [(f"{r.get('t')} {_dname(r)}, FDA decision expected by {pretty(r.get('d'))} per {_gw.expected_by(r)['who']}"
+              if _gw.expected_by(r) else f"{r.get('t')} {_dname(r)}, {pretty(r.get('d'))}") for r in pending + nxt]
     parts = [f"From {pretty(mon.isoformat())} to {pretty(nsun.isoformat())}, as of {pretty(today.isoformat())}: "
-             + (f"{len(goals)} FDA goal date{'s' if len(goals) != 1 else ''} still ahead ({lst(goals)})" if goals
-                else "no FDA goal date still ahead") + "."]
+             + (f"{len(goals)} FDA decision date{'s' if len(goals) != 1 else ''} still ahead ({lst(goals)})" if goals
+                else "no FDA decision date still ahead") + "."]
     rep = [f"{t} {n}, {pretty(d)}" for t, n, d in WEEK["reported"]]
     parts.append(f"Readout{'s' if len(rep) != 1 else ''} reported this week: {lst(rep)}." if rep else
                  "No tracked readout has been reported this week so far.")
@@ -286,6 +289,8 @@ def main():
 
     def up_row(r, label):
         tk, d = esc(r.get("t")), str(r.get("d"))
+        if label == "goal date" and _gw.expected_by(r):
+            label = "decision expected by"   # 2027-01-02 (OMW): the company's words, not a goal date
         return (f'<a class="row" href="{esc(str(r.get("url") or "/pdufa/" + tk))}"><div class="t">{tk} &middot; {pretty(d)} '
                 f'<span style="color:#e3ba5e">{label}</span></div><div class="d">{esc(_dname(r))}</div></a>')
 
