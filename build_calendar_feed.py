@@ -310,10 +310,16 @@ def main():
 
     kept = skipped = 0
     by_prec = {}
+    # 2027-01-02 (OMW): SEQUENCE and LAST-MODIFIED from the published feed (ics_seq.py): a changed entry's SEQUENCE
+    # rises by one and an unchanged one keeps both. DTSTAMP stays this build's time: the feed says METHOD:PUBLISH, and
+    # RFC 5545 3.8.7.2 makes DTSTAMP the time the object was created in that case.
+    import ics_seq
+    prev = ics_seq.previous(OUT)
     for e in rows:
         ev = row_event(e, today, cutoff, runup_note, stamp)
         if ev is None:
             skipped += 1; continue
+        ev = ics_seq.stamp(ev, prev, stamp)
         L += ev
         dp = e.get("dp")
         kept += 1

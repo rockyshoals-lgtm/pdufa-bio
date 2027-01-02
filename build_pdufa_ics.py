@@ -19,6 +19,10 @@ Rules, the same as /calendar.ics (build_calendar_feed.py):
     announcement stays on that day and its title says "announced" (2027-01-01, decision_day).
   * The UID is one per application (ticker + drug), never the date, so a moved or extended goal date updates the
     same event in a subscriber's calendar instead of adding a second one, and a decision replaces it with the outcome.
+  * Each event carries SEQUENCE and LAST-MODIFIED (2027-01-02, ics_seq.py): compared with the published feed, an
+    event whose content changed gets SEQUENCE + 1 and this build's time, an unchanged one keeps both, so calendar apps
+    that go by SEQUENCE move a moved entry and an ordinary rebuild writes an unchanged file. DTSTAMP stays the row's
+    last change (never earlier than LAST-MODIFIED).
   * Every event's notes carry the primary source for the date (and for the outcome, once decided) and the
     pdufa.bio page. Facts only: no prices, run-up figures, odds or cash.
 
@@ -47,6 +51,7 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 sys.path.insert(0, HERE)
 import build_upcoming_csv as U  # noqa: E402
 from build_calendar_feed import esc, fold, window  # noqa: E402
+import ics_seq  # noqa: E402
 
 BASE = "https://www.pdufa.bio"
 FEED = os.path.join(SITE, "calendar", "pdufa.ics")
@@ -344,9 +349,13 @@ def main(dry=False):
     seen = set()
     feed_events, pages = [], {}
     counts = {"open": 0, "decided": 0, "withdrawn": 0}
+    # 2027-01-02 (OMW): SEQUENCE and LAST-MODIFIED from the published feed (ics_seq.py): a changed entry's SEQUENCE
+    # rises by one, an unchanged one keeps both, so an app that goes by SEQUENCE moves a moved entry
+    prev = ics_seq.previous(FEED)
     for r, kind, partners in grouped(selected(rows, today)):
         u = uid(r, seen)
         lines, s, end, summary, notes = event(r, kind, today, u, partners)
+        lines = ics_seq.stamp(lines, prev, STAMP)
         feed_events.append(lines)
         counts[kind] += 1
         url = str(r.get("url") or "")
