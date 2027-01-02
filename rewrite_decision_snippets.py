@@ -159,6 +159,16 @@ def main():
     # Audit 09-20 P0-A: a row whose decision date is the sponsor's ANNOUNCEMENT day (the
     # filing does not state when the FDA acted) must not be titled "Approved Sep 14, 2026,
     # 3 Days Late" -- the snippet is the string an answer engine lifts. Say "announced".
+    # 2027-01-02 (upkeep red team of PR 1114): where the goal day is only the company's "expected to decide by"
+    # day (goal_wording.expected_by_day), the snippet names it that way; the rebuild otherwise wrote "7 days
+    # before its November 30, 2026 PDUFA goal date" back over the Wilserdly page that PR 1114 had reworded.
+    import goal_wording as _gw
+    by_day = {}
+    for r in rows:
+        if r.get("type") == "PDUFA" and str(r.get("st", "")).lower() == "decided" and r.get("dcd"):
+            _x = _gw.expected_by_day(r)
+            if _x:
+                by_day[(str(r.get("t", "")).upper(), str(r.get("dcd", ""))[:10])] = _x["who"]
     announced = {(str(r.get("t", "")).upper(), str(r.get("dcd", ""))[:10])
                  for r in rows if r.get("type") == "PDUFA"
                  and (r.get("_d") or {}).get("decision_date_unsourced")}
@@ -434,6 +444,11 @@ def main():
             when = f"{pretty(dcd)}, {-delta} {_dw(-delta)} before its {pretty(goal)} PDUFA goal date"
         else:
             when = f"{pretty(dcd)}, {delta} {_dw(delta)} after its {pretty(goal)} PDUFA goal date"
+        if (tk, dcd) in by_day and goal:
+            _who = by_day[(tk, dcd)]
+            when = (when.replace(f"before its {pretty(goal)} PDUFA goal date", f"before {pretty(goal)}, when {_who} expected a decision")
+                        .replace(f"after its {pretty(goal)} PDUFA goal date", f"after {pretty(goal)}, when {_who} expected a decision")
+                        .replace("its PDUFA goal date", f"the day {_who} expected a decision"))
         # 160-char budget (test_meta_lengths.py): the answer sentence is non-negotiable,
         # the tail and the long-form names give way in order.
         # Older archive records lack a company name and fall back to the ticker --
