@@ -89,6 +89,8 @@ SITE_LINKS = [
     ("Readouts", "/readouts"), ("Conferences", "/conferences"), ("Corrections", "/corrections"),
     # 2027-01-01 (David: "build out our ... mergers and acquisitions"): biotech deals with terms, status and sources
     ("Biotech mergers", "/acquisitions"),
+    # 2027-01-02: Phase 3 primary results announced in 2025, each with its company release or SEC filing
+    ("Phase 3 results 2025", "/research/phase-3-results-2025"),
     # 2026-12-06 (David's Dec 2 search audit, A9): /llms.txt, the site's guide for AI assistants, was linked only from
     # /developers; a site-wide link lets crawlers and assistants find it from any page (the homepage also sends a
     # Link header to it, pdufa_site_src/vercel.json)
@@ -109,7 +111,7 @@ SITE_GROUPS = [
     ("Approvals", ["/fda-approvals", "/fda-approvals/companies", "/fda-approvals/drugs", "/fda-approvals/types",
                    "/research/fda-approval-weekdays", "/devices/decisions"]),
     ("CRLs", ["/crl", "/crl/facts", "/crl/companies", "/crl/review-clock", "/learn/what-is-a-crl"]),
-    ("Trials", ["/readouts", "/readouts/oncology", "/conferences", "/clinical-trial-success-rates"]),
+    ("Trials", ["/readouts", "/readouts/oncology", "/research/phase-3-results-2025", "/conferences", "/clinical-trial-success-rates"]),
     ("Studies and data", ["/research/fda-decision-timing", "/research/fda-decision-timing/since-2024", "/research/fda-decision-timing/2027", "/runup-by-year", "/coverage", "/changes", "/corrections",
                           "/llms.txt"]),
 ]
