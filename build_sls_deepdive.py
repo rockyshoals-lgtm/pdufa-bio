@@ -148,6 +148,11 @@ def price_chart(rows, marks):
     return "".join(parts)
 
 
+def _mon(iso):
+    import calendar
+    return f"{calendar.month_abbr[int(iso[5:7])]} {iso[:4]}"
+
+
 def main():
     key = load_key()
     rows = daily("SLS", "2024-10-01", TODAY.isoformat(), key)
@@ -240,14 +245,14 @@ release, linked at the bottom) or computed from daily closing prices with the me
 opinions, estimates of success, or price targets on this page.</p>
 
 <div class="grid4">
-  <div class="stat"><div class="note">REGAL events (deaths)</div><div class="big">78 / 80</div><div class="note">as of May 11, 2026</div></div>
-  <div class="stat"><div class="note">Cash &amp; equivalents</div><div class="big">$107.1M</div><div class="note">at Mar 31, 2026 (+$7.5M warrants)</div></div>
+  <div class="stat"><div class="note">REGAL events (deaths)</div><div class="big">80 / 80</div><div class="note">reached Oct 28, 2026 (78 as of May 11, 2026)</div></div>
+  <div class="stat"><div class="note">Cash &amp; equivalents</div><div class="big">$134.7M</div><div class="note">at Sep 30, 2026 (Q3 10-Q) &middot; before the Nov 20 offering, about $161.8M net</div></div>
   <div class="stat"><div class="note">Mean absolute day-of move</div><div class="big">{mean_abs:.1f}%</div><div class="note">{len(EV)} dated events since Nov 2024</div></div>
   <div class="stat"><div class="note">{px_label}</div><div class="big">${last:.2f}</div><div class="note">52w ${lo52:.2f} to ${hi52:.2f} &middot; {lastd}{px_note}</div></div>
 </div>
 
 <div class="card">{chart}
-<div class="note" style="margin-top:8px">SLS daily closes, Oct 2024 to Aug 2026 (split-adjusted). Gold dots mark the five
+<div class="note" style="margin-top:8px">SLS daily closes, {_mon(rows[0][0])} to {_mon(rows[-1][0])} (split-adjusted). Gold dots mark the five
 REGAL milestone disclosures: the 60th-event interim-analysis trigger (Dec 10, 2024), the interim analysis passing
 (Jan 23, 2025), the IDMC periodic review (Aug 7, 2025), the 72-event disclosure (Dec 29, 2025) and the 78-event
 disclosure (May 12, 2026). Hover a dot for the date and close.</div></div>
@@ -311,7 +316,7 @@ and more positive than the day-of reaction.</div>
 <div class="fact">Only 4 of {len(EV)} events produced a day-of move of 10% or more in absolute terms; the largest
 single-day gain was +16.7% (Dec 29, 2025, the 72-event update) and the largest loss was &minus;17.0% (Jan 28, 2025,
 the $25M registered direct offering).</div>
-<div class="fact">The two <b>most positive-sounding REGAL headlines were sold on the day</b>: the 60th-event interim
+<div class="fact">The two <b>most positive-sounding REGAL headlines closed lower on the day</b>: the 60th-event interim
 analysis trigger (Dec 10, 2024) closed &minus;4.6% and fell a further 17.8% by the next session, and the
 positive interim-analysis outcome (Jan 23, 2025) closed &minus;13.3% on 17.4x average volume, though it was
 +16.7% five sessions later.</div>
@@ -322,11 +327,11 @@ prior schedule closed <b>+16.7%</b> on 4.3x volume and was +42.9% five sessions 
 of +3.1%.</div>
 </div>
 
-<h2>Documented bull and bear facts</h2>
-<p>Both columns contain only statements traceable to a primary source or computed from market data. They are
-presented without weighting; neither column is a recommendation.</p>
+<h2>Documented facts, grouped</h2>
+<p>Both columns contain only statements traceable to a primary source or computed from market data, grouped
+without weighting. Neither column is a recommendation, and neither says what the stock will do.</p>
 <div class="grid2">
-<div class="card bull"><h3>Facts cited by the bull case</h3>
+<div class="card bull"><h3>Program strengths on record</h3>
 <div class="fact"><b>The 60-event interim analysis was passed.</b> On Jan 23, 2025 SELLAS announced a positive
 outcome of the pre-specified interim analysis (futility, efficacy and safety), triggered by 60 events.</div>
 <div class="fact"><b>Pooled survival ran ahead of the historical benchmark at that analysis.</b> Pooled median
@@ -337,20 +342,26 @@ concluding the risk-benefit profile supported continued evaluation with no safet
 survival times appearing longer than expected (pooled, blinded).</div>
 <div class="fact"><b>Regulatory designations are in hand:</b> FDA and EMA orphan drug designation for GPS in AML,
 plus FDA Fast Track designation in AML.</div>
-<div class="fact"><b>Balance sheet:</b> $107.1M cash and equivalents at Mar 31, 2026, plus $7.5M of warrant
-proceeds received in Q2 2026 to date; total liabilities of $6.8M and no debt disclosed.</div>
-<div class="fact"><b>A $150M ATM facility is established and entirely unused</b>: the company states it has not
-sold any shares through it to date.</div>
-<div class="fact"><b>R&amp;D spend is being directed at launch readiness:</b> Q1 2026 R&amp;D rose to $5.1M from
-$3.2M, which the company attributes partly to preparation for a potential Biologics License Application for GPS
-following the REGAL final analysis.</div>
+<div class="fact"><b>REGAL met its primary endpoint</b> (Nov 17, 2026 8-K): median overall survival 24.0 months
+with GPS vs 14.7 months with best available therapy, hazard ratio 0.59, two-sided p=0.035, 126 patients randomized.
+These are the company's figures; it intends to present the full data at a major medical meeting in mid-2027.</div>
+<div class="fact"><b>Balance sheet:</b> $134.7M cash and equivalents at Sep 30, 2026 and no debt disclosed (Q3 10-Q).
+After the quarter, the offering that closed Nov 20 raised $172.5M gross, about $161.8M net.</div>
+<div class="fact"><b>The $150M ATM was still unused</b> when the Q3 10-Q was filed on Nov 12, 2026: the company states
+it has not sold any shares through it to date.</div>
+<div class="fact"><b>R&amp;D rose with BLA preparation:</b> Q3 2026 R&amp;D was $7.0M vs $4.2M in Q3 2025, which the
+company attributes mainly to manufacturing, clinical and regulatory consulting and trial costs in preparation for a
+potential Biologics License Application for GPS. It targets a BLA submission within the first half of 2027 (Dec 28
+letter).</div>
 <div class="fact"><b>The second asset is generating data.</b> At ASH 2025, SLS009 (tambiciclib) with AZA/VEN showed
 a 46% overall response rate across cohorts and 58% in patients with one prior line; median OS of 8.9 months in the
 least pre-treated cohort against a stated historical benchmark of ~2.5 months.</div>
-<div class="fact"><b>A second, independent catalyst is scheduled:</b> an 80-patient Phase 2 of SLS009 in newly
-diagnosed first-line AML began dosing, with topline data expected in Q4 2026.</div>
+<div class="fact"><b>SLS009 in newly diagnosed AML (Phase 2, Group 4, preliminary, Dec 14, 2026):</b> in
+TP53-mutated patients, 89% ORR (8 of 9) with SLS009 plus azacitidine/venetoclax vs 40% (4 of 10) with
+azacitidine/venetoclax alone; 75% vs 63% across all 39 evaluable. The groups are small and no survival data were
+reported; Group 5 (randomized) is enrolling.</div>
 </div>
-<div class="card bear"><h3>Facts cited by the bear case</h3>
+<div class="card bear"><h3>Risks and costs on record</h3>
 <div class="fact"><b>The timeline has slipped repeatedly.</b> The 80th event was expected before year-end 2025;
 as of {VERIFIED_TXT} it has not been announced, {DAYS_SINCE} days past the 78-event as-of date and beyond all three
 arrival windows implied by the company's own disclosed event pace.</div>
@@ -359,24 +370,15 @@ population is living longer; because SELLAS is blinded, the disclosed counts do 
 driven by the GPS arm, the control arm, or both.</div>
 <div class="fact"><b>REGAL is open-label.</b> The trial is a 1:1 randomized, open-label comparison of GPS against
 investigator's choice of best available therapy, rather than a blinded, placebo-controlled design.</div>
-<div class="fact"><b>Share count roughly doubled year over year.</b> Weighted-average shares outstanding rose from
-87.8M in Q1 2025 to 172.5M in Q1 2026; shares outstanding grew from 153.1M at Dec 31, 2025 to 181.3M at Mar 31,
-2026.</div>
-<div class="fact"><b>The unused $150M ATM represents authorized future dilution</b> on top of that increase.</div>
-<div class="fact"><b>Losses are widening.</b> Net loss was $8.4M in Q1 2026 versus $5.8M in Q1 2025; accumulated
-deficit stood at $283.4M at Mar 31, 2026.</div>
+<div class="fact"><b>The share count keeps growing.</b> Shares outstanding grew from 153.1M at Dec 31, 2025 to
+203.5M at Sep 30, 2026, mostly from warrant exercises (Q3 10-Q), then 13.3M more were sold at $13.00 in the offering
+that closed Nov 20.</div>
+<div class="fact"><b>The $150M ATM (unused as of Nov 12) is authorized future dilution</b> on top of that increase.</div>
+<div class="fact"><b>Losses are widening.</b> Net loss was $10.1M in Q3 2026 versus $6.8M in Q3 2025 ($28.1M vs
+$19.2M for the first nine months); accumulated deficit stood at $303.1M at Sep 30, 2026.</div>
 <div class="fact"><b>The interim analysis was a continuation decision, not a success declaration.</b> Passing a
 pre-specified futility/efficacy/safety interim means the trial was allowed to continue; it did not establish that
 the primary endpoint will be met.</div>
-<div class="fact"><b>Positive REGAL headlines have historically been sold.</b> The interim-analysis pass closed
-&minus;13.3% on the day on 17.4x volume; the 60-event trigger closed &minus;4.6% and fell 17.8% over the next
-session.</div>
-<div class="fact"><b>Part of the mid-2026 move was not clinical.</b> Coverage of the June 25, 2026 surge attributed
-it substantially to amended change-of-control executive agreements being read as merger preparation, and to
-retail/WallStreetBets momentum, rather than to trial data.</div>
-<div class="fact"><b>Expectations are elevated going into the readout.</b> The stock closed at ${last:.2f} on
-{rows[-1][0] if rows else ''}, against a 52-week range of ${lo52:.2f} to ${hi52:.2f}, having risen roughly 503%
-over the trailing year.</div>
 </div>
 </div>
 
@@ -389,16 +391,25 @@ over the trailing year.</div>
 <div class="kv"><span>Design</span><b>1:1 randomized, open-label, GPS maintenance vs best available therapy</b></div>
 <div class="kv"><span>Primary endpoint</span><b>Overall survival</b></div>
 <div class="kv"><span>Final-analysis trigger</span><b>80 events (deaths), pooled across arms</b></div>
-<div class="kv"><span>Events disclosed</span><b>60 (Dec 2024) &rarr; 72 (Dec 26, 2025) &rarr; 78 (May 11, 2026)</b></div>
+<div class="kv"><span>Events disclosed</span><b>60 (Dec 2024) &rarr; 72 (Dec 26, 2025) &rarr; 78 (May 11, 2026) &rarr; 80 (Oct 28, 2026)</b></div>
+<div class="kv"><span>REGAL result</span><b>Met its primary endpoint: median OS 24.0 vs 14.7 months, HR 0.59, two-sided p=0.035 (Nov 17, 2026; company figures)</b></div>
+<div class="kv"><span>REGAL next steps</span><b>Full data at a major medical meeting in mid-2027; BLA submission targeted within the first half of 2027 (Dec 28, 2026 letter)</b></div>
 <div class="kv"><span>Designations</span><b>FDA + EMA orphan drug (AML); FDA Fast Track (AML)</b></div>
 <div class="kv"><span>Second asset</span><b>SLS009 (tambiciclib): selective CDK9 inhibitor</b></div>
-<div class="kv"><span>SLS009 next catalyst</span><b>Phase 2, newly diagnosed 1L AML, 80 patients: topline expected Q4 2026</b></div>
-<div class="kv"><span>Q1 2026 net loss</span><b>$8.4M ($0.05/share)</b></div>
-<div class="kv"><span>Cash at Mar 31, 2026</span><b>$107.1M (+$7.5M warrant proceeds in Q2 to date)</b></div>
+<div class="kv"><span>SLS009 newly diagnosed AML</span><b>Phase 2: Group 4 preliminary data reported Dec 14, 2026; Group 5 (randomized) enrolling</b></div>
+<div class="kv"><span>Q3 2026 net loss</span><b>$10.1M ($0.05/share)</b></div>
+<div class="kv"><span>Cash at Sep 30, 2026</span><b>$134.7M; the Nov 20 offering then raised $172.5M gross, about $161.8M net</b></div>
 </div>
 
 <h2>Primary sources</h2>
 <ul>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/tm2632741d1_ex99-1.htm">SEC 8-K Exhibit 99.1: shareholder letter (Dec 28, 2026)</a>: full REGAL data at a major medical meeting in mid-2027; BLA submission targeted within the first half of 2027.</li>
+<li><a href="https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/index.html">SELLAS: SLS009 Group 4 preliminary Phase 2 data (Dec 14, 2026)</a>: 89% ORR (8/9) vs 40% (4/10) in TP53-mutated newly diagnosed AML.</li>
+<li><a href="https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Closing-of-Underwritten-Public-Offering-and-Full-Exercise-of-the-Underwriters-Option-to-Purchase-Additional-Shares/default.aspx">SELLAS: offering closed (Nov 20, 2026)</a>: 13,269,231 shares at $13.00, $172.5M gross.</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1390478/000110465926130331/tm2630303d1_8k.htm">SEC Form 8-K, filed Nov 20, 2026</a>: underwriting agreement; about $161.8M net with the underwriters' option.</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1390478/000110465926128825/tm2629947d1_ex99-1.htm">SEC 8-K Exhibit 99.1: REGAL topline (Nov 17, 2026)</a>: median OS 24.0 vs 14.7 months, HR 0.59, p=0.035; 126 patients randomized.</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1390478/000139047826000020/sls-20260930.htm">SEC Form 10-Q for the quarter ended Sep 30, 2026 (filed Nov 12, 2026)</a>: $134.7M cash; shares; Q3 and nine-month losses; accumulated deficit $303.1M; ATM unused.</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1390478/000139047826000021/sls-202611128xkexhibit991.htm">SEC 8-K Exhibit 99.1: Q3 2026 results (Nov 12, 2026)</a>: R&amp;D $7.0M vs $4.2M; BLA preparation.</li>
 <li><a href="https://www.sec.gov/Archives/edgar/data/1390478/000139047826000009/sls-202605128xkexhibit991.htm">SEC Form 8-K Exhibit 99.1: SELLAS Q1 2026 results (May 12, 2026)</a>: 78 events as of May 11, 2026; 80th-event trigger sequence; $107.1M cash; Q1 financials; SLS009 Q4 2026 topline.</li>
 <li><a href="https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Provides-Update-on-Pivotal-Phase-3-REGAL-Trial-of-Galinpepimut-S-GPS-in-Acute-Myeloid-Leukemia-AML/default.aspx">SELLAS: REGAL trial update (Dec 29, 2025)</a>: 72 events as of Dec 26, 2025; no statistical penalty; management and steering-committee quotes.</li>
 <li><a href="https://ir.sellaslifesciences.com/news/News-Details/2025/SELLAS-Life-Sciences-Announces-Independent-Data-Monitoring-Committee-Periodic-Review-and-Positive-Recommendation-to-Continue-Pivotal-Phase-3-REGAL-Trial-of-GPS-in-AML-Without-Modification/default.aspx">SELLAS, IDMC periodic review, continue without modification (Aug 7, 2025)</a></li>
