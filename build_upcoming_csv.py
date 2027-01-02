@@ -128,6 +128,10 @@ def records(rows, today):
             # 2027-01-02 (OMW): "FDA decision expected by {day}, per {company}" when the company only said it expects
             # a decision by that day (goal_wording.py); not a CSV column, read by the page builders.
             "_expected_by": (GW.label(r) or "") if typ == "PDUFA" else "",
+            # 2027-01-02 (outside audit, Day 28): a sourced sentence that replaces "The company has given this window,
+            # not a day." where the company's documents say more than that (argenx: a day on a slide, untied to an
+            # indication). Not a CSV column.
+            "_window_note": str(dd.get("window_note_public") or "") if typ == "PDUFA" and dp != "day" else "",
             "_sort": d,
         })
     # undated goals after dated ones; ties broken by ticker then drug so the order never depends on the dataset's

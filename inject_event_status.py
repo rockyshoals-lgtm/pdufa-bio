@@ -66,6 +66,8 @@ def lines(x):
                 f"PDUFA goal date. The FDA can act before or after it.")
     elif x["date_precision"] == "day":
         goal = f"{w}. This is the FDA's goal date to decide on the application; the FDA can act before or after it."
+    elif x.get("_window_note"):
+        goal = f"{w}. {x['_window_note']}"
     else:
         goal = f"{w}. The company has given this window, not a day."
     dlabel, dhead = ("FDA decision expected by", "FDA decision date") if eb else ("PDUFA date", "PDUFA date")

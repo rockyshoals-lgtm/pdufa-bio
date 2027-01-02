@@ -30,7 +30,7 @@ spec = importlib.util.spec_from_file_location("rm", os.path.join(HERE, "readout_
 rm = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(rm)
 
-UA = {"User-Agent": (os.environ.get("SEC_USER_AGENT", "").strip() or "pdufa.bio research contact@pdufa.bio")}
+UA = {"User-Agent": (os.environ.get("SEC_USER_AGENT", "").strip() or "pdufa.bio research info@pdufa.bio")}
 CACHE = os.path.join(HERE, "bpc_data", "_verify_doc_cache.json")
 
 

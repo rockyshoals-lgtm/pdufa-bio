@@ -228,6 +228,7 @@ def history_when(tk, page_date):
 
 
 WIN = collections.defaultdict(list)   # ticker -> period-only PDUFA goals (filled by load_data)
+ADCOM = collections.defaultdict(list)   # ticker -> FDA advisory committee meetings ahead (filled by load_data)
 
 
 def load_data():
@@ -321,6 +322,22 @@ def load_data():
     # second quarter of 2027"; AstraZeneca's two Q2 2027 goals). The slate is day-dated only, so they reached no hub:
     # /ticker/ZLDPF did not exist and /ticker/AZN did not list them. Listed under the upcoming catalysts with the
     # period as the label, never a day.
+    # 2027-01-02 (outside audit, Day 28): the FDA's Feb 8, 2027 advisory committee meeting on Biohaven's troriluzole
+    # was on /adcomm and the event page but not on /ticker/BHVN. A meeting ahead (Eastern) on an open row, with the
+    # FDA's own notice as its source, is listed with the upcoming catalysts.
+    ADCOM.clear()
+    if os.path.exists(dsp):
+        for r in drows:
+            dd = r.get('_d') or {}
+            ad, src = str(dd.get('adcom_date') or ''), str(dd.get('adcom_source_url') or '')
+            if not ad or ad < _ET_TODAY or not src.startswith('https://'):
+                continue
+            if str(r.get('st') or '').lower() in ('decided', 'withdrawn'):
+                continue
+            tkr = str(r.get('t') or '').upper()
+            if tkr:
+                ADCOM[tkr].append(dict(date=ad, drug=r.get('name') or '', url=str(r.get('url') or ''),
+                                       committee=str(dd.get('adcom_committee') or 'FDA advisory committee')))
     WIN.clear()
     if os.path.exists(dsp):
         from site_windows import window_label, NOT_ANNOUNCED_LABEL
@@ -563,8 +580,16 @@ def render(tk, fwd, past, name, slugs, readouts, confs):
 
     up = sorted((c for c in fwd.get(tk, []) if c not in overdue), key=lambda x: x.get('date') or '9999')
     wins = sorted(WIN.get(tk, []), key=lambda x: x['sort'])
-    if up or wins:
+    adc = sorted(ADCOM.get(tk, []), key=lambda x: x['date'])
+    if up or wins or adc:
         out.append('<h2>Upcoming FDA catalysts</h2>')
+        for a in adc:
+            href = a['url'] if a['url'].startswith('/pdufa/') and os.path.exists(
+                os.path.join(SITE, a['url'].strip('/'), 'index.html')) else '/adcomm'
+            out.append(f'<a class="row" href="{esc(href)}"><span class="t">{tk} · {pretty(a["date"])} '
+                       f'<small style="font-weight:400;color:#a7bcd9">(FDA advisory committee meeting)</small></span>'
+                       f'<span class="d">{esc(a["committee"])}, per the FDA\'s notice: {esc(a["drug"])}. '
+                       f'The committee advises; the FDA is not bound by its advice.</span></a>')
         for c in up:
             drug, ind, date = c.get('drug') or '', c.get('indication') or '', c.get('date') or ''
             href = _href(drug, date)
