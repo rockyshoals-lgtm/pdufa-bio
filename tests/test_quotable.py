@@ -9,9 +9,11 @@
   4. /runup-by-year's newest size is not the study's current size;
   5. a /decisions page still says hundreds of its records are unverified while every record links a source.
 
-    python tests/test_quotable.py      (PLANT=quote | rate | size must each FAIL)
+    python tests/test_quotable.py      (PLANT=quote | rate | size | decided must each FAIL)
 """
 import csv
+import datetime as dt
+import glob
 import html
 import io
 import json
@@ -83,6 +85,32 @@ def main():
         bad.append("/runup-by-year: the list of earlier study sizes is not on the page")
     if [s["date"] for s in sizes] != sorted({s["date"] for s in sizes}):
         bad.append("/runup-by-year: sizes out of order or a day listed twice")
+
+    # goal dates of a running year that the FDA decided in an earlier one: recounted here from the dataset
+    src = read("api/v1/dataset.mjs")
+    rows = [r for r in json.loads(src[src.index("["):src.rindex("]") + 1]) if r.get("type") == "PDUFA"]
+    for path in glob.glob(os.path.join(SITE, "research", "fda-decision-timing", "20[2-9][0-9]", "index.html")):
+        y = os.path.basename(os.path.dirname(path))
+        raw = io.open(path, encoding="utf-8").read()
+        want = {}
+        for r in rows:
+            x = r.get("_d") or {}
+            act = str(x.get("fda_action_date") or r.get("dcd") or "")[:10]
+            if (str(r.get("st")).lower() == "decided" and str(r.get("d"))[:4] == y and act[:4] < y and not x.get("goal_unsourced")
+                    and re.match(r"https://(www\.)?(accessdata\.|download\.open\.)?fda\.gov/", str(x.get("fda_action_source_url")))):
+                want[r["t"]] = ((dt.date.fromisoformat(r["d"]) - dt.date.fromisoformat(act)).days if r.get("dp") == "day" else None)
+        if PLANT == "decided" and want:
+            want.pop(sorted(want)[0])
+        tab = re.search(r'<table data-run="before">(.*?)</table>', raw, re.S)
+        got = {}
+        for tr in re.findall(r"<tr><td>.*?</tr>", tab.group(1) if tab else "", re.S):
+            n = re.search(r"<b>(\d+) days?</b>", tr)
+            got[re.search(r"<b>([A-Z.]+)</b>", tr).group(1)] = int(n.group(1)) if n else None
+        if got != want:
+            bad.append(f"/research/fda-decision-timing/{y}: goal dates already decided read {got}, the dataset gives {want}")
+        for t in want:
+            if f'data-slug="{t}-' in raw and any(f'data-slug="{t}-{q}' in raw for q in range(2020, int(y))):
+                bad.append(f"/research/fda-decision-timing/{y}: {t} is listed as decided earlier and counted too")
 
     for rel in ("decisions", "decisions/2025", "decisions/2026"):
         if re.search(r"The \d+ unverified records have their outcome", read(rel + "/index.html")):
