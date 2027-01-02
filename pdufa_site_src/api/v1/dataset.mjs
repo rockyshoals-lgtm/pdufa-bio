@@ -61059,45 +61059,5 @@ export default [
    "ta_basis": "indication named in company source: eosinophilic esophagitis (EoE)",
    "listing": "Nasdaq: ABEO (Abeona 8-K exhibit 99.1, November 9, 2026: \u201cAbeona Therapeutics Inc. (Nasdaq: ABEO)\u201d)"
   }
- },
- {
-  "id": "readout_odtx_2028-12-31-od001-maint",
-  "t": "ODTX",
-  "company": "Odyssey Therapeutics, Inc.",
-  "d": "2028-12-31",
-  "dp": "year",
-  "name": "OD-001 Phase 2b monotherapy maintenance results (ulcerative colitis)",
-  "type": "Readout",
-  "ta": "Gastroenterology",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526425684/odtx-ex99_2.htm",
-  "ua": "2027-01-02T09:30:00Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "ulcerative colitis",
-   "market_cap_usd": null,
-   "program": "OD-001 (RIPK2 scaffolding inhibitor)",
-   "trial": "OD-001 Phase 2b monotherapy trial (maintenance period)",
-   "guided_precision": "year",
-   "guided_window": "2028",
-   "guided_label": "in 2028",
-   "guided_form": "8-K exhibit 99.2 (corporate presentation)",
-   "guided_filed": "2026-10-20",
-   "guidance_text": "Phase 2b monotherapy induction results expected in H2 2027 and monotherapy maintenance results expected in 2028",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1882782/000119312526425684/odtx-ex99_2.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "monotherapy maintenance results",
-   "date_quote": "Phase 2b monotherapy induction results expected in H2 2027 and monotherapy maintenance results expected in 2028",
-   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The presentation line is on its \u201cMultiple Opportunities\u201d slide. The induction readout of the same Phase 2b (second half of 2027) is already listed as readout_odtx_2027-12-31; this row is the maintenance readout only. Odyssey's release of November 4, 2026 (GlobeNewswire, \u201cBOSTON, Nov. 04, 2026\u201d) repeats the induction timing and gives no maintenance timing, and does not withdraw it; EDGAR full text: no Odyssey filing Nov 5, 2026 to Jan 4, 2027 other than a Schedule 13G/A.",
-   "date_history": [
-    {
-     "date": "2028-12-31",
-     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.2 (corporate presentation) 2026-10-20)"
-    }
-   ],
-   "ta_basis": "indication named in company source: ulcerative colitis",
-   "listing": "Nasdaq: ODTX (Odyssey release, November 4, 2026: \u201c(Nasdaq: ODTX)\u201d)"
-  }
  }
 ];

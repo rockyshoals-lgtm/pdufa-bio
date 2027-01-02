@@ -36,7 +36,7 @@ Added (guided, company windows):
    "Abeona anticipates initiating the planned Phase 3 study in the second quarter of 2027 and, subject to the
    timing of study initiation and enrollment, currently anticipates topline results by the end of 2028." Year
    2028. EDGAR full text "ABO-801" Nov 10, 2026 to Jan 4, 2027: an S-3 (Nov 18) and a Schedule 13D (Dec 30) only.
-5. readout_odtx_2028-12-31-od001-maint (Odyssey Therapeutics, Nasdaq: ODTX). OD-001 Phase 2b monotherapy
+5. HELD on review (not added; Odyssey's newer Nov 4, 2026 release gives only the induction timing): readout_odtx_2028-12-31-od001-maint (Odyssey Therapeutics, Nasdaq: ODTX). OD-001 Phase 2b monotherapy
    maintenance results, ulcerative colitis. 8-K exhibit 99.2 (corporate presentation, filed October 20, 2026):
    https://www.sec.gov/Archives/edgar/data/1882782/000119312526425684/odtx-ex99_2.htm
    "Phase 2b monotherapy induction results expected in H2 2027 and monotherapy maintenance results expected in
@@ -165,19 +165,6 @@ ROWS = [
         "S-3 (Nov 18) and a Schedule 13D (Dec 30) only, no new timing.",
         "Nasdaq: ABEO (Abeona 8-K exhibit 99.1, November 9, 2026: \u201cAbeona Therapeutics Inc. (Nasdaq: ABEO)\u201d)",
         "abo-801"),
-    row("readout_odtx_2028-12-31-od001-maint", "ODTX", "Odyssey Therapeutics, Inc.", "2028-12-31", "year", "2028",
-        "in 2028", "OD-001 Phase 2b monotherapy maintenance results (ulcerative colitis)", "Gastroenterology",
-        ODTX_URL, "8-K exhibit 99.2 (corporate presentation)", "2026-10-20",
-        "Phase 2b monotherapy induction results expected in H2 2027 and monotherapy maintenance results expected in "
-        "2028",
-        "monotherapy maintenance results", "ulcerative colitis", "OD-001 (RIPK2 scaffolding inhibitor)",
-        "OD-001 Phase 2b monotherapy trial (maintenance period)",
-        "The presentation line is on its \u201cMultiple Opportunities\u201d slide. The induction readout of the same "
-        "Phase 2b (second half of 2027) is already listed as readout_odtx_2027-12-31; this row is the maintenance "
-        "readout only. Odyssey's release of November 4, 2026 (GlobeNewswire, \u201cBOSTON, Nov. 04, 2026\u201d) repeats "
-        "the induction timing and gives no maintenance timing, and does not withdraw it; EDGAR full text: no Odyssey "
-        "filing Nov 5, 2026 to Jan 4, 2027 other than a Schedule 13G/A.",
-        "Nasdaq: ODTX (Odyssey release, November 4, 2026: \u201c(Nasdaq: ODTX)\u201d)", "maintenance"),
 ]
 
 IRON_ID = "readout_iron_2026-12-15-bitopertin"
