@@ -4270,6 +4270,20 @@
    "was": "The decision archive (/decisions, from January 2025) had no entry for the complete response letter for Wegovy multi-dose pen (Novo Nordisk A/S) announced November 5, 2025, so /decisions and the 2025 counts left it out.",
    "now": "Added: Novo Nordisk announced on November 5, 2025 that the FDA had issued a complete response letter on its submission of Wegovy (semaglutide 2.4 mg) in the multi-dose PDS290 pen; Novo Nordisk financial report for January to September 2025 (SEC Form 6-K), November 5, 2025. The decision has its own page at /fda-decision/NVO-2025-11-05 and a row on /decisions.",
    "source": "Novo Nordisk financial report for January to September 2025 (SEC Form 6-K), November 5, 2025: https://www.sec.gov/Archives/edgar/data/353278/000035327825000005/caq32025.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/calendar",
+   "was": "The Vertex povetacicept row on /calendar gave the application as \"Lupus nephritis, IgA nephropathy\", until November 21, 2026. The FDA application covers IgA nephropathy only.",
+   "now": "The row reads \"Povetacicept (ALPN-303): IgA nephropathy\"; since the goal date moved to no later than February 28, 2027 it sits on /calendar/2027/february. The fix went live on November 21, 2026 and is recorded here on January 1, 2027, after an outside briefing that cites pdufa.bio had pointed out the error on November 12, 16 and 19, 2026.",
+   "source": "Vertex second quarter 2026 results (SEC Form 8-K, Exhibit 99.1): \"The U.S. FDA accepted the BLA submission for accelerated approval of povetacicept for adults with IgAN\": https://www.sec.gov/Archives/edgar/data/875320/000087532026000256/ex-991_q22026.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/calendar/2026/december",
+   "was": "The Cogent December 30, 2026 row on /calendar/2026/december was labelled \"CGT9486: Advanced Gastrointestinal Stromal Tumors\", until November 21, 2026. The December 30 goal date belonged to the bezuclastinib application in nonadvanced systemic mastocytosis; GIST was the separate November 30, 2026 application.",
+   "now": "The row reads \"Bezuclastinib: Nonadvanced systemic mastocytosis (SUMMIT)\". The fix went live on November 21, 2026 and is recorded here on January 1, 2027. The goal date has since moved to March 30, 2027 (Cogent 8-K, December 30, 2026), so the row now sits on /calendar/2027/march.",
+   "source": "Cogent Biosciences release of August 10, 2026 (SEC Form 8-K, Exhibit 99.1): \"PDUFA date of November 30, 2026\" for GIST and \"PDUFA date of December 30, 2026\" for NonAdvSM: https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
   }
  ],
  "legacy": [
