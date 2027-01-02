@@ -82,7 +82,7 @@ def main():
             note = (f'<!--PARTNERS:BEGIN--><p class="sub" style="margin:6px 0 0">One application, two listed sponsors: '
                     f'{html.escape(comps)}. This is the page for the {html.escape(label)} decision; both companies\' '
                     f'calendar rows link here.</p><!--PARTNERS:END-->')
-            doc = re.sub(r"(<div class=\"sub\">FDA decision \(PDUFA\) target.*?</div>)", lambda m: m.group(1) + note, doc, count=1, flags=re.S)
+            doc = re.sub(r"(<div class=\"sub\">FDA decision (?:\(PDUFA\) target|expected by).*?</div>)", lambda m: m.group(1) + note, doc, count=1, flags=re.S)
         for y in (r, x):
             if (y.get("_d") or {}).get("event_slug") != slug:
                 y.setdefault("_d", {})["event_slug"] = slug

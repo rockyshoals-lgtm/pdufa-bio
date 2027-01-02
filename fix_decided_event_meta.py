@@ -35,7 +35,7 @@ SITE = os.path.join(HERE, "pdufa_site_src")
 B, E = "<!--DECBAN:BEGIN-->", "<!--DECBAN:END-->"
 MON = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
        "November", "December"]
-STALE = re.compile(r"PDUFA target is|PDUFA date is|PDUFA date:|goal date [A-Z][a-z]+ \d{1,2}, \d{4} under|"
+STALE = re.compile(r"PDUFA target is|PDUFA date is|PDUFA date:|FDA decision expected|goal date [A-Z][a-z]+ \d{1,2}, \d{4} under|"
                    r"due to decide|decision is expected|is expected to make|target decision date|under FDA review|"
                    r"no FDA goal date announced|has an FDA goal date of",
                    re.I)
@@ -193,7 +193,7 @@ def main():
         title = html.unescape(tm.group(1)) if tm else ""
         lab_m = re.match(r"\s*([A-Z]{1,6}(?:\s*/\s*[A-Z]{1,6})*)\s", title)
         label = lab_m.group(1) if lab_m else tk
-        tdm = re.search(r"(?:PDUFA date|FDA decision):\s*(.+?)(?:,\s*(?:[A-Z][a-z]{2} \d|Q\d|[A-Z][a-z]+ \d{4}|Approv|Complete)|\s*\||$)", title)
+        tdm = re.search(r"(?:PDUFA date|FDA decision expected|FDA decision):\s*(.+?)(?:,\s*(?:(?:by )?[A-Z][a-z]{2} \d|Q\d|[A-Z][a-z]+ \d{4}|Approv|Complete)|\s*\||$)", title)
         title_drug = (tdm.group(1).strip() if tdm else str(row.get("name") or tk))
         rd = (row.get("_d") or {}) if row else {}
         drug = (drug_label(row, title_drug) if rd.get("brand") else
@@ -209,7 +209,7 @@ def main():
         stale_announced = "Approval announced" in title and rd.get("fda_action_date") and not unsrc
         # 2026-12-19 (NVO CagriSema/Glemway): fix_not_announced_pages.py titled the quarter-guided row "CagriSema FDA goal
         # date: not announced (NVO)", which no pattern here read as pending, so it survived the approval
-        if tm and (re.search(r"PDUFA date:|FDA goal date: not announced", title) or code_led or stale_announced):
+        if tm and (re.search(r"PDUFA date:|FDA decision expected:|FDA goal date: not announced", title) or code_led or stale_announced):
             verb = ("Approval announced " + pretty(dcd)) if (word == "Approved" and unsrc) else f"{word} {pretty(fday)}"
             new_title = f"{label} FDA decision: {drug}, {verb}"
             if len(new_title) > 90:

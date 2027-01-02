@@ -4536,6 +4536,13 @@
    "was": "The Verified line on the Gazyva lupus (SLE) decision page, and on the Gazyva primary membranous nephropathy decision page (/fda-decision/RHHBY-2026-11-13), said \"Goal month December 2026\" and \"Goal month November 2026\".",
    "now": "Both lines say \"Decision expected by December 2026\" and \"Decision expected by November 2026\", with no goal date stated. Genentech's releases said only that the FDA was expected to decide by those months; neither named a goal date or goal month. The approval dates (December 4 and November 13, 2026) are unchanged.",
    "source": "Genentech press releases, April 20, 2026 (SLE): https://www.gene.com/media/press-releases/15107/2026-04-20/fda-accepts-application-for-genentechs-g and July 14, 2026 (pMN): https://www.gene.com/media/press-releases/15121/2026-07-14/fda-grants-priority-review-to-genentechs"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/pdufa/RHHBY-enspryng-mogad",
+   "was": "Three open pages called a company's expected decision day a PDUFA date and \"the FDA's goal date\": Enspryng for MOGAD (January 10, 2027), Lunsumio VELO with Polivy (/pdufa/RHHBY-lunsumio-polivy, February 9, 2027) and Verastem's AVMAPKI FAKZYNJA CO-PACK blister pack (/pdufa/VSTM-avmapki-fakzynja-blister-pack, February 7, 2027). Their drug pages, ticker pages, weekly page and calendar feeds said the same.",
+   "now": "Each page says \"FDA decision expected by\" that day, in the company's words: Genentech (\"The FDA is expected to make a decision on approval in MOGAD by January 10, 2027\"), Roche (\"The FDA is expected to make a decision on approval by 9 February 2027\") and Verastem (\"FDA decision on NDA for AVMAPKI FAKZYNJA CO-PACK Blister Pack by February 7, 2027\"). None of the three calls the day a PDUFA date, goal date or target action date. The days are unchanged.",
+   "source": "Genentech press release, September 9, 2026: https://www.gene.com/media/press-releases/15124/2026-09-09/us-fda-grants-priority-review-for-genent ; Roche media release, June 18, 2026: https://www.roche.com/media/releases/med-cor-2026-06-18 ; Verastem Form 8-K, November 5, 2026, exhibit 99.1: https://www.sec.gov/Archives/edgar/data/1526119/000110465926123386/tm2628982d2_ex99-1.htm"
   }
  ],
  "legacy": [

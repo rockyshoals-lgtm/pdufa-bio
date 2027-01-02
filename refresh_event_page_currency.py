@@ -79,7 +79,7 @@ OLD = re.compile(
 MARKED = re.compile(r"<!--EVRUNUP:B(?::(?P<t>[A-Z0-9.\-]+))?-->.*?" + re.escape(E), re.S)
 # The target as the page states it. Two builders write it: ISO ("2026-11-22") or "Nov 22, 2026"; a window page says
 # "Dec 2026" (a month, never turned into a day here).
-TARGET = re.compile(r'FDA decision \(PDUFA\) target <b>(?:(?P<iso>\d{4}-\d{2}-\d{2})|'
+TARGET = re.compile(r'FDA decision (?:\(PDUFA\) target|expected by) <b>(?:(?P<iso>\d{4}-\d{2}-\d{2})|'
                     r'(?P<mon>[A-Z][a-z]{2}) (?:(?P<day>\d{1,2}), )?(?P<y>\d{4}))</b>')
 
 

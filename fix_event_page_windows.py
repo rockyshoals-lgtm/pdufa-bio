@@ -172,13 +172,13 @@ def main():
         # smaller one; the honest fix for them is the decided banner, not a window.
         if "<!--DECIDED:BEGIN-->" in doc or "FDA decision</span>" in doc:
             continue
-        m = re.search(r'FDA PDUFA target date</span><b>(\d{4}-\d{2}-\d{2})</b>', doc)
+        m = re.search(r'(?:FDA PDUFA target date|FDA decision expected by)</span><b>(\d{4}-\d{2}-\d{2})</b>', doc)
         if not m:
             # 2026-09-15: a page already windowed by an EARLIER pass keeps that pass's label in
             # its title when the row's precision later changes (NVCR: month -> quarter left
             # "November 2026" in <title> beside a "Q4 2026" fact). If the fact is a window
             # label and the row now has a different one, every rendering moves with it.
-            w = re.search(r'FDA PDUFA target date</span><b>((?:Q[1-4] \d{4})|(?:[A-Z][a-z]{2,8} \d{4})|(?:\d{4}))</b>', doc)
+            w = re.search(r'(?:FDA PDUFA target date|FDA decision expected by)</span><b>((?:Q[1-4] \d{4})|(?:[A-Z][a-z]{2,8} \d{4})|(?:\d{4}))</b>', doc)
             row = match_row(slug, rows) if w else None
             if row is not None and str(row.get("dp") or "day") != "day":
                 new = window_label(row)

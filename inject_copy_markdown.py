@@ -72,7 +72,12 @@ def markdown(x):
     else:
         when = f"{md(x['window'])} (known to the {x['date_precision']} only, no day)"
         head = "FDA PDUFA goal date in " + md(x["window"])
-    lines = [f"**{drug} ({tk}): {head}**", "", f"- Sponsor: {co} ({tk})", f"- PDUFA goal date: {when}",
+    glab = "PDUFA goal date"
+    if x.get("_expected_by"):
+        # 2027-01-02 (OMW): the company said only that it expects an FDA decision by this day (goal_wording.py)
+        head = md(x["_expected_by"])
+        glab = "FDA decision expected by (company's words, not a stated PDUFA goal date)"
+    lines = [f"**{drug} ({tk}): {head}**", "", f"- Sponsor: {co} ({tk})", f"- {glab}: {when}",
              f"- Status: {md(x['status'])}"]
     if x["date_source_url"]:
         what = "the review status" if x["date_precision"] == "not_announced" else "the date"

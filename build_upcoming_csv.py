@@ -85,6 +85,7 @@ def https(u):
 
 def records(rows, today):
     import app_type_labels as APL
+    import goal_wording as GW
     out = []
     for r in rows:
         typ, st = r.get("type"), str(r.get("st") or "").strip().lower()
@@ -124,6 +125,9 @@ def records(rows, today):
             "label_source_url": (https(dd.get("evidence_source_url")) or src) if (at or fi) else "",
             "labels_checked_at": str(dd.get("verified_at") or "")[:10] if (at or fi) else "",
             "pdufa_bio_page": (BASE + page) if page.startswith("/") else "",
+            # 2027-01-02 (OMW): "FDA decision expected by {day}, per {company}" when the company only said it expects
+            # a decision by that day (goal_wording.py); not a CSV column, read by the page builders.
+            "_expected_by": (GW.label(r) or "") if typ == "PDUFA" else "",
             "_sort": d,
         })
     # undated goals after dated ones; ties broken by ticker then drug so the order never depends on the dataset's
@@ -133,7 +137,7 @@ def records(rows, today):
 
 def render(recs):
     buf = io.StringIO()
-    w = csv.DictWriter(buf, fieldnames=COLUMNS, lineterminator="\r\n")
+    w = csv.DictWriter(buf, fieldnames=COLUMNS, lineterminator="\r\n", extrasaction="ignore")
     w.writeheader()
     for x in recs:
         # a cell that starts with = + - @ is a formula to a spreadsheet; none of ours should, but never let one run
