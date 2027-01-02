@@ -56304,7 +56304,7 @@ export default [
    "source_url": "https://www.globenewswire.com/news-release/2026/10/22/3386023/0/en/argenx-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
    "source_quote": "sBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA with a PDUFA target action date in February 2027",
    "source_note": "Found 2026-12-24 by comparing other calendars with this one and re-read on the release itself; the month is the sponsor's own statement.",
-   "date_note": "argenx's results release states the PDUFA target action date as February 2027, with no day. Its results slides the same day print \"PDUFA date of February 18, 2027\" without tying it to an indication in the slide text, so no day is shown. The row is keyed to the month's last day as a sort key only; it is not a stated goal day.",
+   "date_note": "argenx's results release states the PDUFA target action date as February 2027, with no day. Its results slides the same day print \"PDUFA date of February 18, 2027\" in the pediatric gMG position of a pipeline table, not in text, so no day is shown. The row is keyed to the month's last day as a sort key only; it is not a stated goal day.",
    "goal_date": "February 2027 (month stated by the sponsor)",
    "app_type": "sBLA",
    "app_type_quote": "sBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA",
@@ -56323,7 +56323,7 @@ export default [
    "runup_summary": null,
    "red_team": "2027-01-01: source re-opened by an independent red-team pass (a prior pass had listed this date as unsourced). argenx 6-K exhibit 99.1 filed 2026-10-22 (Q3 2026 results) reads: \u201csBLA for VYVGART and VYVGART Hytrulo in pediatric gMG accepted for priority review by the FDA, with a PDUFA target action date in February 2027\u201d. Month only, as shown. No later argenx SEC filing mentions PDUFA (EDGAR full text, Oct 23 to Dec 31, 2026).",
    "evidence_source_url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/a02earningspressreleaseq3.htm",
-   "window_note_public": "argenx's results release of Oct 22, 2026 gives the PDUFA target action date for pediatric gMG as February 2027. Its results slides the same day list a \"PDUFA date of February 18, 2027\" among four efgartigimod programs, but the slide text does not say which one it belongs to, so pdufa.bio shows the month only.",
+   "window_note_public": "argenx's results release of Oct 22, 2026 gives the PDUFA target action date for pediatric gMG as February 2027. Its results slides the same day print \"PDUFA date of February 18, 2027\" in a pipeline table whose four statuses follow its four efgartigimod programs in order and match the release program by program, which places that day with pediatric gMG. pdufa.bio shows the month until argenx states the day in text.",
    "slides_source_url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/argxq326.htm",
    "slides_quote": "PDUFA date of February 18, 2027",
    "slides_checked": "2027-01-02"

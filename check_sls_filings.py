@@ -28,7 +28,7 @@ except Exception:
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "_sls_verified_through.json")
 CIK = 1390478                      # SELLAS Life Sciences Group, Inc.
-UA = "pdufa.bio research contact@pdufa.bio"
+UA = "pdufa.bio research info@pdufa.bio"
 
 # Filing types that could carry a REGAL event-count update or a corporate transaction.
 MATERIAL = {"8-K", "8-K/A", "10-Q", "10-K", "S-4", "SC 13D", "SC 13E3", "DEFM14A", "425"}

@@ -4569,7 +4569,7 @@
    "date": "2027-01-02",
    "page": "/pdufa/ARGX-efgartigimod-pediatric-gmg",
    "was": "The page said of the February 2027 PDUFA window for efgartigimod in pediatric gMG: \"The company has given this window, not a day.\"",
-   "now": "The page says what each argenx document says. The Oct 22, 2026 results release gives February 2027 for pediatric gMG. The results slides the same day print \"PDUFA date of February 18, 2027\", but among four efgartigimod programs, with nothing in the slide text tying the day to one of them. pdufa.bio still shows the month only.",
+   "now": "The page says what each argenx document says. The Oct 22, 2026 results release gives February 2027 for pediatric gMG. The results slides the same day print \"PDUFA date of February 18, 2027\", in a pipeline table whose statuses follow its programs in order and match the release, which places that day with pediatric gMG. pdufa.bio shows the month until argenx states the day in text.",
    "source": "argenx results release (6-K exhibit 99.1, Oct 22, 2026): https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/a02earningspressreleaseq3.htm ; results slides (6-K, Oct 22, 2026): https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/argxq326.htm"
   }
  ],
