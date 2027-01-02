@@ -5303,6 +5303,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/avim-therapy": {
+"checked": "2027-01-02",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/avlayah": {
 "checked": "2026-12-31",
 "crawled": null,
@@ -5727,6 +5733,12 @@
 "checked": "2027-01-02",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/bosakitug": {
+"checked": "2027-01-02",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/botensilimab": {
@@ -6351,6 +6363,12 @@
 "checked": "2027-01-01",
 "crawled": null,
 "state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
+"/drug/del-desiran": {
+"checked": "2027-01-02",
+"crawled": null,
+"state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
 "/drug/delocamten": {
@@ -9275,6 +9293,12 @@
 "state": "Discovered - currently not indexed",
 "verdict": "NEUTRAL"
 },
+"/drug/pelacarsen": {
+"checked": "2027-01-02",
+"crawled": null,
+"state": "URL is unknown to Google",
+"verdict": "NEUTRAL"
+},
 "/drug/pelareorep": {
 "checked": "2027-01-01",
 "crawled": null,
@@ -9519,6 +9543,12 @@
 "checked": "2026-12-31",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/quemliclustat": {
+"checked": "2027-01-02",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/r289": {
@@ -9879,6 +9909,12 @@
 "checked": "2026-12-30",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/rugonersen": {
+"checked": "2027-01-02",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/rusfertide": {
@@ -10487,12 +10523,6 @@
 "state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
-"/drug/tapinarof": {
-"checked": "2027-01-02",
-"crawled": null,
-"state": "Discovered - currently not indexed",
-"verdict": "NEUTRAL"
-},
 "/drug/tara-002": {
 "checked": "2026-12-26",
 "crawled": null,
@@ -10569,6 +10599,12 @@
 "checked": "2026-12-31",
 "crawled": null,
 "state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
+"/drug/teprotumumab": {
+"checked": "2027-01-02",
+"crawled": null,
+"state": "URL is unknown to Google",
 "verdict": "NEUTRAL"
 },
 "/drug/teriparatide-injection": {
