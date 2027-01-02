@@ -65508,7 +65508,8 @@ export default [
     }
    ],
    "ta_basis": "indication named in company source: Generalized anxiety disorder (GAD)",
-   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch."
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (6-K and 8-K, 2026); source re-opened by a red-team pass: headline, quote, trial name, phase and date checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; the trial is not on PR 1097's branch.",
+   "oc_by_hand": "red team 2027-01-02: the release says the study met its primary and all key secondary endpoints"
   },
   "oc": "Met primary and all key secondary endpoints"
  },

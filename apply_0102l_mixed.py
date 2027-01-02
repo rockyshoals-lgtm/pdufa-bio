@@ -211,7 +211,8 @@ NEW = [
          tail=(" The release says the study met its primary and all key secondary efficacy endpoints; it enrolled 214 "
                "adults given a single 100 \u00b5g dose of DT120 ODT or placebo, with change from baseline in HAM-A "
                "total score at Week 12 as the primary endpoint."),
-         oc=("Met primary and all key secondary endpoints", "positive"), after=False, partner=None),
+         oc=("Met primary and all key secondary endpoints", "positive"), after=False, partner=None,
+         by_hand="red team 2027-01-02: the release says the study met its primary and all key secondary endpoints"),
     dict(id="readout_dftx_2026-06-22-emerge", t="DFTX", company="Definium Therapeutics, Inc.", d="2026-06-22",
          name="DT120 ODT Phase 3 Emerge topline (major depressive disorder)", ta="CNS",
          program="DT120 ODT",
@@ -278,6 +279,8 @@ def main():
             dd["nct_stated"] = f["nct"]
         if f.get("partner"):
             dd["partner_row"] = f["partner"]
+        if f.get("by_hand"):
+            dd["oc_by_hand"] = f["by_hand"]
         if f.get("extra_src"):
             dd["outcome_source_url"] = f["extra_src"]
         want = {"id": f["id"], "t": f["t"], "company": f["company"], "d": f["d"], "dp": "day", "name": f["name"],
