@@ -23,7 +23,7 @@ Added:
    zorevunersen, Nov 1, 2026 to Jan 4, 2027: only Stoke's 10-Q of Nov 3, 2026. Registry NCT06872125 (Phase 3,
    Active, not recruiting, sponsor Stoke, enrollment 170 estimated, primary completion 2027-03 estimated).
 
-Updated (window unchanged; one _corrections.json entry):
+Updated (window unchanged, so no _corrections.json entry: nothing published was wrong):
 2. readout_abvx_2027-12-31 (Abivax, Nasdaq ABVX). Obefazimod Phase 2b ENHANCE-CD induction trial. Re-sourced from
    the company's Sept 21, 2026 release to its newer Q3 2026 results release, furnished on Form 6-K (dateline
    "PARIS, France - December 14, 2026 - 10:05 PM CET"):
@@ -120,7 +120,8 @@ ABVX_FILED = "2026-12-14"
 ABVX_OLD_URL = ("https://ir.abivax.com/news-releases/news-release-details/"
                 "abivax-presents-business-updates-and-first-half-2026-financial")
 
-ENTRIES = [{
+ENTRIES = []
+_UNUSED_ENTRIES = [{
     "date": DAY,
     "page": "/ticker/ABVX",
     "was": ("Abivax's obefazimod Phase 2b ENHANCE-CD induction topline was listed as expected \u201cMid-2027\u201d, "

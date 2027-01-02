@@ -4319,13 +4319,6 @@
    "was": "Four contact points named pdufa.bio addresses that no one reads, not the site's working contact mailbox: the sign-in page's error message (shown when sign-in email is not set up), the Pro waitlist service's error message (shown when its storage is down), the contact line in /llms.txt and the contact line in /.well-known/security.txt. A note sent to any of them would have gone unanswered.",
    "now": "All four name the site's working contact mailbox, info at pdufa.bio.",
    "source": "pdufa.bio mailbox list, January 2, 2027"
-  },
-  {
-   "date": "2027-01-02",
-   "page": "/ticker/ABVX",
-   "was": "Abivax's obefazimod Phase 2b ENHANCE-CD induction topline was listed as expected “Mid-2027”, sourced to its September 21, 2026 release.",
-   "now": "Abivax's newer third quarter 2026 results release of December 14, 2026 (furnished to the SEC on Form 6-K) repeats the same milestone word for word. The row now cites that filing; the mid-2027 timing and the year window are unchanged.",
-   "source": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm"
   }
  ],
  "legacy": [
