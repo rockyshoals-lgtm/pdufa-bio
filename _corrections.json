@@ -4284,6 +4284,13 @@
    "was": "The Cogent December 30, 2026 row on /calendar/2026/december was labelled \"CGT9486: Advanced Gastrointestinal Stromal Tumors\", until November 21, 2026. The December 30 goal date belonged to the bezuclastinib application in nonadvanced systemic mastocytosis; GIST was the separate November 30, 2026 application.",
    "now": "The row reads \"Bezuclastinib: Nonadvanced systemic mastocytosis (SUMMIT)\". The fix went live on November 21, 2026; this entry was added on January 1, 2027, when a later check found the fix had no entry. The goal date has since moved to March 30, 2027 (Cogent 8-K, December 30, 2026), so the row now sits on /calendar/2027/march.",
    "source": "Cogent Biosciences release of August 10, 2026 (SEC Form 8-K, Exhibit 99.1): \"PDUFA date of November 30, 2026\" for GIST and \"PDUFA date of December 30, 2026\" for NonAdvSM: https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/calendar/pdufa.ics",
+   "was": "The PDUFA calendar feed (/calendar/pdufa.ics, and the same entries in the per-ticker feeds under /calendar/ticker/) put each FDA decision on the day the sponsor announced it, until January 1, 2027. Where the FDA acted a day or more earlier, a calendar app showing only titles gave the wrong day: the Praxis relutrigine CRL sat on December 15, 2026 though the FDA's letter is dated December 14; Takeda's pediatric ENTYVIO approval sat on December 21 though the FDA's letter is dated December 18; Novartis's Khondaya approval sat on December 15 though the FDA approved it on December 14. Twelve decisions in the feed were affected. /calendar.ics placed the Khondaya entry on December 15 the same way.",
+   "now": "Each decided entry sits on the FDA's own action day wherever an FDA letter or record gives one, and its notes name the announcement day (\"The FDA acted on December 14, 2026; announced December 15, 2026.\") and the FDA record for the day. A decision known only from the sponsor's announcement stays on that day, and its title now says \"FDA decision announced\". Each entry keeps its calendar id, so a subscriber's calendar moves the existing entry rather than adding a second one.",
+   "source": "FDA complete response letter to Praxis, NDA 221226, signed 12/14/2026: https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf ; FDA approval letter to Takeda, BLA 125476/S-067 and 761133/S-015, signed 12/18/2026: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125476Orig1s067;761133Orig1s015ltr.pdf ; FDA Novel Drug Approvals for 2026, Khondaya (ianalumab-bdux), approval date 12/14/2026: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
   }
  ],
  "legacy": [
