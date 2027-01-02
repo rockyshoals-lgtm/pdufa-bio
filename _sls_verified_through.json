@@ -1,8 +1,8 @@
 {
- "verified_through": "2026-09-06",
+ "verified_through": "2026-12-28",
  "regal_events": 78,
  "as_of": "2026-05-11",
- "last_checked": "2026-09-06",
+ "last_checked": "2027-01-02",
  "event80": {
   "date": "2026-10-28",
   "url": "https://www.globenewswire.com/news-release/2026/10/28/3390187/0/en/sellas-life-sciences-reaches-80th-event-in-phase-3-regal-trial-of-galinpepimut-s-gps-in-acute-myeloid-leukemia.html",
@@ -18,7 +18,18 @@
    "date": "2026-11-17",
    "text": "After the close, SELLAS announced a proposed $150.0 million underwritten public offering of common stock",
    "url": "https://www.globenewswire.com/news-release/2026/11/17/3405168/0/en/sellas-life-sciences-announces-proposed-150-0-million-underwritten-public-offering.html"
+  },
+  {
+   "date": "2026-11-20",
+   "text": "SELLAS closed the offering: 13,269,231 shares at $13.00, $172.5 million gross, with the underwriters' option exercised in full",
+   "url": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Closing-of-Underwritten-Public-Offering-and-Full-Exercise-of-the-Underwriters-Option-to-Purchase-Additional-Shares/default.aspx"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "SELLAS's shareholder letter said it intends to present the full REGAL data at a major medical meeting in mid-2027 and targets a BLA submission within the first half of 2027",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/tm2632741d1_ex99-1.htm"
   }
  ],
- "_resolution_note": "event80/topline/since: company releases (GlobeNewswire, times Eastern via FMP). Read by sls_resolution.py; red team 2026-11-17."
+ "_resolution_note": "event80/topline/since: company releases (GlobeNewswire, times Eastern via FMP). Read by sls_resolution.py; red team 2026-11-17.",
+ "_read_note": "2027-01-02: read every material SELLAS filing after 2026-09-06 that the Jan 2 CI run of check_sls_filings.py listed (22 filings, 5 material): 10-Q Q3 2026 and 8-K Q3 results (both Nov 12), 8-K REGAL topline (Nov 17), 8-K underwriting agreement (filed Nov 20), 8-K shareholder letter (Dec 28). The other 17 are Forms 4 and 144 and offering documents. Nothing after Dec 28 was read, so the date stops there; the check advances it only when EDGAR shows nothing material since."
 }
