@@ -176,6 +176,9 @@ MORE_HUBS = [
     ("/devices/decisions", "FDA PMA device approvals, panel-track supplements, De Novo grants and HDE (humanitarian "
                            "device exemption) approvals since 2010 as the FDA's records list them, one page per year, "
                            "each row linked to its FDA record (CSV)"),
+    ("/acquisitions", "biotech, pharma and device mergers and acquisitions announced or still open since January 1, 2026: "
+                      "buyer, target, terms as the companies stated them, status, expected or actual closing, source "
+                      "links, and the FDA dates that belong to the business being bought; one page per year (CSV)"),
     ("/fda-application", "one page per FDA application (/fda-application/nda-NNNNNN): brand, ingredient, code names, "
                          "FDA applicant and owner, FDA facts from the Orange Book"),
     ("/condition", "upcoming PDUFA decisions and readouts grouped by therapeutic area"),
