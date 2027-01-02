@@ -981,6 +981,10 @@ jobs:
           # the 2026 rows build_early_decisions counts), its /research card and its line on the 2026 page. After
           # build_early_decisions, which redraws the 2026 page. tests/test_decision_timing_since_2024.py.
           python build_decision_timing_since_2024.py || echo "::warning::/research/fda-decision-timing/since-2024 not rebuilt this run; tests/test_decision_timing_since_2024.py checks it"
+          # 2027-01-01 (David: "update daily the decisions that happened early, how many"): the running count of this
+          # year's decisions, /research/fda-decision-timing/<year>, its CSV and its /research card. After the census
+          # above, whose download holds the finished years it is set beside. tests/test_decision_timing_year.py.
+          python build_decision_timing_year.py || echo "::warning::/research/fda-decision-timing/<year> not rebuilt this run; tests/test_decision_timing_year.py checks it"
           # 2026-11-27 (David: "can we show how fast we posted it?"): /research/posting-speed, its /research card and the
           # /api/v1/post-speed data, from the verified source times in _source_times.json and the first-parent commit that
           # carried each fact (cached in _post_speed.json; a shallow checkout reads the cache). tests/test_post_speed.py.
@@ -1389,6 +1393,11 @@ jobs:
       # inject_site_links, since build_decision_subhubs.py rewrites /decisions/2026 later than the review page is built.
       - name: "Year in review linked from /decisions/2026 and /fda-approvals/2026"
         run: python build_fda_decisions_2026.py --links || echo "::warning::year in review links not added"
+
+      # 2027-01-01: the running count in one line on /decisions, its current-year page, today, this week and this month.
+      # Here because the steps above rewrite those pages. tests/test_decision_timing_year.py.
+      - name: "Running count of early, on-time and late decisions on the decision pages"
+        run: python build_decision_timing_year.py --links || echo "::warning::running count line not added"
 
       # 2026-11-18 design red team (change 4, one page per event): every link to an event lands on the event's own
       # page in one hop, never on a retired bare /pdufa/{T} or an old slug that vercel.json redirects. After every pass

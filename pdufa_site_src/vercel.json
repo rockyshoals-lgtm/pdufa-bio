@@ -5398,6 +5398,21 @@
    "source": "/drug/xrx",
    "destination": "/ticker/XRTX",
    "permanent": true
+  },
+  {
+   "source": "/research/fda-decision-timing/2026",
+   "destination": "/research/fda-decision-timing",
+   "permanent": false
+  },
+  {
+   "source": "/research/fda-decision-timing-2026",
+   "destination": "/research/fda-decision-timing",
+   "permanent": false
+  },
+  {
+   "source": "/research/fda-decision-timing-2027",
+   "destination": "/research/fda-decision-timing/2027",
+   "permanent": false
   }
  ],
  "headers": [

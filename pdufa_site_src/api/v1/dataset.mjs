@@ -58733,5 +58733,359 @@ export default [
     "quote": "Topline results expected in mid-2027 (first patient dosed release)"
    }
   }
+ },
+ {
+  "id": "readout_qnrx_2027-06-30-qrx003",
+  "t": "QNRX",
+  "company": "Quoin Pharmaceuticals Ltd.",
+  "d": "2027-06-30",
+  "dp": "quarter",
+  "name": "QRX003 (4% lotion) Phase 2/3 CL-QRX003-004 topline data (Netherton syndrome)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123960/tm2629259d1_ex99-1.htm",
+  "ua": "2027-01-02T04:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Netherton syndrome",
+   "market_cap_usd": null,
+   "program": "QRX003 (4% lotion)",
+   "trial": "CL-QRX003-004 (Phase 2/3)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q2",
+   "guided_label": "in the second quarter of 2027",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-06",
+   "guidance_text": "Quoin expects to complete recruitment of all 20 participants by the end of 2026 and to report topline data in the second quarter of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926123960/tm2629259d1_ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Quoin expects to complete recruitment of all 20 participants by the end of 2026 and to report topline data in the second quarter of 2027.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K, 6-K and 10-Q, Oct 1, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The release (\u201cASHBURN, Va., Nov. 05, 2026 (GLOBE NEWSWIRE)\u201d) calls CL-QRX003-004 \u201cits ongoing Phase 2/3 study of QRX003 4% lotion in patients with Netherton Syndrome\u201d and reports interim results from the first six participants. EDGAR full-text search for QRX003, Nov 7, 2026 to Jan 1, 2027: no later Quoin filing. ClinicalTrials.gov NCT05789056 (read 2027-01-01): Phase 2/3, open label, Recruiting, enrollment 20 (estimated), primary completion 2027-06-30, sponsor Quoin; it matches the 20-participant study, but the release prints no NCT number, so none is stated on the row.",
+   "date_history": [
+    {
+     "date": "2027-06-30",
+     "note": "created 2027-01-01 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-06)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Netherton syndrome",
+   "listing": "Nasdaq: QNRX (Quoin 8-K exhibit 99.1, November 5, 2026: \u201cQuoin Pharmaceuticals Ltd. (NASDAQ: QNRX)\u201d)",
+   "registry_context": {
+    "nct": "NCT05789056",
+    "phase": "PHASE2/PHASE3",
+    "sponsor": "Quoin Pharmaceuticals",
+    "status": "RECRUITING",
+    "pcd": "2027-06-30",
+    "checked": "2027-01-01",
+    "note": "context only; the row's window is the company's statement"
+   }
+  }
+ },
+ {
+  "id": "readout_tlsa_2027-03-31-ad",
+  "t": "TLSA",
+  "company": "Tiziana Life Sciences, Ltd.",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "intranasal foralumab Phase 2 topline data (mild Alzheimer's disease)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026117429/ea031145701ex99-2.htm",
+  "ua": "2027-01-02T04:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Mild Alzheimer's disease",
+   "market_cap_usd": null,
+   "program": "intranasal foralumab (anti-CD3 monoclonal antibody)",
+   "trial": "Phase 2 Alzheimer's disease study",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "Q1 2027",
+   "guided_form": "6-K exhibit 99.2 (KOL call presentation, November 9, 2026)",
+   "guided_filed": "2026-11-09",
+   "guidance_text": "Alzheimer's Disease (Mild) Phase 2 Study Expecting Topline Data Q1 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026117429/ea031145701ex99-2.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Alzheimer's Disease (Mild) Phase 2 Study Expecting Topline Data Q1 2027",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K, 6-K and 10-Q, Oct 1, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The line is on the deck's \u201cIntranasal Foralumab Pipeline\u201d slide, next to the MSA line. Tiziana's 6-Ks of Dec 2 and Dec 24, 2026 give no newer timing. ClinicalTrials.gov NCT06489548 (read 2027-01-01): Phase 2, Recruiting, sponsor Brigham and Women's Hospital with Tiziana as collaborator, enrollment 16 (estimated), primary completion 2026-06 (estimated, record verified 2026-02); the row follows the company's later quarter, and the deck names no NCT number.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2027-01-01 from the company's own statement (6-K exhibit 99.2 (KOL call presentation, November 9, 2026) 2026-11-09)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Mild Alzheimer's disease",
+   "listing": "Nasdaq: TLSA (Tiziana 6-K exhibit 99.1, December 2, 2026: \u201cTiziana Life Sciences, Ltd. (Nasdaq: TLSA)\u201d)",
+   "registry_context": {
+    "nct": "NCT06489548",
+    "phase": "PHASE2",
+    "sponsor": "Brigham and Women's Hospital",
+    "status": "RECRUITING",
+    "pcd": "2026-06",
+    "checked": "2027-01-01",
+    "note": "context only; the row's window is the company's statement"
+   }
+  }
+ },
+ {
+  "id": "readout_kprx_2027-12-31-abacus2",
+  "t": "KPRX",
+  "company": "Kiora Pharmaceuticals, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "KIO-301 Phase 2 ABACUS-2 topline data (retinitis pigmentosa)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1372514/000137251426000093/ex991-pressreleaseseptembe.htm",
+  "ua": "2027-01-02T04:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Vision loss due to advanced retinitis pigmentosa",
+   "market_cap_usd": null,
+   "program": "KIO-301",
+   "trial": "ABACUS-2 (Phase 2)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "by the end of 2027",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "Kiora remains on track for topline data by the end of 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1372514/000137251426000093/ex991-pressreleaseseptembe.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Kiora remains on track for topline data by the end of 2027",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K, 6-K and 10-Q, Oct 1, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The release (San Diego, November 12, 2026) says ABACUS-2 \u201cis enrolling patients in the 100 mg cohort\u201d and calls it \u201cthe ABACUS-2 Phase 2 trial\u201d; Th\u00e9a Open Innovation reimburses the trial's R&D costs under its collaboration. EDGAR full-text search for KIO-301, Nov 13, 2026 to Jan 1, 2027: no filing. ClinicalTrials.gov NCT06628947 (read 2027-01-01): Phase 2, randomized, 50 and 100 ug KIO-301 in late-stage retinitis pigmentosa, sponsor Kiora, enrollment 36 (estimated), primary completion 2027-08; the record's title does not say ABACUS-2 and the release names no NCT number.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-01 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Vision loss due to advanced retinitis pigmentosa",
+   "listing": "Nasdaq: KPRX (Kiora 8-K exhibit 99.1, November 12, 2026: \u201cNASDAQ: KPRX\u201d)",
+   "registry_context": {
+    "nct": "NCT06628947",
+    "phase": "PHASE2",
+    "sponsor": "Kiora Pharmaceuticals, Inc.",
+    "status": "RECRUITING",
+    "pcd": "2027-08",
+    "checked": "2027-01-01",
+    "note": "context only; the row's window is the company's statement"
+   }
+  }
+ },
+ {
+  "id": "readout_acrs_2027-12-31-alpha",
+  "t": "ACRS",
+  "company": "Aclaris Therapeutics, Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "modzatinib (ATI-2138) Phase 2b ALPHA topline results (oral erosive lichen planus cohort)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d2.htm",
+  "ua": "2027-01-02T04:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Oral erosive lichen planus",
+   "market_cap_usd": null,
+   "program": "modzatinib (ATI-2138, ITK/JAK3 inhibitor)",
+   "trial": "ALPHA (Phase 2b, NCT07935590)",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "in the second half of 2027",
+   "guided_form": "8-K exhibit 99.2",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "Modzatinib: Top line results from the OLP cohort are expected in the second half of 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d2.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "top line results from the oral erosive lichen planus cohort",
+   "date_quote": "Modzatinib: Top line results from the OLP cohort are expected in the second half of 2027.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K, 6-K and 10-Q, Oct 1, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The release (\u201cWAYNE, Pa., November 16, 2026\u201d; headline \u201cAclaris Therapeutics Initiates Phase 2b Trial of Modzatinib (ATI-2138) in Lichen Planus (LP)\u201d) describes a randomized, double-blind, placebo-controlled Phase 2b study in about 100 participants with three cohorts (oral erosive LP, cutaneous LP, lichen planopilaris); the release prints the trial name with a styled first letter (\u201cA LPHA\u201d). Aclaris's deck of Oct 27, 2026 (8-K exhibit 99.2) had \u201cOral/Mucosal (Topline data 2027)\u201d. ClinicalTrials.gov NCT07935590 (read 2027-01-01): \u201c(ALPHA)\u201d, Phase 2, Recruiting, sponsor Aclaris, enrollment 102 (estimated), start 2026-11, primary completion 2029-03 for the whole trial; the OLP cohort's topline is the company's separate statement.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-01 from the company's own statement (8-K exhibit 99.2 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Oral erosive lichen planus",
+   "listing": "Nasdaq: ACRS (Aclaris 8-K exhibit 99.2, November 16, 2026: \u201c(NASDAQ: ACRS)\u201d)",
+   "registry_context": {
+    "nct": "NCT07935590",
+    "phase": "PHASE2",
+    "sponsor": "Aclaris Therapeutics, Inc.",
+    "status": "RECRUITING",
+    "pcd": "2029-03",
+    "checked": "2027-01-01",
+    "note": "context only; the row's window is the company's statement"
+   }
+  }
+ },
+ {
+  "id": "readout_engn_2027-12-31-surfactant",
+  "t": "ENGN",
+  "company": "enGene Therapeutics Inc.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "detalimogene voraplasmid + surfactant bladder rinse Phase 2 LEGEND surfactant cohort 6-month data (NMIBC)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm",
+  "ua": "2027-01-02T04:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "BCG-unresponsive non-muscle invasive bladder cancer with carcinoma in situ",
+   "market_cap_usd": null,
+   "program": "detalimogene voraplasmid with a surfactant bladder rinse",
+   "trial": "LEGEND (Phase 2), surfactant bladder rinse cohort",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "8-K exhibit 99.2 (investor presentation, November 2026)",
+   "guided_filed": "2026-11-12",
+   "guidance_text": "Surfactant Cohort 6-month Data: Mid-2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_2.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "6-month data from the surfactant cohort",
+   "date_quote": "Surfactant Cohort 6-month Data: Mid-2027",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K, 6-K and 10-Q, Oct 1, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The deck (\u201cLEGEND Pivotal Cohort Interim Data Update\u201d, furnished under Item 7.01 of an 8-K dated November 11, 2026) lists the line under near-term planned catalysts and also shows \u201cDetalimogene + Surfactant Data Mid 2027\u201d. The same 8-K's press release (exhibit 99.3, \u201cNasdaq: ENGN\u201d) calls LEGEND an ongoing Phase 2 study whose pivotal Cohort 1 supports the planned BLA, and says enGene \u201cexpects to provide an update on the detalimogene plus surfactant bladder rinse cohort mid- 2027\u201d. The surfactant cohort is not the pivotal cohort. EDGAR full-text search for detalimogene, Nov 13, 2026 to Jan 1, 2027: no filing. ClinicalTrials.gov NCT04752722 (read 2027-01-01): Phase 1/2, includes \u201cSurfactant Bladder Pre-Rinse and EG-70 (Substudy)\u201d, primary completion 2028-04-30. \u201cMid-2027\u201d is shown as the year, as the CUV105 row.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-01 from the company's own statement (8-K exhibit 99.2 (investor presentation, November 2026) 2026-11-12)"
+    }
+   ],
+   "ta_basis": "indication named in company source: BCG-unresponsive non-muscle invasive bladder cancer with carcinoma in situ",
+   "listing": "Nasdaq: ENGN (enGene 8-K, November 12, 2026, Section 12(b): common shares, trading symbol ENGN, The Nasdaq Stock Market LLC)",
+   "registry_context": {
+    "nct": "NCT04752722",
+    "phase": "PHASE1/PHASE2",
+    "sponsor": "enGene, Inc.",
+    "status": "RECRUITING",
+    "pcd": "2028-04-30",
+    "checked": "2027-01-01",
+    "note": "context only; the row's window is the company's statement"
+   },
+   "newer_statement": {
+    "date": "2026-11-11",
+    "url": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526456703/engn-ex99_3.htm",
+    "quote": "expects to provide an update on the detalimogene plus surfactant bladder rinse cohort mid- 2027"
+   }
+  }
+ },
+ {
+  "id": "readout_radx_2027-03-31-rad101",
+  "t": "RADX",
+  "company": "Radiopharm Theranostics Limited",
+  "d": "2027-03-31",
+  "dp": "quarter",
+  "name": "RAD101 (18F-RAD101) Phase 2b imaging study final analyses (suspected recurrent brain metastases)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026120153/ea031238201ex99-1.htm",
+  "ua": "2027-01-02T04:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Suspected recurrent brain metastases following radiotherapy",
+   "market_cap_usd": null,
+   "program": "RAD101 (18F-RAD101, PET imaging agent)",
+   "trial": "Phase 2b imaging study (NCT06777433)",
+   "guided_precision": "quarter",
+   "guided_window": "2027-Q1",
+   "guided_label": "in Q1 2027",
+   "guided_form": "6-K exhibit 99.1",
+   "guided_filed": "2026-11-16",
+   "guidance_text": "Final analyses including specificity and complete diagnostic performance on follow-up planned to be reported in Q1 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026120153/ea031238201ex99-1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "final analyses (specificity and complete diagnostic performance)",
+   "date_quote": "Final analyses including specificity and complete diagnostic performance on follow-up planned to be reported in Q1 2027",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K, 6-K and 10-Q, Oct 1, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The release (Sydney, 16 November 2026; headline \u201cRadiopharm Theranostics Presents Interim Analysis from Phase 2b Imaging Study of RAD101 ...\u201d) reports the interim analysis (32 participants; concordance with MRI 93.5% for all-lesion detection). Radiopharm's AGM deck (6-K exhibit 99.2, November 25, 2026) lists \u201cRAD101 full sensitivity / specificity read-out\u201d on a timeline whose quarter cannot be read from the text; no newer wording. ClinicalTrials.gov NCT06777433 (read 2027-01-01): Phase 2b, Active, not recruiting, sponsor Radiopharm Theranostics, primary completion 2026-04-23; the release names no NCT number.",
+   "date_history": [
+    {
+     "date": "2027-03-31",
+     "note": "created 2027-01-01 from the company's own statement (6-K exhibit 99.1 2026-11-16)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Suspected recurrent brain metastases following radiotherapy",
+   "listing": "Nasdaq: RADX (Radiopharm 6-K exhibit 99.1, 16 November 2026: \u201c(ASX:RAD, Nasdaq: RADX\u201d)",
+   "registry_context": {
+    "nct": "NCT06777433",
+    "phase": "PHASE2",
+    "sponsor": "Radiopharm Theranostics, Ltd",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "pcd": "2026-04-23",
+    "checked": "2027-01-01",
+    "note": "context only; the row's window is the company's statement"
+   }
+  }
+ },
+ {
+  "id": "readout_tnxp_2027-12-31-oasis",
+  "t": "TNXP",
+  "company": "Tonix Pharmaceuticals Holding Corp.",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "TNX-102 SL Phase 2 OASIS topline data (acute stress reaction, investigator-initiated)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/tnxp-10q_093026.htm",
+  "ua": "2027-01-02T04:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Acute stress disorder / acute stress reaction (ASD/ASR)",
+   "market_cap_usd": null,
+   "program": "TNX-102 SL (cyclobenzaprine HCl sublingual)",
+   "trial": "OASIS (Phase 2, NCT06636786; investigator-initiated)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "mid-2027",
+   "guided_form": "10-Q (quarter ended September 30, 2026)",
+   "guided_filed": "2026-11-09",
+   "guidance_text": "Topline data from the OASIS study is expected to be reported mid-2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1430306/000199937126024873/tnxp-10q_093026.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "topline data",
+   "date_quote": "Topline data from the OASIS study is expected to be reported mid-2027.",
+   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K, 6-K and 10-Q, Oct 1, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The 10-Q (Note 1) says \u201cTNX-102 SL is being developed to treat ASD/ASR under an investigator-initiated investigational new drug (\u201cIND\u201d) application\u201d at the University of North Carolina, funded by the U.S. Department of Defense. EDGAR full-text search for OASIS with TNX-102, Nov 10, 2026 to Jan 1, 2027: no filing. ClinicalTrials.gov NCT06636786 (read 2027-01-01): OASIS, Phase 2, Recruiting, sponsor University of North Carolina, Chapel Hill (collaborators U.S. Department of Defense and Tonix), enrollment 180 (estimated), primary completion 2026-11 (estimated); the 10-Q names no NCT number and no phase for OASIS, so the phase comes from the registry (phase_source). \u201cmid-2027\u201d is shown as the year, as the CUV105 row.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-01 from the company's own statement (10-Q (quarter ended September 30, 2026) 2026-11-09)"
+    }
+   ],
+   "ta_basis": "indication named in company source: Acute stress disorder / acute stress reaction (ASD/ASR)",
+   "listing": "Nasdaq: TNXP (Tonix 10-Q cover: trading symbol \u201cTNXP\u201d, \u201cThe NASDAQ Global Select Market\u201d)",
+   "registry_context": {
+    "nct": "NCT06636786",
+    "phase": "PHASE2",
+    "sponsor": "University of North Carolina, Chapel Hill",
+    "status": "RECRUITING",
+    "pcd": "2026-11",
+    "checked": "2027-01-01",
+    "note": "context only; the row's window is the company's statement"
+   },
+   "phase_source": {
+    "url": "https://clinicaltrials.gov/study/NCT06636786",
+    "quote": "(Optimizing Acute Stress Reaction Interventions With TNX-102 SL - OASIS)",
+    "note": "Registry record for OASIS (phase PHASE2, sponsor University of North Carolina, Chapel Hill; Tonix a collaborator).",
+    "checked": "2027-01-01"
+   }
+  }
  }
 ];
