@@ -67,6 +67,22 @@ URL:https://www.pdufa.bio/ticker/MIRM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_mirm_2026-10-12-expand@pdufa.bio
+DTSTAMP:20270102T100225Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T100225Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:MIRM Readout: maralixibat (LIVMARLI) Phase 3 EXPAND topline (choles
+ tatic pruritus)
+DESCRIPTION:Confirmed date. Area: Hepatology. Status: Reported. Outcome: Me
+ t primary endpoint. Primary source: https://www.sec.gov/Archives/edgar/dat
+ a/1759425/000175942526000051/mirm-20261012.htm Source: pdufa.bio. Informat
+ ional only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/MIRM
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_mirm_2027-03-31@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

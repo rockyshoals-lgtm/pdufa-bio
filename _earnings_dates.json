@@ -1,5 +1,5 @@
 {
-"fetched": "2027-01-02T08:37:06Z",
+"fetched": "2027-01-02T09:40:52Z",
 "from": "2024-01-01",
 "parser_version": 9,
 "tickers": {
@@ -3179,7 +3179,7 @@
 },
 "ALC": {
 "backfilled": "2026-11-30",
-"name": "Alcon INC",
+"name": "Alcon",
 "read": "2027-01-02",
 "releases": [
 {
@@ -3660,6 +3660,128 @@
 "stem": "Aligos",
 "title": "Aligos Therapeutics Reports Recent Business Progress and Third Quarter 2026 Financial Results",
 "url": "https://www.globenewswire.com/news-release/2026/11/06/3397483/0/en/aligos-therapeutics-reports-recent-business-progress-and-third-quarter-2026-financial-results.html"
+}
+],
+"tracked": true
+},
+"ALKS": {
+"backfilled": "2027-01-02",
+"name": "Alkermes",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-01 07:00",
+"site": "prnewswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports First Quarter 2024 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/alkermes-plc-reports-first-quarter-2024-financial-results-302132399.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-07-24 07:00",
+"site": "prnewswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports Second Quarter 2024 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/alkermes-plc-reports-second-quarter-2024-financial-results-302204653.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-10-24 07:00",
+"site": "prnewswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports Third Quarter 2024 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/alkermes-plc-reports-third-quarter-2024-financial-results-302285218.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-01 07:00",
+"site": "prnewswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports First Quarter 2025 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/alkermes-plc-reports-first-quarter-2025-financial-results-302443339.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-07-29 07:00",
+"site": "prnewswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports Second Quarter 2025 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/alkermes-plc-reports-second-quarter-2025-financial-results-302515286.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-10-28 07:00",
+"site": "prnewswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports Third Quarter 2025 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/alkermes-plc-reports-third-quarter-2025-financial-results-302595839.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "fourth quarter and year-end 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-02-11 16:00",
+"report_date": "2026-02-25",
+"site": "businesswire.com",
+"stem": "Alkermes",
+"timing": null,
+"timing_words": null,
+"title": "Alkermes to Report Fourth Quarter and Year-End Financial Results on Feb. 25, 2026",
+"url": "https://www.businesswire.com/news/home/20260210073328/en/Alkermes-to-Report-Fourth-Quarter-and-Year-End-Financial-Results-on-Feb.-25-2026/"
+},
+{
+"kind": "results",
+"period": "fourth quarter and full year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-02-25 07:00",
+"site": "businesswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports Financial Results for the Fourth Quarter and Year Ended Dec. 31, 2025 and Provides Financial Expectations for 2026",
+"url": "https://www.businesswire.com/news/home/20260224771663/en/Alkermes-plc-Reports-Financial-Results-for-the-Fourth-Quarter-and-Year-Ended-Dec.-31-2025-and-Provides-Financial-Expectations-for-2026/"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-05 07:00",
+"site": "businesswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports First Quarter 2026 Financial Results",
+"url": "https://www.businesswire.com/news/home/20260505070171/en/Alkermes-plc-Reports-First-Quarter-2026-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-28 07:00",
+"site": "businesswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports Second Quarter 2026 Financial Results",
+"url": "https://www.businesswire.com/news/home/20260727955871/en/Alkermes-plc-Reports-Second-Quarter-2026-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-03 07:05",
+"site": "businesswire.com",
+"stem": "Alkermes",
+"title": "Alkermes plc Reports Third Quarter 2026 Financial Results",
+"url": "https://www.businesswire.com/news/home/20261102599039/en/Alkermes-plc-Reports-Third-Quarter-2026-Financial-Results/"
 }
 ],
 "tracked": true
@@ -9271,6 +9393,94 @@
 ],
 "tracked": true
 },
+"ATYR": {
+"backfilled": "2027-01-02",
+"name": "aTyr Pharma",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-13 16:00",
+"site": "globenewswire.com",
+"stem": "aTyr",
+"title": "aTyr Pharma Announces Second Quarter 2024 Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2024/08/13/2929593/0/en/aTyr-Pharma-Announces-Second-Quarter-2024-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-13 16:01",
+"site": "globenewswire.com",
+"stem": "aTyr",
+"title": "aTyr Pharma Announces Fourth Quarter and Full Year 2024 Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2025/03/13/3042569/0/en/aTyr-Pharma-Announces-Fourth-Quarter-and-Full-Year-2024-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-07 16:01",
+"site": "globenewswire.com",
+"stem": "aTyr",
+"title": "aTyr Pharma Announces First Quarter 2025 Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2025/05/07/3076532/0/en/aTyr-Pharma-Announces-First-Quarter-2025-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-07 16:00",
+"site": "globenewswire.com",
+"stem": "aTyr",
+"title": "aTyr Pharma Announces Second Quarter 2025 Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2025/08/07/3129587/0/en/aTyr-Pharma-Announces-Second-Quarter-2025-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-06 16:01",
+"site": "globenewswire.com",
+"stem": "aTyr",
+"title": "aTyr Pharma Announces Third Quarter 2025 Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2025/11/06/3183054/0/en/aTyr-Pharma-Announces-Third-Quarter-2025-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-05 16:01",
+"site": "globenewswire.com",
+"stem": "aTyr",
+"title": "aTyr Pharma Announces Fourth Quarter and Full Year 2025 Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2026/03/05/3250634/0/en/aTyr-Pharma-Announces-Fourth-Quarter-and-Full-Year-2025-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-15 08:00",
+"site": "globenewswire.com",
+"stem": "aTyr",
+"title": "aTyr Pharma Announces First Quarter 2026 Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2026/05/15/3295781/0/en/aTyr-Pharma-Announces-First-Quarter-2026-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-07 16:01",
+"site": "globenewswire.com",
+"stem": "aTyr",
+"title": "aTyr Pharma Announces Second Quarter 2026 Results, Program Prioritization and Corporate Restructuring to Support Efzofitimod Program in ILD",
+"url": "https://www.globenewswire.com/news-release/2026/08/07/3341378/0/en/atyr-pharma-announces-second-quarter-2026-results-program-prioritization-and-corporate-restructuring-to-support-efzofitimod-program-in-ild.html"
+}
+],
+"tracked": true
+},
 "AURA": {
 "backfilled": "2026-11-30",
 "name": "Aura Biosciences",
@@ -11355,6 +11565,104 @@
 "name": "BriaCell Therapeutics",
 "read": "2027-01-02",
 "releases": [],
+"tracked": true
+},
+"BCYC": {
+"backfilled": "2027-01-02",
+"name": "Bicycle Therapeutics",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-02-20 07:05",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and Fourth Quarter and Full Year 2023 Financial Results",
+"url": "https://www.businesswire.com/news/home/20240220615660/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-Fourth-Quarter-and-Full-Year-2023-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-10-31 07:00",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and Third Quarter 2024 Financial Results",
+"url": "https://www.businesswire.com/news/home/20241031404214/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-Third-Quarter-2024-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-02-25 07:00",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and Fourth Quarter and Full Year 2024 Financial Results",
+"url": "https://www.businesswire.com/news/home/20250225808318/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-Fourth-Quarter-and-Full-Year-2024-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-08 07:00",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and Second Quarter 2025 Financial Results",
+"url": "https://www.businesswire.com/news/home/20250808838184/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-Second-Quarter-2025-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-10-30 07:00",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and Third Quarter 2025 Financial Results",
+"url": "https://www.businesswire.com/news/home/20251030686670/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-Third-Quarter-2025-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-17 07:00",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and Fourth Quarter and Full Year 2025 Financial Results",
+"url": "https://www.businesswire.com/news/home/20260317342933/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-Fourth-Quarter-and-Full-Year-2025-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-30 07:00",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and First Quarter 2026 Financial Results",
+"url": "https://www.businesswire.com/news/home/20260430332492/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-First-Quarter-2026-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-30 07:00",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and Second Quarter 2026 Financial Results",
+"url": "https://www.businesswire.com/news/home/20260730302807/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-Second-Quarter-2026-Financial-Results/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-10-29 07:00",
+"site": "businesswire.com",
+"stem": "Bicycle",
+"title": "Bicycle Therapeutics Reports Recent Business Progress and Third Quarter 2026 Financial Results",
+"url": "https://www.businesswire.com/news/home/20261029336969/en/Bicycle-Therapeutics-Reports-Recent-Business-Progress-and-Third-Quarter-2026-Financial-Results/"
+}
+],
 "tracked": true
 },
 "BDTX": {
@@ -13555,6 +13863,13 @@
 "url": "https://www.globenewswire.com/news-release/2026/05/15/3295725/0/en/BioXcel-Therapeutics-Provides-Business-Update-and-Reports-First-Quarter-2026-Financial-Results.html"
 }
 ],
+"tracked": true
+},
+"BVNRY": {
+"backfilled": "2027-01-02",
+"name": "Bavarian Nordic",
+"read": "2027-01-02",
+"releases": [],
 "tracked": true
 },
 "BYSI": {
@@ -20328,6 +20643,288 @@
 ],
 "tracked": true
 },
+"DMAC": {
+"backfilled": "2027-01-02",
+"name": "DiaMedica Therapeutics",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Full Year 2023",
+"period_key": "2023FY",
+"published_et": "2024-03-19 16:15",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Provides a Business Update and Announces Full Year 2023 Financial Results",
+"url": "https://www.businesswire.com/news/home/20240319196270/en/DiaMedica-Therapeutics-Provides-a-Business-Update-and-Announces-Full-Year-2023-Financial-Results/"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-02 08:55",
+"report_date": "2024-05-09",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report First Quarter 2024 Financial Results and Provide a Business Update May 9, 2024",
+"url": "https://www.businesswire.com/news/home/20240502797716/en/DiaMedica-Therapeutics-to-Report-First-Quarter-2024-Financial-Results-and-Provide-a-Business-Update-May-9-2024/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-06 08:32",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics to Provide a Business Update and Report Third Quarter 2024 Financial Results November 14, 2024",
+"url": "https://www.businesswire.com/news/home/20241106092450/en/DiaMedica-Therapeutics-to-Provide-a-Business-Update-and-Report-Third-Quarter-2024-Financial-Results-November-14-2024/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-13 16:20",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Provides a Business Update and Announces Third Quarter 2024 Financial Results",
+"url": "https://www.businesswire.com/news/home/20241113470436/en/DiaMedica-Therapeutics-Provides-a-Business-Update-and-Announces-Third-Quarter-2024-Financial-Results/"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter 2024",
+"period_key": "2024Q4",
+"published_et": "2025-03-11 08:23",
+"report_date": "2025-03-18",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report Fourth Quarter 2024 Financial Results and Provide a Business Update March 18, 2025",
+"url": "https://www.businesswire.com/news/home/20250311371863/en/DiaMedica-Therapeutics-to-Report-Fourth-Quarter-2024-Financial-Results-and-Provide-a-Business-Update-March-18-2025/"
+},
+{
+"kind": "results",
+"period": "Full Year 2024",
+"period_key": "2024FY",
+"published_et": "2025-03-17 16:30",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Provides a Business Update and Announces Full Year 2024 Financial Results",
+"url": "https://www.businesswire.com/news/home/20250317880582/en/DiaMedica-Therapeutics-Provides-a-Business-Update-and-Announces-Full-Year-2024-Financial-Results/"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-07 08:30",
+"report_date": "2025-05-14",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report First Quarter 2025 Financial Results and Provide a Business Update May 14, 2025",
+"url": "https://www.businesswire.com/news/home/20250507348121/en/DiaMedica-Therapeutics-to-Report-First-Quarter-2025-Financial-Results-and-Provide-a-Business-Update-May-14-2025/"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-13 16:30",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Reports First Quarter 2025 Financial Results And Provides Business Highlights",
+"url": "https://www.businesswire.com/news/home/20250513295726/en/DiaMedica-Therapeutics-Reports-First-Quarter-2025-Financial-Results-And-Provides-Business-Highlights/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-05 16:15",
+"report_date": "2025-08-13",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report Second Quarter 2025 Financial Results and Provide a Business Update August 13, 2025",
+"url": "https://www.businesswire.com/news/home/20250805760542/en/DiaMedica-Therapeutics-to-Report-Second-Quarter-2025-Financial-Results-and-Provide-a-Business-Update-August-13-2025/"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-12 16:15",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Reports Second Quarter 2025 Financial Results and Provides Business Highlights",
+"url": "https://www.businesswire.com/news/home/20250812973500/en/DiaMedica-Therapeutics-Reports-Second-Quarter-2025-Financial-Results-and-Provides-Business-Highlights/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-06 16:15",
+"report_date": "2025-11-13",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report Third Quarter 2025 Financial Results and Provide a Business Update November 13, 2025",
+"url": "https://www.businesswire.com/news/home/20251106639614/en/DiaMedica-Therapeutics-to-Report-Third-Quarter-2025-Financial-Results-and-Provide-a-Business-Update-November-13-2025/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-12 16:30",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Reports Third Quarter 2025 Financial Results and Provides Business Highlights",
+"url": "https://www.businesswire.com/news/home/20251112164599/en/DiaMedica-Therapeutics-Reports-Third-Quarter-2025-Financial-Results-and-Provides-Business-Highlights/"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter 2025",
+"period_key": "2025Q4",
+"published_et": "2026-03-23 08:25",
+"report_date": "2026-03-31",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report Fourth Quarter 2025 Financial Results and Provide a Business Update March 31, 2026",
+"url": "https://www.businesswire.com/news/home/20260323078631/en/DiaMedica-Therapeutics-to-Report-Fourth-Quarter-2025-Financial-Results-and-Provide-a-Business-Update-March-31-2026/"
+},
+{
+"kind": "results",
+"period": "Full Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-30 16:45",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Reports Full Year 2025 Financial Results and Provides Business Highlights",
+"url": "https://www.businesswire.com/news/home/20260330828951/en/DiaMedica-Therapeutics-Reports-Full-Year-2025-Financial-Results-and-Provides-Business-Highlights/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-30 08:25",
+"report_date": "2026-05-07",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report First Quarter 2026 Financial Results and Provide a Business Update May 7, 2026",
+"url": "https://www.businesswire.com/news/home/20260430443041/en/DiaMedica-Therapeutics-to-Report-First-Quarter-2026-Financial-Results-and-Provide-a-Business-Update-May-7-2026/"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-06 16:30",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Reports First Quarter 2026 Financial Results and Provides Business Highlights",
+"url": "https://www.businesswire.com/news/home/20260506239545/en/DiaMedica-Therapeutics-Reports-First-Quarter-2026-Financial-Results-and-Provides-Business-Highlights/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-04 16:30",
+"report_date": "2026-08-11",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report Second Quarter 2026 Financial Results and Provide a Business Update August 11, 2026",
+"url": "https://www.businesswire.com/news/home/20260804858349/en/DiaMedica-Therapeutics-to-Report-Second-Quarter-2026-Financial-Results-and-Provide-a-Business-Update-August-11-2026/"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-10 16:30",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Reports Second Quarter 2026 Financial Results and Provides Business Highlights",
+"url": "https://www.businesswire.com/news/home/20260810989621/en/DiaMedica-Therapeutics-Reports-Second-Quarter-2026-Financial-Results-and-Provides-Business-Highlights/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-05 08:45",
+"report_date": "2026-11-13",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"timing": "after_close",
+"timing_words": "after the markets close",
+"title": "DiaMedica Therapeutics to Report Third Quarter 2026 Financial Results and Provide a Business Update November 13, 2026",
+"url": "https://www.businesswire.com/news/home/20261105547794/en/DiaMedica-Therapeutics-to-Report-Third-Quarter-2026-Financial-Results-and-Provide-a-Business-Update-November-13-2026/"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-12 16:30",
+"site": "businesswire.com",
+"stem": "DiaMedica",
+"title": "DiaMedica Therapeutics Reports Third Quarter 2026 Financial Results and Provides Business Highlights",
+"url": "https://www.businesswire.com/news/home/20261112737071/en/DiaMedica-Therapeutics-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Business-Highlights/"
+}
+],
+"tracked": true
+},
+"DMRA": {
+"backfilled": "2027-01-02",
+"name": "Damora Therapeutics",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Full-Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-19 16:10",
+"site": "globenewswire.com",
+"stem": "Damora",
+"title": "Damora Therapeutics Reports Full-Year 2025 Financial Results and Recent Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2026/03/19/3259440/0/en/Damora-Therapeutics-Reports-Full-Year-2025-Financial-Results-and-Recent-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-12 16:05",
+"site": "globenewswire.com",
+"stem": "Damora",
+"title": "Damora Therapeutics Reports First Quarter 2026 Financial Results and Recent Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2026/05/12/3293403/0/en/damora-therapeutics-reports-first-quarter-2026-financial-results-and-recent-corporate-highlights.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-04 16:06",
+"site": "globenewswire.com",
+"stem": "Damora",
+"title": "Damora Therapeutics Reports Third Quarter 2026 Financial Results and Recent Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2026/11/04/3395844/0/en/damora-therapeutics-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights.html"
+}
+],
+"tracked": true
+},
 "DNLI": {
 "backfilled": "2026-11-30",
 "name": "Denali Therapeutics",
@@ -22040,6 +22637,134 @@
 ],
 "tracked": true
 },
+"ENTX": {
+"backfilled": "2027-01-02",
+"name": "Entera Bio",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Full Year 2023",
+"period_key": "2023FY",
+"published_et": "2024-03-08 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Announces Full Year 2023 Financial Results and Provides Business Updates",
+"url": "https://www.globenewswire.com/news-release/2024/03/08/2843316/0/en/Entera-Bio-Announces-Full-Year-2023-Financial-Results-and-Provides-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "Q1 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-10 16:10",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Reports Q1 2024 Financial Results and Provides Business Updates",
+"url": "https://www.globenewswire.com/news-release/2024/05/10/2879830/0/en/Entera-Bio-Reports-Q1-2024-Financial-Results-and-Provides-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "Q2 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-09 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Reports Q2 2024 Financial Results and Provides Business Updates",
+"url": "https://www.globenewswire.com/news-release/2024/08/09/2927918/0/en/Entera-Bio-Reports-Q2-2024-Financial-Results-and-Provides-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "Q3 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-08 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Reports Q3 2024 Financial Results and Provides Business Updates",
+"url": "https://www.globenewswire.com/news-release/2024/11/08/2977864/0/en/Entera-Bio-Reports-Q3-2024-Financial-Results-and-Provides-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "Full Year 2024",
+"period_key": "2024FY",
+"published_et": "2025-03-28 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Announces Full Year 2024 Financial Results and Provides Business Updates",
+"url": "https://www.globenewswire.com/news-release/2025/03/28/3051629/0/en/Entera-Bio-Announces-Full-Year-2024-Financial-Results-and-Provides-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-09 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Announces First Quarter 2025 Financial Results and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2025/05/09/3078518/0/en/Entera-Bio-Announces-First-Quarter-2025-Financial-Results-and-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-08 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Announces Second Quarter 2025 Financial Results and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2025/08/08/3130364/0/en/Entera-Bio-Announces-Second-Quarter-2025-Financial-Results-and-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-14 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Announces Third Quarter 2025 Financial Results and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2025/11/14/3188598/0/en/Entera-Bio-Announces-Third-Quarter-2025-Financial-Results-and-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "Full Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-27 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Bio Announces Full Year 2025 Financial Results and Provides Business Updates",
+"url": "https://www.globenewswire.com/news-release/2026/03/27/3264088/0/en/Entera-Bio-Announces-Full-Year-2025-Financial-Results-and-Provides-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-08 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Announces First Quarter 2026 Financial Results and Updates Across its Oral Peptide Programs",
+"url": "https://www.globenewswire.com/news-release/2026/05/08/3291323/0/en/Entera-Announces-First-Quarter-2026-Financial-Results-and-Updates-Across-its-Oral-Peptide-Programs.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-07 16:05",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Announces Second Quarter 2026 Financial Results and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2026/08/07/3341389/0/en/entera-announces-second-quarter-2026-financial-results-and-business-updates.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-06 16:15",
+"site": "globenewswire.com",
+"stem": "Entera",
+"title": "Entera Announces Third Quarter 2026 Financial Results and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2026/11/06/3397893/0/en/entera-announces-third-quarter-2026-financial-results-and-business-updates.html"
+}
+],
+"tracked": true
+},
 "EPRX": {
 "backfilled": "2026-12-07",
 "name": "Eupraxia Pharmaceuticals",
@@ -22673,6 +23398,24 @@
 "stem": "Eton",
 "title": "Eton Pharmaceuticals Reports Third Quarter 2026 Financial Results",
 "url": "https://www.globenewswire.com/news-release/2026/11/05/3397036/0/en/eton-pharmaceuticals-reports-third-quarter-2026-financial-results.html"
+}
+],
+"tracked": true
+},
+"ETRA": {
+"backfilled": "2027-01-02",
+"name": "Electra Therapeutics",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-12 16:01",
+"site": "globenewswire.com",
+"stem": "Electra",
+"title": "Electra Therapeutics Reports Third Quarter 2026 Financial Results and Recent Portfolio Highlights",
+"url": "https://www.globenewswire.com/news-release/2026/11/12/3402145/0/en/electra-therapeutics-reports-third-quarter-2026-financial-results-and-recent-portfolio-highlights.html"
 }
 ],
 "tracked": true
@@ -23396,6 +24139,20 @@
 "releases": [],
 "tracked": true
 },
+"FMS": {
+"backfilled": "2027-01-02",
+"name": "Fresenius Medical Care",
+"read": "2027-01-02",
+"releases": [],
+"tracked": true
+},
+"FSNUY": {
+"backfilled": "2027-01-02",
+"name": "Fresenius SE &amp; Co. KGaA",
+"read": "2027-01-02",
+"releases": [],
+"tracked": true
+},
 "FTH": {
 "backfilled": "2026-11-30",
 "name": "Faeth Therapeutics",
@@ -23420,6 +24177,250 @@
 "stem": "Faeth",
 "title": "Faeth Therapeutics Reports Third Quarter 2026 Financial Results and Operational Updates",
 "url": "https://www.businesswire.com/news/home/20261103631868/en/Faeth-Therapeutics-Reports-Third-Quarter-2026-Financial-Results-and-Operational-Updates/"
+}
+],
+"tracked": true
+},
+"GEHC": {
+"backfilled": "2027-01-02",
+"name": "GE HealthCare Technologies",
+"read": "2027-01-02",
+"releases": [
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter and Full Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-01-18 08:38",
+"report_date": "2024-02-06",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to Announce Fourth Quarter and Full Year 2023 Results on February 6, 2024",
+"url": "https://www.businesswire.com/news/home/20240118931476/en/GE-HealthCare-to-Announce-Fourth-Quarter-and-Full-Year-2023-Results-on-February-6-2024/"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-02-06 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare Reports Fourth Quarter and Full Year 2023 Financial Results",
+"url": "https://www.businesswire.com/news/home/20240206118712/en/GE-HealthCare-Reports-Fourth-Quarter-and-Full-Year-2023-Financial-Results/"
+},
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-04-09 08:05",
+"report_date": "2024-04-30",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to Announce First Quarter 2024 Results on April 30, 2024",
+"url": "https://www.businesswire.com/news/home/20240409522362/en/GE-HealthCare-to-Announce-First-Quarter-2024-Results-on-April-30-2024/"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-04-30 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare Reports First Quarter 2024 Financial Results",
+"url": "https://www.businesswire.com/news/home/20240429845023/en/GE-HealthCare-Reports-First-Quarter-2024-Financial-Results/"
+},
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "third quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-10-08 08:00",
+"report_date": "2024-10-30",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to announce third quarter 2024 results on October 30, 2024",
+"url": "https://www.businesswire.com/news/home/20241008761323/en/GE-HealthCare-to-announce-third-quarter-2024-results-on-October-30-2024/"
+},
+{
+"kind": "results",
+"period": "third quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-10-30 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports third quarter 2024 financial results",
+"url": "https://www.businesswire.com/news/home/20241029247090/en/GE-HealthCare-reports-third-quarter-2024-financial-results/"
+},
+{
+"kind": "results",
+"period": "fourth quarter and full year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-02-13 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports fourth quarter and full year 2024 financial results",
+"url": "https://www.businesswire.com/news/home/20250213730558/en/GE-HealthCare-reports-fourth-quarter-and-full-year-2024-financial-results/"
+},
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "first quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-04-17 16:01",
+"report_date": "2025-04-30",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to announce first quarter 2025 results on April 30, 2025",
+"url": "https://www.businesswire.com/news/home/20250417024695/en/GE-HealthCare-to-announce-first-quarter-2025-results-on-April-30-2025/"
+},
+{
+"kind": "results",
+"period": "first quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-04-30 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports first quarter 2025 financial results",
+"url": "https://www.businesswire.com/news/home/20250430848589/en/GE-HealthCare-reports-first-quarter-2025-financial-results/"
+},
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "second quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-07-07 08:00",
+"report_date": "2025-07-30",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to announce second quarter 2025 results on July 30, 2025",
+"url": "https://www.businesswire.com/news/home/20250707428431/en/GE-HealthCare-to-announce-second-quarter-2025-results-on-July-30-2025/"
+},
+{
+"kind": "results",
+"period": "second quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-07-30 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports second quarter 2025 financial results",
+"url": "https://www.businesswire.com/news/home/20250730130902/en/GE-HealthCare-reports-second-quarter-2025-financial-results/"
+},
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "third quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-10-01 08:30",
+"report_date": "2025-10-29",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to announce third quarter 2025 results on October 29, 2025",
+"url": "https://www.businesswire.com/news/home/20251001105768/en/GE-HealthCare-to-announce-third-quarter-2025-results-on-October-29-2025/"
+},
+{
+"kind": "results",
+"period": "third quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-10-29 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports third quarter 2025 financial results",
+"url": "https://www.businesswire.com/news/home/20251029784820/en/GE-HealthCare-reports-third-quarter-2025-financial-results/"
+},
+{
+"kind": "results",
+"period": "fourth quarter and full year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-02-04 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports fourth quarter and full year 2025 financial results",
+"url": "https://www.businesswire.com/news/home/20260204794347/en/GE-HealthCare-reports-fourth-quarter-and-full-year-2025-financial-results/"
+},
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "first quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-06 07:00",
+"report_date": "2026-04-29",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to announce first quarter 2026 results on April 29, 2026",
+"url": "https://www.businesswire.com/news/home/20260406312619/en/GE-HealthCare-to-announce-first-quarter-2026-results-on-April-29-2026/"
+},
+{
+"kind": "results",
+"period": "first quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-29 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports first quarter 2026 financial results",
+"url": "https://www.businesswire.com/news/home/20260429090715/en/GE-HealthCare-reports-first-quarter-2026-financial-results/"
+},
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "second quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-08 08:00",
+"report_date": "2026-07-29",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to announce second quarter 2026 results on July 29, 2026",
+"url": "https://www.businesswire.com/news/home/20260706774887/en/GE-HealthCare-to-announce-second-quarter-2026-results-on-July-29-2026/"
+},
+{
+"kind": "results",
+"period": "second quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-29 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports second quarter 2026 financial results",
+"url": "https://www.businesswire.com/news/home/20260729140161/en/GE-HealthCare-reports-second-quarter-2026-financial-results/"
+},
+{
+"call_time": "8:30 a.m. ET",
+"kind": "schedule",
+"period": "third quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-10-07 08:00",
+"report_date": "2026-10-28",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "GE HealthCare to announce third quarter 2026 results on October 28, 2026",
+"url": "https://www.businesswire.com/news/home/20261007481616/en/GE-HealthCare-to-announce-third-quarter-2026-results-on-October-28-2026/"
+},
+{
+"kind": "results",
+"period": "third quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-10-28 06:20",
+"site": "businesswire.com",
+"stem": "GE HealthCare",
+"title": "GE HealthCare reports third quarter 2026 financial results",
+"url": "https://www.businesswire.com/news/home/20261028662941/en/GE-HealthCare-reports-third-quarter-2026-financial-results/"
 }
 ],
 "tracked": true
@@ -25488,6 +26489,13 @@
 ],
 "tracked": true
 },
+"HKMPY": {
+"backfilled": "2027-01-02",
+"name": "Hikma Pharmaceuticals",
+"read": "2027-01-02",
+"releases": [],
+"tracked": true
+},
 "HNSBF": {
 "backfilled": "2026-12-07",
 "name": "Hansa Biopharma",
@@ -26235,6 +27243,94 @@
 ],
 "tracked": true
 },
+"HURA": {
+"backfilled": "2027-01-02",
+"name": "TuHURA Biosciences",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Fiscal Year 2024",
+"period_key": "FY2024",
+"published_et": "2025-04-01 08:00",
+"site": "prnewswire.com",
+"stem": "TuHURA",
+"title": "TuHURA Biosciences, Inc. Reports Financial Results for Fiscal Year 2024 and Provides Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/tuhura-biosciences-inc-reports-financial-results-for-fiscal-year-2024-and-provides-corporate-update-302416402.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-15 16:10",
+"site": "prnewswire.com",
+"stem": "TuHURA",
+"title": "TuHURA Biosciences, Inc. Reports First Quarter 2025 Financial Results and Provides a Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/tuhura-biosciences-inc-reports-first-quarter-2025-financial-results-and-provides-a-corporate-update-302457139.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-14 16:15",
+"site": "prnewswire.com",
+"stem": "TuHURA",
+"title": "TuHURA Biosciences, Inc. Reports Second Quarter 2025 Financial Results and Provides a Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/tuhura-biosciences-inc-reports-second-quarter-2025-financial-results-and-provides-a-corporate-update-302530551.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-14 07:00",
+"site": "prnewswire.com",
+"stem": "TuHURA",
+"title": "TuHURA Biosciences, Inc. Reports Third Quarter 2025 Financial Results and Provides a Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/tuhura-biosciences-inc-reports-third-quarter-2025-financial-results-and-provides-a-corporate-update-302615370.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-04-01 07:45",
+"site": "prnewswire.com",
+"stem": "TuHURA",
+"title": "TuHURA Biosciences Reports Fourth Quarter and Full Year 2025 Financial Results and Provides a Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/tuhura-biosciences-reports-fourth-quarter-and-full-year-2025-financial-results-and-provides-a-corporate-update-302730804.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-15 17:00",
+"site": "prnewswire.com",
+"stem": "TuHURA",
+"title": "TuHURA Biosciences Reports First Quarter 2026 Financial Results and Provides a Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/tuhura-biosciences-reports-first-quarter-2026-financial-results-and-provides-a-corporate-update-302773858.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-14 07:45",
+"site": "prnewswire.com",
+"stem": "TuHURA",
+"title": "TuHURA Biosciences Reports Second Quarter 2026 Financial Results and Provides a Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/tuhura-biosciences-reports-second-quarter-2026-financial-results-and-provides-a-corporate-update-302851514.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-13 07:45",
+"site": "prnewswire.com",
+"stem": "TuHURA",
+"title": "TuHURA Biosciences Reports Third Quarter 2026 Financial Results and Provides a Corporate Update",
+"url": "https://www.prnewswire.com/news-releases/tuhura-biosciences-reports-third-quarter-2026-financial-results-and-provides-a-corporate-update-302938454.html"
+}
+],
+"tracked": true
+},
 "IBIO": {
 "backfilled": "2026-11-30",
 "name": "iBio",
@@ -26591,6 +27687,202 @@
 "stem": "IDEAYA",
 "title": "IDEAYA Biosciences Reports Financial Results for the Third Quarter 2026 and Provides a Business Update",
 "url": "https://www.prnewswire.com/news-releases/ideaya-biosciences-reports-financial-results-for-the-third-quarter-2026-and-provides-a-business-update-302926978.html"
+}
+],
+"tracked": true
+},
+"IFRX": {
+"backfilled": "2027-01-02",
+"name": "InflaRx",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Full Year 2023",
+"period_key": "2023FY",
+"published_et": "2024-03-21 07:00",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports Full Year 2023 Results and Announces INF904 Development Plans",
+"url": "https://www.globenewswire.com/news-release/2024/03/21/2850106/0/en/InflaRx-Reports-Full-Year-2023-Results-and-Announces-INF904-Development-Plans.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-08 07:30",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports First Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/05/08/2877724/0/en/InflaRx-Reports-First-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-01 07:30",
+"report_date": "2024-08-08",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "InflaRx to Report Second Quarter 2024 Results on August 8, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/08/01/2922669/0/en/InflaRx-to-Report-Second-Quarter-2024-Results-on-August-8-2024.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-08 07:30",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports Second Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/08/08/2926834/0/en/InflaRx-Reports-Second-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-08 07:30",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports Third Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/11/08/2977580/0/en/InflaRx-Reports-Third-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Full Year 2024",
+"period_key": "2024FY",
+"published_et": "2025-02-25 07:30",
+"report_date": "2025-03-20",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"timing": null,
+"timing_words": null,
+"title": "InflaRx to Report Full Year 2024 Results on March 20 and Announces Participation in March Investor Conferences",
+"url": "https://www.globenewswire.com/news-release/2025/02/25/3031911/0/en/InflaRx-to-Report-Full-Year-2024-Results-on-March-20-and-Announces-Participation-in-March-Investor-Conferences.html"
+},
+{
+"kind": "results",
+"period": "Full Year 2024",
+"period_key": "2024FY",
+"published_et": "2025-03-20 07:30",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports Full Year 2024 Results and Highlights Key Achievements and Expected Milestones",
+"url": "https://www.globenewswire.com/news-release/2025/03/20/3046134/0/en/InflaRx-Reports-Full-Year-2024-Results-and-Highlights-Key-Achievements-and-Expected-Milestones.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-04-30 07:30",
+"report_date": "2025-05-07",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "InflaRx to Report First Quarter 2025 Results on May 7, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/04/30/3071237/0/en/InflaRx-to-Report-First-Quarter-2025-Results-on-May-7-2025.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-07 07:30",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports First Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/05/07/3075994/0/en/InflaRx-Reports-First-Quarter-2025-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-07-31 07:30",
+"report_date": "2025-08-07",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "InflaRx to Report Second Quarter 2025 Results on August 7, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/07/31/3124889/0/en/InflaRx-to-Report-Second-Quarter-2025-Results-on-August-7-2025.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-07 07:30",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports Second Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/08/07/3129118/0/en/InflaRx-Reports-Second-Quarter-2025-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Full Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-12 07:30",
+"report_date": "2026-03-19",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "InflaRx to Report Full Year 2025 Results on March 19, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/03/12/3254509/0/en/InflaRx-to-Report-Full-Year-2025-Results-on-March-19-2026.html"
+},
+{
+"kind": "results",
+"period": "Full Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-19 07:30",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports Full Year 2025 Results and Highlights Key Achievements and Expected Milestones",
+"url": "https://www.globenewswire.com/news-release/2026/03/19/3258900/0/en/InflaRx-Reports-Full-Year-2025-Results-and-Highlights-Key-Achievements-and-Expected-Milestones.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-01 07:30",
+"report_date": "2026-05-07",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "InflaRx to Report First Quarter 2026 Results on May 7, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/05/01/3285846/0/en/InflaRx-to-Report-First-Quarter-2026-Results-on-May-7-2026.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-30 07:30",
+"report_date": "2026-08-06",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "InflaRx to Report Second Quarter 2026 Results on August 6, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/07/30/3335945/0/en/InflaRx-to-Report-Second-Quarter-2026-Results-on-August-6-2026.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-06 07:30",
+"site": "globenewswire.com",
+"stem": "InflaRx",
+"title": "InflaRx Reports Second Quarter 2026 Results and Highlights Key Achievements and Expected Milestones",
+"url": "https://www.globenewswire.com/news-release/2026/08/06/3340145/0/en/inflarx-reports-second-quarter-2026-results-and-highlights-key-achievements-and-expected-milestones.html"
 }
 ],
 "tracked": true
@@ -28350,6 +29642,128 @@
 ],
 "tracked": true
 },
+"INKT": {
+"backfilled": "2027-01-02",
+"name": "MiNK Therapeutics",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Fourth Quarter and Year-End 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-03-21 07:00",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Reports Fourth Quarter and Year-End 2023 Results",
+"url": "https://www.globenewswire.com/news-release/2024/03/21/2850078/0/en/MiNK-Reports-Fourth-Quarter-and-Year-End-2023-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-14 07:30",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Reports First Quarter 2024 Results",
+"url": "https://www.globenewswire.com/news-release/2024/05/14/2881276/0/en/MiNK-Reports-First-Quarter-2024-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-13 07:00",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Reports Second Quarter 2024 Results and Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/08/13/2929028/0/en/MiNK-Reports-Second-Quarter-2024-Results-and-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter & Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-18 07:30",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Therapeutics Reports Fourth Quarter & Full Year 2024 Results and Highlights Business Progress",
+"url": "https://www.globenewswire.com/news-release/2025/03/18/3044377/0/en/MiNK-Therapeutics-Reports-Fourth-Quarter-Full-Year-2024-Results-and-Highlights-Business-Progress.html"
+},
+{
+"kind": "results",
+"period": "Q1 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-15 07:30",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Therapeutics Reports Q1 2025 Results and Highlights Clinical & Strategic Progress",
+"url": "https://www.globenewswire.com/news-release/2025/05/15/3082042/0/en/MiNK-Therapeutics-Reports-Q1-2025-Results-and-Highlights-Clinical-Strategic-Progress.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-14 07:30",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Therapeutics Reports Clinical and Strategic Milestones and Second Quarter 2025 Results",
+"url": "https://www.globenewswire.com/news-release/2025/08/14/3133354/0/en/MiNK-Therapeutics-Reports-Clinical-and-Strategic-Milestones-and-Second-Quarter-2025-Results.html"
+},
+{
+"kind": "results",
+"period": "Q4 and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-31 07:30",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Therapeutics Reports Q4 and Full Year 2025 Results; Phase 2 Programs Advance with Impactful Non-Dilutive Momentum",
+"url": "https://www.globenewswire.com/news-release/2026/03/31/3265350/0/en/MiNK-Therapeutics-Reports-Q4-and-Full-Year-2025-Results-Phase-2-Programs-Advance-with-Impactful-Non-Dilutive-Momentum.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-08 16:30",
+"report_date": "2026-05-15",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"timing": "before_open",
+"timing_words": "before the market opens",
+"title": "MiNK Therapeutics to Report First Quarter 2026 Financial Results and Highlight Platform Progress Across iNKT Cell Therapy Programs",
+"url": "https://www.globenewswire.com/news-release/2026/05/08/3291353/0/en/MiNK-Therapeutics-to-Report-First-Quarter-2026-Financial-Results-and-Highlight-Platform-Progress-Across-iNKT-Cell-Therapy-Programs.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-15 07:30",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Therapeutics Reports First Quarter 2026 Financial Results and Advances iNKT Cell Therapy Platform Into Randomized Clinical Validation",
+"url": "https://www.globenewswire.com/news-release/2026/05/15/3295757/0/en/mink-therapeutics-reports-first-quarter-2026-financial-results-and-advances-inkt-cell-therapy-platform-into-randomized-clinical-validation.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-13 07:30",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Therapeutics Reports Second Quarter 2026 Financial Results and Reports Observations from Randomized Phase 2 Trial of agenT-797 in Acute Lung Injury",
+"url": "https://www.globenewswire.com/news-release/2026/08/13/3344397/0/en/mink-therapeutics-reports-second-quarter-2026-financial-results-and-reports-observations-from-randomized-phase-2-trial-of-agent-797-in-acute-lung-injury.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-11 07:30",
+"site": "globenewswire.com",
+"stem": "MiNK",
+"title": "MiNK Therapeutics Reports Third Quarter 2026 Results, First Pre-Commercial Product Revenue from agenT-797, Randomized ARDS Trial Advancing, and ARPA-H Selection for Deployable Cell Therapies",
+"url": "https://www.globenewswire.com/news-release/2026/11/11/3400610/0/en/mink-therapeutics-reports-third-quarter-2026-results-first-pre-commercial-product-revenue-from-agent-797-randomized-ards-trial-advancing-and-arpa-h-selection-for-deployable-cell-th.html"
+}
+],
+"tracked": true
+},
 "INO": {
 "backfilled": "2026-11-30",
 "name": "Inovio Pharmaceuticals",
@@ -29779,7 +31193,7 @@
 },
 "IPSEY": {
 "backfilled": "2026-11-30",
-"name": "Ipsen S.A.",
+"name": "Ipsen",
 "read": "2027-01-02",
 "releases": [],
 "tracked": true
@@ -35566,6 +36980,148 @@
 ],
 "tracked": true
 },
+"MDWD": {
+"backfilled": "2027-01-02",
+"name": "MediWound",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-03-21 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Fourth Quarter and Full Year 2023 Financial Results and Provides Company Update",
+"url": "https://www.globenewswire.com/news-release/2024/03/21/2850096/30505/en/MediWound-Reports-Fourth-Quarter-and-Full-Year-2023-Financial-Results-and-Provides-Company-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-29 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports First Quarter 2024 Financial Results and Provides Company Update",
+"url": "https://www.globenewswire.com/news-release/2024/05/29/2889689/30505/en/MediWound-Reports-First-Quarter-2024-Financial-Results-and-Provides-Company-Update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-14 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Second Quarter 2024 Financial Results and Provides Company Update",
+"url": "https://www.globenewswire.com/news-release/2024/08/14/2929920/30505/en/MediWound-Reports-Second-Quarter-2024-Financial-Results-and-Provides-Company-Update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-26 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Third Quarter 2024 Financial Results and Provides Company Update",
+"url": "https://www.globenewswire.com/news-release/2024/11/26/2987341/30505/en/MediWound-Reports-Third-Quarter-2024-Financial-Results-and-Provides-Company-Update.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-03 08:00",
+"report_date": "2025-03-19",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"timing": null,
+"timing_words": null,
+"title": "MediWound to Report Fourth Quarter and Full Year 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/03/03/3035582/30505/en/MediWound-to-Report-Fourth-Quarter-and-Full-Year-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-19 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Fourth Quarter and Full Year 2024 Financial Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2025/03/19/3045240/30505/en/MediWound-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-21 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports First Quarter 2025 Financial Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2025/05/21/3085601/30505/en/MediWound-Reports-First-Quarter-2025-Financial-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-14 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Second Quarter 2025 Financial Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2025/08/14/3133294/30505/en/MediWound-Reports-Second-Quarter-2025-Financial-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-20 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Third Quarter 2025 Financial Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2025/11/20/3191754/30505/en/MediWound-Reports-Third-Quarter-2025-Financial-Results-and-Provides-Corporate-Update.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-05 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Fourth Quarter and Full Year 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/03/05/3250013/30505/en/MediWound-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-27 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports First Quarter 2026 Financial Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2026/05/27/3301772/30505/en/mediwound-reports-first-quarter-2026-financial-results-and-provides-corporate-update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-13 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Second Quarter 2026 Financial Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2026/08/13/3344369/30505/en/mediwound-reports-second-quarter-2026-financial-results-and-provides-corporate-update.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-12 07:00",
+"site": "globenewswire.com",
+"stem": "MediWound",
+"title": "MediWound Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
+"url": "https://www.globenewswire.com/news-release/2026/11/12/3401377/30505/en/mediwound-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"
+}
+],
+"tracked": true
+},
 "MESO": {
 "backfilled": "2026-11-30",
 "name": "Mesoblast",
@@ -35877,6 +37433,104 @@
 "stem": "MeiraGTx",
 "title": "MeiraGTx Reports Third Quarter 2026 Financial and Operational Results",
 "url": "https://www.globenewswire.com/news-release/2026/11/12/3401528/0/en/meiragtx-reports-third-quarter-2026-financial-and-operational-results.html"
+}
+],
+"tracked": true
+},
+"MGX": {
+"backfilled": "2027-01-02",
+"name": "Metagenomi Therapeutics",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Full Year 2023",
+"period_key": "2023FY",
+"published_et": "2024-03-27 09:16",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Reports Business Updates and Full Year 2023 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/03/27/2853262/0/en/Metagenomi-Reports-Business-Updates-and-Full-Year-2023-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-14 08:05",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Reports Business Updates and Second Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/08/14/2930041/0/en/Metagenomi-Reports-Business-Updates-and-Second-Quarter-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Full Year 2024",
+"period_key": "2024FY",
+"published_et": "2025-03-17 16:05",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Reports Business Updates and Full Year 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/03/17/3044076/0/en/Metagenomi-Reports-Business-Updates-and-Full-Year-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-13 16:30",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Reports Business Updates and First Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/05/13/3080690/0/en/Metagenomi-Reports-Business-Updates-and-First-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-12 16:05",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Reports Business Updates and Second Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/08/12/3132125/0/en/Metagenomi-Reports-Business-Updates-and-Second-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-11 16:02",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Reports Third Quarter 2025 Financial Results and Announces Strategic Pipeline Prioritization and Leadership Updates",
+"url": "https://www.globenewswire.com/news-release/2025/11/11/3185760/0/en/Metagenomi-Reports-Third-Quarter-2025-Financial-Results-and-Announces-Strategic-Pipeline-Prioritization-and-Leadership-Updates.html"
+},
+{
+"kind": "results",
+"period": "Full Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-05 16:05",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Therapeutics Reports Business Updates and Full Year 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/03/05/3250666/0/en/Metagenomi-Therapeutics-Reports-Business-Updates-and-Full-Year-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-11 16:05",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Therapeutics Reports Business Updates and First Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/05/11/3292307/0/en/Metagenomi-Therapeutics-Reports-Business-Updates-and-First-Quarter-2026-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-10 16:05",
+"site": "globenewswire.com",
+"stem": "Metagenomi",
+"title": "Metagenomi Therapeutics Announces FDA Clearance of Investigational New Drug Application for MGX-001 and Reports Third Quarter 2026 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/11/10/3400201/0/en/metagenomi-therapeutics-announces-fda-clearance-of-investigational-new-drug-application-for-mgx-001-and-reports-third-quarter-2026-financial-results.html"
 }
 ],
 "tracked": true
@@ -37191,6 +38845,13 @@
 "releases": [],
 "tracked": true
 },
+"MTRI": {
+"backfilled": "2027-01-02",
+"name": "Mentari Therapeutics",
+"read": "2027-01-02",
+"releases": [],
+"tracked": true
+},
 "MTVA": {
 "backfilled": "2026-11-30",
 "name": "MetaVia",
@@ -38162,6 +39823,124 @@
 "stem": "Nektar",
 "title": "Nektar Therapeutics Announces Third Quarter 2026 Financial Results",
 "url": "https://www.prnewswire.com/news-releases/nektar-therapeutics-announces-third-quarter-2026-financial-results-302938396.html"
+}
+],
+"tracked": true
+},
+"NKTX": {
+"backfilled": "2027-01-02",
+"name": "Nkarta",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-03-21 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports Fourth Quarter and Full Year 2023 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2024/03/21/2850602/0/en/Nkarta-Reports-Fourth-Quarter-and-Full-Year-2023-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-09 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports First Quarter 2024 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2024/05/09/2879118/0/en/Nkarta-Reports-First-Quarter-2024-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-13 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports Second Quarter 2024 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2024/08/13/2929610/0/en/Nkarta-Reports-Second-Quarter-2024-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-07 16:02",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports Third Quarter 2024 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2024/11/07/2977104/0/en/Nkarta-Reports-Third-Quarter-2024-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-26 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports Fourth Quarter and Full Year 2024 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2025/03/26/3050104/0/en/Nkarta-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-14 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports First Quarter 2025 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2025/05/14/3081559/0/en/Nkarta-Reports-First-Quarter-2025-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-12 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports Second Quarter 2025 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2025/08/12/3132094/0/en/Nkarta-Reports-Second-Quarter-2025-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-10 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports Third Quarter 2025 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2025/11/10/3185023/0/en/Nkarta-Reports-Third-Quarter-2025-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-25 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports Fourth Quarter and Full Year 2025 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2026/03/25/3262553/0/en/Nkarta-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-and-Corporate-Highlights.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-12 16:01",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports First Quarter 2026 Financial Results and Corporate Highlights",
+"url": "https://www.globenewswire.com/news-release/2026/05/12/3293350/0/en/nkarta-reports-first-quarter-2026-financial-results-and-corporate-highlights.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-05 16:34",
+"site": "globenewswire.com",
+"stem": "Nkarta",
+"title": "Nkarta Reports Third Quarter 2026 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2026/11/05/3397171/0/en/nkarta-reports-third-quarter-2026-financial-results-and-provides-business-update.html"
 }
 ],
 "tracked": true
@@ -40689,6 +42468,219 @@
 "OPHLY": {
 "backfilled": "2026-12-28",
 "name": "Ono Pharmaceutical",
+"read": "2027-01-02",
+"releases": [],
+"tracked": true
+},
+"OPK": {
+"backfilled": "2027-01-02",
+"name": "OPKO Health",
+"read": "2027-01-02",
+"releases": [
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter 2023",
+"period_key": "2023Q4",
+"published_et": "2024-02-22 16:05",
+"report_date": "2024-02-27",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"timing": "after_close",
+"timing_words": "after the close",
+"title": "OPKO Health to Report Fourth Quarter 2023 Financial Results on February 27, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/02/22/2834071/0/en/OPKO-Health-to-Report-Fourth-Quarter-2023-Financial-Results-on-February-27-2024.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter 2023",
+"period_key": "2023Q4",
+"published_et": "2024-02-27 16:05",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports Fourth Quarter 2023 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/02/27/2836449/0/en/OPKO-Health-Reports-Fourth-Quarter-2023-Business-Highlights-and-Financial-Results.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-03 08:00",
+"report_date": "2024-05-07",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"timing": "after_close",
+"timing_words": "after the close",
+"title": "OPKO Health to Report First Quarter 2024 Financial Results on May 7, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/05/03/2875075/0/en/OPKO-Health-to-Report-First-Quarter-2024-Financial-Results-on-May-7-2024.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-07 16:05",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports First Quarter 2024 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/05/07/2877206/0/en/OPKO-Health-Reports-First-Quarter-2024-Business-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-07 16:06",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports Second Quarter 2024 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/08/07/2926381/0/en/OPKO-Health-Reports-Second-Quarter-2024-Business-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter 2024",
+"period_key": "2024Q4",
+"published_et": "2025-02-27 16:10",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports Fourth Quarter 2024 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/02/27/3034340/0/en/OPKO-Health-Reports-Fourth-Quarter-2024-Business-Highlights-and-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-07-31 16:05",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports Second Quarter 2025 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/07/31/3125391/0/en/OPKO-Health-Reports-Second-Quarter-2025-Business-Highlights-and-Financial-Results.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-10-22 16:05",
+"report_date": "2025-10-29",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"timing": "after_close",
+"timing_words": "after the close",
+"title": "OPKO Health to Report Third Quarter 2025 Financial Results on October 29",
+"url": "https://www.globenewswire.com/news-release/2025/10/22/3171473/0/en/OPKO-Health-to-Report-Third-Quarter-2025-Financial-Results-on-October-29.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-10-29 16:05",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports Third Quarter 2025 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/10/29/3176838/0/en/OPKO-Health-Reports-Third-Quarter-2025-Business-Highlights-and-Financial-Results.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter 2025",
+"period_key": "2025Q4",
+"published_et": "2026-02-12 08:00",
+"report_date": "2026-02-26",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"timing": "after_close",
+"timing_words": "after the close",
+"title": "OPKO Health to Report Fourth Quarter 2025 Financial Results on February 26",
+"url": "https://www.globenewswire.com/news-release/2026/02/12/3237122/0/en/OPKO-Health-to-Report-Fourth-Quarter-2025-Financial-Results-on-February-26.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter 2025",
+"period_key": "2025Q4",
+"published_et": "2026-02-26 16:05",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports Fourth Quarter 2025 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/02/26/3246072/0/en/OPKO-Health-Reports-Fourth-Quarter-2025-Business-Highlights-and-Financial-Results.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-21 16:05",
+"report_date": "2026-04-28",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"timing": "after_close",
+"timing_words": "after the close",
+"title": "OPKO Health to Report First Quarter 2026 Financial Results on April 28, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/04/21/3278413/0/en/OPKO-Health-to-Report-First-Quarter-2026-Financial-Results-on-April-28-2026.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-28 16:05",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports First Quarter 2026 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/04/28/3283165/0/en/OPKO-Health-Reports-First-Quarter-2026-Business-Highlights-and-Financial-Results.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-23 12:30",
+"report_date": "2026-07-27",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"timing": null,
+"timing_words": null,
+"title": "OPKO Health to Report Second Quarter 2026 Financial Results on July 27, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/07/23/3332451/0/en/OPKO-Health-to-Report-Second-Quarter-2026-Financial-Results-on-July-27-2026.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-27 16:05",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports Second Quarter 2026 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/07/27/3333870/0/en/OPKO-Health-Reports-Second-Quarter-2026-Business-Highlights-and-Financial-Results.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-10-28 08:52",
+"report_date": "2026-11-04",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"timing": null,
+"timing_words": null,
+"title": "OPKO Health to Report Third Quarter 2026 Financial Results on November 4, 2026",
+"url": "https://www.globenewswire.com/news-release/2026/10/28/3390208/0/en/opko-health-to-report-third-quarter-2026-financial-results-on-november-4-2026.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-04 16:23",
+"site": "globenewswire.com",
+"stem": "OPKO Health",
+"title": "OPKO Health Reports Third Quarter 2026 Business Highlights and Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/11/04/3395883/0/en/opko-health-reports-third-quarter-2026-business-highlights-and-financial-results.html"
+}
+],
+"tracked": true
+},
+"OPTH": {
+"backfilled": "2027-01-02",
+"name": "Optimi Health",
 "read": "2027-01-02",
 "releases": [],
 "tracked": true
@@ -47132,6 +49124,44 @@
 "releases": [],
 "tracked": true
 },
+"RNA": {
+"backfilled": "2027-01-02",
+"name": "Atrium Therapeutics",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-14 16:40",
+"site": "prnewswire.com",
+"stem": "Atrium",
+"title": "Atrium Therapeutics Reports First Quarter 2026 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/atrium-therapeutics-reports-first-quarter-2026-financial-results-302772898.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-13 16:44",
+"site": "prnewswire.com",
+"stem": "Atrium",
+"title": "Atrium Therapeutics Reports Second Quarter 2026 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/atrium-therapeutics-reports-second-quarter-2026-financial-results-302851394.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-12 16:10",
+"site": "prnewswire.com",
+"stem": "Atrium",
+"title": "Atrium Therapeutics Reports Third Quarter 2026 Financial Results",
+"url": "https://www.prnewswire.com/news-releases/atrium-therapeutics-reports-third-quarter-2026-financial-results-302938127.html"
+}
+],
+"tracked": true
+},
 "RNAC": {
 "backfilled": "2026-11-30",
 "name": "Cartesian Therapeutics",
@@ -48868,6 +50898,216 @@
 "releases": [],
 "tracked": true
 },
+"SCNX": {
+"backfilled": "2027-01-02",
+"name": "Scienture Holdings",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Q3 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-13 08:05",
+"site": "globenewswire.com",
+"stem": "Scienture",
+"title": "SCIENTURE Reports Q3 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/11/13/3187305/0/en/SCIENTURE-Reports-Q3-2025-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-18 08:38",
+"site": "globenewswire.com",
+"stem": "Scienture",
+"title": "SCIENTURE Reports First Quarter 2026 Financial Results and Business Update Highlighted by Significant Revenue Growth and Gross Margin Expansion",
+"url": "https://www.globenewswire.com/news-release/2026/05/18/3296641/0/en/SCIENTURE-Reports-First-Quarter-2026-Financial-Results-and-Business-Update-Highlighted-by-Significant-Revenue-Growth-and-Gross-Margin-Expansion.html"
+},
+{
+"kind": "results",
+"period": "Q2 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-14 08:08",
+"site": "globenewswire.com",
+"stem": "Scienture",
+"title": "SCIENTURE Reports Q2 2026 Results with Approximately 510% Sequential Revenue Growth from Q1 2026 and Significant Improvement in Operating Performance",
+"url": "https://www.globenewswire.com/news-release/2026/08/14/3345299/0/en/scienture-reports-q2-2026-results-with-approximately-510-sequential-revenue-growth-from-q1-2026-and-significant-improvement-in-operating-performance.html"
+},
+{
+"kind": "results",
+"period": "Q3 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-16 08:30",
+"site": "globenewswire.com",
+"stem": "Scienture",
+"title": "SCIENTURE Reports Q3 2026 Results with Approximately 265% Sequential Revenue Growth Driven by the Commercial Launch of REZENOPY™",
+"url": "https://www.globenewswire.com/news-release/2026/11/16/3403535/0/en/scienture-reports-q3-2026-results-with-approximately-265-sequential-revenue-growth-driven-by-the-commercial-launch-of-rezenopy.html"
+}
+],
+"tracked": true
+},
+"SCPH": {
+"backfilled": "2027-01-02",
+"name": "scPharmaceuticals",
+"read": "2027-01-02",
+"releases": [
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Fourth Quarter and Full-Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-03-06 16:01",
+"report_date": "2024-03-13",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"timing": null,
+"timing_words": null,
+"title": "scPharmaceuticals to Announce Fourth Quarter and Full-Year 2023 Financial Results on Wednesday, March 13, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/03/06/2841762/0/en/scPharmaceuticals-to-Announce-Fourth-Quarter-and-Full-Year-2023-Financial-Results-on-Wednesday-March-13-2024.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full-Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-03-13 16:01",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"title": "scPharmaceuticals Inc. Reports Fourth Quarter and Full-Year 2023 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/03/13/2845823/0/en/scPharmaceuticals-Inc-Reports-Fourth-Quarter-and-Full-Year-2023-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-07 16:05",
+"report_date": "2024-05-14",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"timing": null,
+"timing_words": null,
+"title": "scPharmaceuticals to Announce First Quarter 2024 Financial Results on Tuesday, May 14, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/05/07/2877193/0/en/scPharmaceuticals-to-Announce-First-Quarter-2024-Financial-Results-on-Tuesday-May-14-2024.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-14 16:01",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"title": "scPharmaceuticals Inc. Reports First Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/05/14/2881834/0/en/scPharmaceuticals-Inc-Reports-First-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-14 16:01",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"title": "scPharmaceuticals Inc. Reports Second Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/08/14/2930434/0/en/scPharmaceuticals-Inc-Reports-Second-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-06 16:01",
+"report_date": "2024-11-13",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"timing": null,
+"timing_words": null,
+"title": "scPharmaceuticals to Announce Third Quarter 2024 Financial Results on Wednesday, November 13, 2024",
+"url": "https://www.globenewswire.com/news-release/2024/11/06/2976010/0/en/scPharmaceuticals-to-Announce-Third-Quarter-2024-Financial-Results-on-Wednesday-November-13-2024.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-13 16:01",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"title": "scPharmaceuticals Inc. Reports Third Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2024/11/13/2980630/0/en/scPharmaceuticals-Inc-Reports-Third-Quarter-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-12 16:01",
+"report_date": "2025-03-19",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"timing": null,
+"timing_words": null,
+"title": "scPharmaceuticals to Announce Fourth Quarter and Full Year 2024 Financial Results on Wednesday, March 19, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/03/12/3041729/0/en/scPharmaceuticals-to-Announce-Fourth-Quarter-and-Full-Year-2024-Financial-Results-on-Wednesday-March-19-2025.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-19 16:01",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"title": "scPharmaceuticals Inc. Reports Fourth Quarter and Full Year 2024 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/03/19/3045790/0/en/scPharmaceuticals-Inc-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": "4:30 p.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-07 16:01",
+"report_date": "2025-05-14",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"timing": "after_close",
+"timing_words": "After the Market Close",
+"title": "scPharmaceuticals to Announce First Quarter 2025 Financial Results After the Market Close on May 14, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/05/07/3076538/0/en/scPharmaceuticals-to-Announce-First-Quarter-2025-Financial-Results-After-the-Market-Close-on-May-14-2025.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-14 16:01",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"title": "scPharmaceuticals Inc. Reports First Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/05/14/3081566/0/en/scPharmaceuticals-Inc-Reports-First-Quarter-2025-Financial-Results-and-Provides-Business-Update.html"
+},
+{
+"call_time": null,
+"kind": "schedule",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-07-31 16:01",
+"report_date": "2025-08-07",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"timing": "after_close",
+"timing_words": "After the Market Close",
+"title": "scPharmaceuticals to Announce Second Quarter 2025 Financial Results After the Market Close on August 7, 2025",
+"url": "https://www.globenewswire.com/news-release/2025/07/31/3125361/0/en/scPharmaceuticals-to-Announce-Second-Quarter-2025-Financial-Results-After-the-Market-Close-on-August-7-2025.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-07 16:01",
+"site": "globenewswire.com",
+"stem": "scPharmaceuticals",
+"title": "scPharmaceuticals Inc. Reports Second Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.globenewswire.com/news-release/2025/08/07/3129629/0/en/scPharmaceuticals-Inc-Reports-Second-Quarter-2025-Financial-Results-and-Provides-Business-Update.html"
+}
+],
+"tracked": true
+},
 "SCTX": {
 "backfilled": "2026-11-30",
 "name": "Scribe Therapeutics",
@@ -50291,6 +52531,13 @@
 "url": "https://www.globenewswire.com/news-release/2026/11/12/3402212/0/en/sellas-life-sciences-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"
 }
 ],
+"tracked": true
+},
+"SLTE": {
+"backfilled": "2027-01-02",
+"name": "Slate Medicines",
+"read": "2027-01-02",
+"releases": [],
 "tracked": true
 },
 "SLXN": {
@@ -53785,6 +56032,297 @@
 ],
 "tracked": true
 },
+"TFX": {
+"backfilled": "2027-01-02",
+"name": "Teleflex",
+"read": "2027-01-02",
+"releases": [
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter 2023",
+"period_key": "2023Q4",
+"published_et": "2024-02-08 06:30",
+"report_date": "2024-02-22",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Fourth Quarter 2023 Earnings Conference Call Information",
+"url": "https://www.globenewswire.com/news-release/2024/02/08/2825839/0/en/Teleflex-Announces-Fourth-Quarter-2023-Earnings-Conference-Call-Information.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-02-22 06:30",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports Fourth Quarter and Full Year 2023 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/02/22/2833482/0/en/Teleflex-Reports-Fourth-Quarter-and-Full-Year-2023-Financial-Results.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-04-18 06:30",
+"report_date": "2024-05-02",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces First Quarter 2024 Earnings Conference Call Information",
+"url": "https://www.globenewswire.com/news-release/2024/04/18/2865214/0/en/Teleflex-Announces-First-Quarter-2024-Earnings-Conference-Call-Information.html"
+},
+{
+"kind": "results",
+"period": "first quarter ended March 31, 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-02 06:30",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports First Quarter Financial Results and Full Year 2024 Outlook",
+"url": "https://www.globenewswire.com/news-release/2024/05/02/2873979/0/en/Teleflex-Reports-First-Quarter-Financial-Results-and-Full-Year-2024-Outlook.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-07-18 06:30",
+"report_date": "2024-08-01",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Second Quarter 2024 Earnings Conference Call Information",
+"url": "https://www.globenewswire.com/news-release/2024/07/18/2915127/0/en/Teleflex-Announces-Second-Quarter-2024-Earnings-Conference-Call-Information.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2024/07/18/2915127/0/en/Teleflex-Announces-Second-Quarter-2024-Earnings-Conference-Call-Information.html",
+"kind": "results",
+"period": "Second Quarter",
+"period_key": "2024Q2",
+"published_et": "2024-08-01 06:30",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports Second Quarter Financial Results and Full Year 2024 Outlook",
+"url": "https://www.globenewswire.com/news-release/2024/08/01/2922577/0/en/Teleflex-Reports-Second-Quarter-Financial-Results-and-Full-Year-2024-Outlook.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-10-17 06:30",
+"report_date": "2024-10-31",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Third Quarter 2024 Earnings Conference Call Information",
+"url": "https://www.globenewswire.com/news-release/2024/10/17/2964710/0/en/Teleflex-Announces-Third-Quarter-2024-Earnings-Conference-Call-Information.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2024/10/17/2964710/0/en/Teleflex-Announces-Third-Quarter-2024-Earnings-Conference-Call-Information.html",
+"kind": "results",
+"period": "Third Quarter",
+"period_key": "2024Q3",
+"published_et": "2024-10-31 06:30",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports Third Quarter Financial Results and Full Year 2024 Outlook",
+"url": "https://www.globenewswire.com/news-release/2024/10/31/2972420/0/en/Teleflex-Reports-Third-Quarter-Financial-Results-and-Full-Year-2024-Outlook.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter 2024",
+"period_key": "2024Q4",
+"published_et": "2025-02-13 06:30",
+"report_date": "2025-02-27",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Fourth Quarter 2024 Earnings Conference Call Information",
+"url": "https://www.globenewswire.com/news-release/2025/02/13/3025723/0/en/Teleflex-Announces-Fourth-Quarter-2024-Earnings-Conference-Call-Information.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-02-27 06:39",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports Fourth Quarter and Full Year 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/02/27/3033658/0/en/Teleflex-Reports-Fourth-Quarter-and-Full-Year-2024-Financial-Results.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-04-17 06:30",
+"report_date": "2025-05-01",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces First Quarter 2025 Earnings Conference Call Information",
+"url": "https://www.globenewswire.com/news-release/2025/04/17/3063212/0/en/Teleflex-Announces-First-Quarter-2025-Earnings-Conference-Call-Information.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2025/04/17/3063212/0/en/Teleflex-Announces-First-Quarter-2025-Earnings-Conference-Call-Information.html",
+"kind": "results",
+"period": "First Quarter",
+"period_key": "2025Q1",
+"published_et": "2025-05-01 06:30",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports First Quarter Financial Results and Full Year 2025 Outlook",
+"url": "https://www.globenewswire.com/news-release/2025/05/01/3072188/0/en/Teleflex-Reports-First-Quarter-Financial-Results-and-Full-Year-2025-Outlook.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-07-17 06:30",
+"report_date": "2025-07-31",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Second Quarter 2025 Earnings Conference Call Information",
+"url": "https://www.globenewswire.com/news-release/2025/07/17/3117069/0/en/Teleflex-Announces-Second-Quarter-2025-Earnings-Conference-Call-Information.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2025/07/17/3117069/0/en/Teleflex-Announces-Second-Quarter-2025-Earnings-Conference-Call-Information.html",
+"kind": "results",
+"period": "Second Quarter",
+"period_key": "2025Q2",
+"published_et": "2025-07-31 06:30",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports Second Quarter Financial Results and Full Year 2025 Outlook",
+"url": "https://www.globenewswire.com/news-release/2025/07/31/3124798/0/en/Teleflex-Reports-Second-Quarter-Financial-Results-and-Full-Year-2025-Outlook.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-10-16 16:30",
+"report_date": "2025-11-06",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Third Quarter 2025 Earnings Conference Call Information and Vascular Intervention Investor Virtual Meeting Details",
+"url": "https://www.globenewswire.com/news-release/2025/10/16/3168357/0/en/Teleflex-Announces-Third-Quarter-2025-Earnings-Conference-Call-Information-and-Vascular-Intervention-Investor-Virtual-Meeting-Details.html"
+},
+{
+"day_of": "https://www.globenewswire.com/news-release/2025/10/16/3168357/0/en/Teleflex-Announces-Third-Quarter-2025-Earnings-Conference-Call-Information-and-Vascular-Intervention-Investor-Virtual-Meeting-Details.html",
+"kind": "results",
+"period": "Third Quarter",
+"period_key": "2025Q3",
+"published_et": "2025-11-06 06:30",
+"site": "globenewswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports Third Quarter Financial Results and Full Year 2025 Outlook",
+"url": "https://www.globenewswire.com/news-release/2025/11/06/3182323/0/en/Teleflex-Reports-Third-Quarter-Financial-Results-and-Full-Year-2025-Outlook.html"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Fourth Quarter 2025",
+"period_key": "2025Q4",
+"published_et": "2026-02-17 06:30",
+"report_date": "2026-02-26",
+"site": "businesswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Fourth Quarter 2025 Earnings Conference Call Information",
+"url": "https://www.businesswire.com/news/home/20260217330830/en/Teleflex-Announces-Fourth-Quarter-2025-Earnings-Conference-Call-Information/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-04-23 06:30",
+"report_date": "2026-05-07",
+"site": "businesswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces First Quarter 2026 Earnings Conference Call Information",
+"url": "https://www.businesswire.com/news/home/20260423610617/en/Teleflex-Announces-First-Quarter-2026-Earnings-Conference-Call-Information/"
+},
+{
+"kind": "results",
+"period": "first quarter ended March 31, 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-07 06:30",
+"site": "businesswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports First Quarter Financial Results and Full Year 2026 Outlook",
+"url": "https://www.businesswire.com/news/home/20260507377859/en/Teleflex-Reports-First-Quarter-Financial-Results-and-Full-Year-2026-Outlook/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-07-23 06:30",
+"report_date": "2026-08-06",
+"site": "businesswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Second Quarter 2026 Earnings Conference Call Information",
+"url": "https://www.businesswire.com/news/home/20260723260321/en/Teleflex-Announces-Second-Quarter-2026-Earnings-Conference-Call-Information/"
+},
+{
+"kind": "results",
+"period": "second quarter ended June 30, 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-06 06:30",
+"site": "businesswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports Second Quarter Financial Results and Full Year 2026 Outlook",
+"url": "https://www.businesswire.com/news/home/20260806711483/en/Teleflex-Reports-Second-Quarter-Financial-Results-and-Full-Year-2026-Outlook/"
+},
+{
+"call_time": "8:00 a.m. ET",
+"kind": "schedule",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-10-22 06:30",
+"report_date": "2026-11-05",
+"site": "businesswire.com",
+"stem": "Teleflex",
+"timing": null,
+"timing_words": null,
+"title": "Teleflex Announces Third Quarter 2026 Earnings Conference Call Information",
+"url": "https://www.businesswire.com/news/home/20261022263676/en/Teleflex-Announces-Third-Quarter-2026-Earnings-Conference-Call-Information/"
+},
+{
+"kind": "results",
+"period": "third quarter ended September 30, 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-05 06:30",
+"site": "businesswire.com",
+"stem": "Teleflex",
+"title": "Teleflex Reports Third Quarter Financial Results and Full Year 2026 Outlook",
+"url": "https://www.businesswire.com/news/home/20261105860613/en/Teleflex-Reports-Third-Quarter-Financial-Results-and-Full-Year-2026-Outlook/"
+}
+],
+"tracked": true
+},
 "TGTX": {
 "backfilled": "2026-12-15",
 "name": "TG Therapeutics",
@@ -54903,6 +57441,13 @@
 "url": "https://www.globenewswire.com/news-release/2026/11/05/3396221/0/en/entrada-therapeutics-reports-third-quarter-2026-financial-results.html"
 }
 ],
+"tracked": true
+},
+"TRLN": {
+"backfilled": "2027-01-02",
+"name": "Treeline Biosciences",
+"read": "2027-01-02",
+"releases": [],
 "tracked": true
 },
 "TRVI": {
@@ -59523,6 +62068,124 @@
 ],
 "tracked": true
 },
+"XBIO": {
+"backfilled": "2027-01-02",
+"name": "Xenetic Biosciences",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Full Year 2023",
+"period_key": "2023FY",
+"published_et": "2024-03-22 08:00",
+"site": "accesswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports Full Year 2023 Financial Results",
+"url": "https://www.accesswire.com/viewarticle.aspx?id=845581&lang=en"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-10 08:30",
+"site": "accesswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports First Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.accesswire.com/viewarticle.aspx?id=861762&lang=en"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-14 08:00",
+"site": "accesswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports Second Quarter 2024 Financial Results and Provides Business Update",
+"url": "https://www.accesswire.com/viewarticle.aspx?id=900563&lang=en"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-13 08:30",
+"site": "accesswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports Third Quarter 2024 Financial Results",
+"url": "https://www.accesswire.com/942005/xenetic-biosciences-inc-reports-third-quarter-2024-financial-results"
+},
+{
+"kind": "results",
+"period": "Full Year 2024",
+"period_key": "2024FY",
+"published_et": "2025-03-19 08:05",
+"site": "accessnewswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports Full Year 2024 Financial Results",
+"url": "https://www.accessnewswire.com/newsroom/en/biotechnology/xenetic-biosciences-inc-reports-full-year-2024-financial-results-1001942"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-14 08:05",
+"site": "accessnewswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports First Quarter 2025 Financial Results and Provides Business Update",
+"url": "https://www.accessnewswire.com/newsroom/en/biotechnology/xenetic-biosciences-inc.-reports-first-quarter-2025-financial-results-and-provides-bu-1027259"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-13 08:00",
+"site": "accessnewswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports Second Quarter 2025 Financial Results",
+"url": "https://www.accessnewswire.com/newsroom/en/biotechnology/xenetic-biosciences-inc.-reports-second-quarter-2025-financial-results-1060071"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-13 08:45",
+"site": "accessnewswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports Third Quarter 2025 Financial Results",
+"url": "https://www.accessnewswire.com/newsroom/en/biotechnology/xenetic-biosciences-inc.-reports-third-quarter-2025-financial-results-1101771"
+},
+{
+"kind": "results",
+"period": "Full Year 2025",
+"period_key": "2025FY",
+"published_et": "2026-03-13 08:00",
+"site": "accessnewswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences, Inc. Reports Full Year 2025 Financial Results",
+"url": "https://www.accessnewswire.com/newsroom/en/biotechnology/xenetic-biosciences-inc.-reports-full-year-2025-financial-results-1147317"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-13 08:05",
+"site": "accessnewswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences Reports First Quarter 2026 Financial Results and Highlights Continued Advancement of DNase Oncology Platform",
+"url": "https://www.accessnewswire.com/newsroom/en/biotechnology/xenetic-biosciences-reports-first-quarter-2026-financial-results-and-highlights-conti-1166337"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-07 08:35",
+"site": "accessnewswire.com",
+"stem": "Xenetic",
+"title": "Xenetic Biosciences Reports Second Quarter 2026 Financial Results and Highlights Strengthened Scientific Foundation Supporting Continued Advancement of Proprietary DNase Platform",
+"url": "https://www.accessnewswire.com/newsroom/en/biotechnology/xenetic-biosciences-reports-second-quarter-2026-financial-results-and-highlights-stre-1203745"
+}
+],
+"tracked": true
+},
 "XENE": {
 "backfilled": "2026-11-30",
 "name": "Xenon Pharmaceuticals",
@@ -60200,6 +62863,134 @@
 "stem": "X4",
 "title": "X4 Pharmaceuticals Reports Third Quarter 2026 Financial Results and Provides Corporate Update",
 "url": "https://www.globenewswire.com/news-release/2026/11/04/3395871/0/en/x4-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-update.html"
+}
+],
+"tracked": true
+},
+"XLO": {
+"backfilled": "2027-01-02",
+"name": "Xilio Therapeutics",
+"read": "2027-01-02",
+"releases": [
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2023",
+"period_key": "2023Q4+FY",
+"published_et": "2024-04-01 16:05",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and Fourth Quarter and Full Year 2023 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/04/01/2855434/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-Fourth-Quarter-and-Full-Year-2023-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2024",
+"period_key": "2024Q1",
+"published_et": "2024-05-14 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and First Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/05/14/2881257/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-First-Quarter-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2024",
+"period_key": "2024Q2",
+"published_et": "2024-08-08 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and Second Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/08/08/2926824/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-Second-Quarter-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2024",
+"period_key": "2024Q3",
+"published_et": "2024-11-07 09:05",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and Third Quarter 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2024/11/07/2976767/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-Third-Quarter-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2024",
+"period_key": "2024Q4+FY",
+"published_et": "2025-03-11 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and Fourth Quarter and Full Year 2024 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/03/11/3040456/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-Fourth-Quarter-and-Full-Year-2024-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2025",
+"period_key": "2025Q1",
+"published_et": "2025-05-08 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and First Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/05/08/3077130/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-First-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2025",
+"period_key": "2025Q2",
+"published_et": "2025-08-14 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and Second Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/08/14/3133362/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-Second-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2025",
+"period_key": "2025Q3",
+"published_et": "2025-11-13 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and Third Quarter 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2025/11/13/3187190/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-Third-Quarter-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "Fourth Quarter and Full Year 2025",
+"period_key": "2025Q4+FY",
+"published_et": "2026-03-23 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Announces Pipeline and Business Updates and Fourth Quarter and Full Year 2025 Financial Results",
+"url": "https://www.globenewswire.com/news-release/2026/03/23/3260273/0/en/Xilio-Therapeutics-Announces-Pipeline-and-Business-Updates-and-Fourth-Quarter-and-Full-Year-2025-Financial-Results.html"
+},
+{
+"kind": "results",
+"period": "First Quarter 2026",
+"period_key": "2026Q1",
+"published_et": "2026-05-12 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Reports First Quarter 2026 Financial Results and Provides Pipeline and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2026/05/12/3292720/0/en/Xilio-Therapeutics-Reports-First-Quarter-2026-Financial-Results-and-Provides-Pipeline-and-Business-Updates.html"
+},
+{
+"kind": "results",
+"period": "Second Quarter 2026",
+"period_key": "2026Q2",
+"published_et": "2026-08-12 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Reports Second Quarter 2026 Financial Results and Provides Pipeline and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2026/08/12/3343546/0/en/xilio-therapeutics-reports-second-quarter-2026-financial-results-and-provides-pipeline-and-business-updates.html"
+},
+{
+"kind": "results",
+"period": "Third Quarter 2026",
+"period_key": "2026Q3",
+"published_et": "2026-11-10 07:30",
+"site": "globenewswire.com",
+"stem": "Xilio",
+"title": "Xilio Therapeutics Reports Third Quarter 2026 Financial Results and Provides Pipeline and Business Updates",
+"url": "https://www.globenewswire.com/news-release/2026/11/10/3399365/0/en/xilio-therapeutics-reports-third-quarter-2026-financial-results-and-provides-pipeline-and-business-updates.html"
 }
 ],
 "tracked": true

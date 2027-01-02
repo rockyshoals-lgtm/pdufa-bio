@@ -8268,5 +8268,107 @@
  "eb613": {
   "name": "EB613",
   "synonyms": []
+ },
+ "afamelanotide": {
+  "name": "afamelanotide",
+  "synonyms": [
+   "Afamelanotida",
+   "CUV-1647",
+   "CUV1647",
+   "Melanotan",
+   "Melanotan-1",
+   "Melanotan i",
+   "Ndp-alpha-msh",
+   "(nle4,d-phe7)-.alpha.-msh"
+  ]
+ },
+ "an0025": {
+  "name": "AN0025",
+  "synonyms": []
+ },
+ "atr-1072": {
+  "name": "ATR 1072",
+  "synonyms": []
+ },
+ "bipass": {
+  "name": "BiPASS",
+  "synonyms": []
+ },
+ "bitopertin-pivotal": {
+  "name": "bitopertin pivotal",
+  "synonyms": []
+ },
+ "brivekimig": {
+  "name": "brivekimig",
+  "synonyms": []
+ },
+ "brytly": {
+  "name": "Brytly",
+  "synonyms": []
+ },
+ "cablivi": {
+  "name": "Cablivi",
+  "synonyms": [
+   "ALX-0081",
+   "Caplacizumab",
+   "Caplacizumab yhdp",
+   "Caplacizumab-yhdp"
+  ]
+ },
+ "cienby": {
+  "name": "Cienby",
+  "synonyms": []
+ },
+ "edi048": {
+  "name": "EDI048",
+  "synonyms": []
+ },
+ "efzofitimod": {
+  "name": "efzofitimod",
+  "synonyms": []
+ },
+ "ela822": {
+  "name": "ELA822",
+  "synonyms": []
+ },
+ "enoby": {
+  "name": "Enoby",
+  "synonyms": []
+ },
+ "ezplaz": {
+  "name": "EZPLAZ",
+  "synonyms": []
+ },
+ "fb102": {
+  "name": "FB102",
+  "synonyms": []
+ },
+ "fesilty": {
+  "name": "Fesilty",
+  "synonyms": []
+ },
+ "firmonertinib-pivotal": {
+  "name": "firmonertinib pivotal",
+  "synonyms": []
+ },
+ "fitusiran": {
+  "name": "fitusiran",
+  "synonyms": [
+   "ALN-57213",
+   "ALN-AT3SC"
+  ]
+ },
+ "frexalimab": {
+  "name": "frexalimab",
+  "synonyms": [
+   "INX 021",
+   "INX021",
+   "INX 021-56",
+   "INX021-56",
+   "SAR-441344",
+   "SAR441344",
+   "XC 01129",
+   "XC01129"
+  ]
  }
 }
