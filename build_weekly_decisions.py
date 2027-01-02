@@ -230,10 +230,10 @@ def main():
         tk, d = esc(r.get("t")), str(r.get("dcd") or act_day(r))
         oc = str(r.get("oc") or "Decided")
         col, icon = ("#7ee2a0", "&#10003;") if oc == "Approved" else ("#ff8a8a", "&#10007;")
-        fad = act_day(r)
-        when = pretty(fad) + (f" (announced {pretty(d)})" if fad and d != fad else "")
-        if T._ann(r):   # 2026-12-23: only the sponsor's announcement is dated (KLADGLO); say so
-            when = f"announced {pretty(d)}"
+        # 2026-12-23: only the sponsor's announcement is dated (KLADGLO); say so. 2027-01-01: one owner with
+        # /fda-decisions-today (T.when_text), whose bracket names the release's own day (_d.announcement_date) where
+        # the page key is a later trading day (SMMT: release Sunday November 15, page key November 16).
+        when = T.when_text(r)
         return (f'<a class="row" href="/fda-decision/{tk}-{d}"><div class="t">{tk} &middot; {esc(when)} '
                 f'<span style="color:{col};font-weight:700">{icon} {esc(oc)}</span></div>'
                 f'<div class="d">{esc(_dname(r))}</div></a>')
