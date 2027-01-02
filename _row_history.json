@@ -2,9 +2,9 @@
 "first_sha": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
 "first_ts": "2026-07-26 00:07 ET",
 "first_rows": 388,
-"versions": 1024,
-"last_sha": "3605a338f3aebc233618a855a2fb93427f41f566",
-"last_ts": "2027-01-01 21:20 ET",
+"versions": 1026,
+"last_sha": "2c31df397ee99e9b838f6a21c95cc9dc34e8b9b7",
+"last_ts": "2027-01-02 00:37 ET",
 "rebuilds": [],
 "changes": [
 {
@@ -51316,6 +51316,90 @@
 "new": "entered",
 "t": "PRFX",
 "name": "OcuRing-K Phase 2 OCUR-2 topline results (cataract surgery)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "a570692333c1f04de41445b8202421825e844798",
+"ts": "2027-01-02 00:03 ET",
+"id": "readout_acrs_2027-12-31-alpha",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ACRS",
+"name": "modzatinib (ATI-2138) Phase 2b ALPHA topline results (oral erosive lichen planus cohort)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "a570692333c1f04de41445b8202421825e844798",
+"ts": "2027-01-02 00:03 ET",
+"id": "readout_engn_2027-12-31-surfactant",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "ENGN",
+"name": "detalimogene voraplasmid + surfactant bladder rinse Phase 2 LEGEND surfactant cohort 6-month data (NMIBC)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "a570692333c1f04de41445b8202421825e844798",
+"ts": "2027-01-02 00:03 ET",
+"id": "readout_kprx_2027-12-31-abacus2",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "KPRX",
+"name": "KIO-301 Phase 2 ABACUS-2 topline data (retinitis pigmentosa)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "a570692333c1f04de41445b8202421825e844798",
+"ts": "2027-01-02 00:03 ET",
+"id": "readout_qnrx_2027-06-30-qrx003",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "QNRX",
+"name": "QRX003 (4% lotion) Phase 2/3 CL-QRX003-004 topline data (Netherton syndrome)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "a570692333c1f04de41445b8202421825e844798",
+"ts": "2027-01-02 00:03 ET",
+"id": "readout_radx_2027-03-31-rad101",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "RADX",
+"name": "RAD101 (18F-RAD101) Phase 2b imaging study final analyses (suspected recurrent brain metastases)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "a570692333c1f04de41445b8202421825e844798",
+"ts": "2027-01-02 00:03 ET",
+"id": "readout_tlsa_2027-03-31-ad",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "TLSA",
+"name": "intranasal foralumab Phase 2 topline data (mild Alzheimer's disease)",
+"st_was": "",
+"st_now": "Guided"
+},
+{
+"sha": "a570692333c1f04de41445b8202421825e844798",
+"ts": "2027-01-02 00:03 ET",
+"id": "readout_tnxp_2027-12-31-oasis",
+"field": "row",
+"old": "",
+"new": "entered",
+"t": "TNXP",
+"name": "TNX-102 SL Phase 2 OASIS topline data (acute stress reaction, investigator-initiated)",
 "st_was": "",
 "st_now": "Guided"
 }

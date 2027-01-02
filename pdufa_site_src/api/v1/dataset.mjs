@@ -170,8 +170,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "26 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "26 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-03"
@@ -703,8 +703,8 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "247 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "247 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-06"
@@ -780,7 +780,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-08-31",
    "location": "Munich, DE",
@@ -816,7 +816,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ERS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-09-09",
    "location": "Barcelona, ES",
@@ -901,7 +901,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WCLC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-09-15",
    "location": "Seoul, KR",
@@ -1055,8 +1055,8 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "28 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "28 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-06"
@@ -1160,8 +1160,8 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "16 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "16 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-06"
@@ -1865,8 +1865,8 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "247 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "247 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-07"
@@ -1909,8 +1909,8 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-07"
@@ -2064,8 +2064,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "3 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "3 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-07"
@@ -2128,8 +2128,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "14 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "14 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    },
    "interim_release": {
     "date": "2026-01-08",
@@ -2189,8 +2189,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "9 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "9 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-07"
@@ -2821,7 +2821,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AACR-PANC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-09-28",
    "location": "San Diego, US",
@@ -2850,7 +2850,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASTRO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-09-30",
    "location": "Boston, US",
@@ -2886,7 +2886,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/EASD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-02",
    "location": "Milan, IT",
@@ -2936,7 +2936,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/WMS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-03",
    "location": "Hiroshima, JP",
@@ -2957,7 +2957,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AAO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-12",
    "location": "New Orleans, US",
@@ -2978,7 +2978,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACG",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-14",
    "location": "Nashville, US",
@@ -2999,7 +2999,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASBMR",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-12",
    "location": "Boston, US",
@@ -3028,7 +3028,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASN",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-25",
    "location": "Denver, US",
@@ -3064,7 +3064,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ECTRIMS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-23",
    "location": "Toronto, CA",
@@ -3121,7 +3121,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/IDWeek",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-24",
    "location": "Washington DC, US",
@@ -3142,7 +3142,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-10-27",
    "location": "Madrid, ES",
@@ -3290,7 +3290,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SITC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-08",
    "location": "Phoenix, US",
@@ -3417,8 +3417,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "247 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "247 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-08"
@@ -3544,7 +3544,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AASLD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Denver, US",
@@ -3580,7 +3580,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACR",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-11",
    "location": "Orlando, US",
@@ -3616,7 +3616,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AHA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-09",
    "location": "Chicago, US",
@@ -3637,7 +3637,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ACAAI",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-16",
    "location": "Phoenix, US",
@@ -3658,7 +3658,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SNO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-15",
    "location": "Philadelphia, US",
@@ -3679,7 +3679,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ObesityWeek",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-17",
    "location": "National Harbor, US",
@@ -3708,7 +3708,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/CTAD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-19",
    "location": "Boston, US",
@@ -3737,7 +3737,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ENA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-11-20",
    "location": "Barcelona, ES",
@@ -3900,8 +3900,8 @@ export default [
    "ta_basis": "ClinicalTrials.gov conditions: KRAS Activating Mutation, Metastatic Cancer, Pancreas Cancer, Neoplasms Pancreatic, Malignant Neoplasm of Pancreas",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "24 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "24 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-08"
@@ -4602,7 +4602,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/AES",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-12-08",
    "location": "Denver, US",
@@ -4659,7 +4659,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-Asia",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-12-06",
    "location": "Singapore, SG",
@@ -4688,7 +4688,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/SABCS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-12-11",
    "location": "San Antonio, US",
@@ -4871,7 +4871,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ASH",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-12-15",
    "location": "New Orleans, US",
@@ -5292,7 +5292,7 @@ export default [
   "cap": "",
   "st": "Ended",
   "url": "/conference/ESMO-IO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2026-12-16",
    "location": "London, UK",
@@ -5335,7 +5335,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/JPM",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-01-14",
    "location": "San Francisco, US",
@@ -5937,6 +5937,13 @@ export default [
      "source_url": "https://regenxbio.gcs-web.com/news-releases/news-release-details/regenxbio-present-45th-annual-jp-morgan-healthcare-conference"
     },
     {
+     "ticker": "RHHBY",
+     "company": "Roche Holding",
+     "drug": "",
+     "pres_type": "presentation",
+     "source_url": "https://www.roche.com/investors"
+    },
+    {
      "ticker": "RMD",
      "company": "ResMed Inc.",
      "drug": "",
@@ -5984,6 +5991,13 @@ export default [
      "drug": "",
      "pres_type": "presentation + Q&A",
      "source_url": "https://www.globenewswire.com/news-release/2026/12/07/3416319/0/en/sellas-life-sciences-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html"
+    },
+    {
+     "ticker": "SNY",
+     "company": "Sanofi",
+     "drug": "",
+     "pres_type": "presentation",
+     "source_url": "https://www.sanofi.com/en/investors/broker-conferences/j-p-morgan-2027-healthcare-conference"
     },
     {
      "ticker": "SRPT",
@@ -6240,8 +6254,8 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    }
   },
   "dm": "2026-09"
@@ -6317,8 +6331,8 @@ export default [
    "ta_basis": "ClinicalTrials.gov conditions: Solid Tumors, Peritoneal Carcinomatosis, NSCLC Adenocarcinoma, Urothelial Carcinoma",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "251 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "251 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-09"
@@ -6380,7 +6394,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GI",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-01-23",
    "location": "San Francisco, US",
@@ -6416,7 +6430,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WORLD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-02-04",
    "location": "San Diego, US",
@@ -6445,7 +6459,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-02-12",
    "location": "Houston, US",
@@ -6466,7 +6480,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO-GU",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-02-13",
    "location": "San Francisco, US",
@@ -6487,7 +6501,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/Tandem",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-02-20",
    "location": "Orlando, US",
@@ -6508,7 +6522,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAAAI",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-02-22",
    "location": "New Orleans, US",
@@ -6529,7 +6543,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATTD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Paris, FR",
@@ -6550,7 +6564,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECCO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-06",
    "location": "Copenhagen, DK",
@@ -6571,7 +6585,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADPD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Barcelona, ES",
@@ -6592,7 +6606,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ELCC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-20",
    "location": "Munich, DE",
@@ -6613,7 +6627,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-23",
    "location": "San Francisco, US",
@@ -6634,7 +6648,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAU",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Amsterdam, NL",
@@ -6655,7 +6669,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SGO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-22",
    "location": "Phoenix, US",
@@ -6676,7 +6690,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CROI",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-24",
    "location": "San Diego, US",
@@ -6697,7 +6711,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/MDA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-03-24",
    "location": "Orlando, US",
@@ -8254,7 +8268,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-04-07",
    "location": "Orlando, US",
@@ -8275,7 +8289,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESCMID",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-04-13",
    "location": "Stockholm, SE",
@@ -8296,7 +8310,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-04-12",
    "location": "Houston, US",
@@ -8317,7 +8331,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EBMT",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-04-14",
    "location": "Rotterdam, NL",
@@ -8338,7 +8352,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAN",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-05",
    "location": "Washington DC, US",
@@ -8359,7 +8373,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/APA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-05",
    "location": "New York, US",
@@ -8380,7 +8394,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ARVO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-06",
    "location": "San Diego, US",
@@ -8401,7 +8415,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASGCT",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-07",
    "location": "Philadelphia, US",
@@ -8422,7 +8436,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Breast",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-14",
    "location": "Milan, IT",
@@ -8443,7 +8457,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/HRS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-16",
    "location": "San Francisco, US",
@@ -8464,7 +8478,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ATS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-19",
    "location": "New Orleans, US",
@@ -8485,7 +8499,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/DDW",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-18",
    "location": "Washington DC, US",
@@ -8506,7 +8520,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-21",
    "location": "Munich, DE",
@@ -8527,7 +8541,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AUA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-05-24",
    "location": "San Diego, US",
@@ -8548,7 +8562,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-06",
    "location": "Rotterdam, NL",
@@ -8569,7 +8583,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASCO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Chicago, US",
@@ -8590,7 +8604,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENDO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-07",
    "location": "Toronto, CA",
@@ -8611,7 +8625,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNMMI",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-08",
    "location": "Washington DC, US",
@@ -8632,7 +8646,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EULAR",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-12",
    "location": "Berlin, DE",
@@ -8653,7 +8667,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EHA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-13",
    "location": "Barcelona, ES",
@@ -8674,7 +8688,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EAN",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-15",
    "location": "Gothenburg, SE",
@@ -8695,7 +8709,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASL",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-19",
    "location": "London, UK",
@@ -8716,7 +8730,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ADA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-21",
    "location": "Washington DC, US",
@@ -8737,7 +8751,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ISTH",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-06-30",
    "location": "Vancouver, CA",
@@ -8758,7 +8772,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAIC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-07-21",
    "location": "Chicago, US",
@@ -8779,7 +8793,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-08-30",
    "location": "Milan, IT",
@@ -8800,7 +8814,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AACR-PANC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-09-11",
    "location": "Boston, US",
@@ -8821,7 +8835,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ERS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Milan, IT",
@@ -8842,7 +8856,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WCLC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-09-14",
    "location": "Denver, US",
@@ -8863,7 +8877,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-09-21",
    "location": "Barcelona, ES",
@@ -8884,7 +8898,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASTRO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-09-22",
    "location": "Chicago, US",
@@ -8905,7 +8919,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/EASD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-09-24",
    "location": "Budapest, HU",
@@ -8926,7 +8940,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/WMS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-10-02",
    "location": "Helsinki, FI",
@@ -8947,7 +8961,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ECTRIMS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-10-08",
    "location": "Vienna, AT",
@@ -8968,7 +8982,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/IDWeek",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-10-09",
    "location": "Boston, US",
@@ -8989,7 +9003,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASBMR",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-10-18",
    "location": "Toronto, CA",
@@ -9010,7 +9024,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ENA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-10-30",
    "location": "Chicago, US",
@@ -9031,7 +9045,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASN",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-10-31",
    "location": "San Diego, US",
@@ -9052,7 +9066,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACR",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-11-03",
    "location": "San Francisco, US",
@@ -9073,7 +9087,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SITC",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-11-07",
    "location": "National Harbor, US",
@@ -9094,7 +9108,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AHA",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-11-08",
    "location": "Boston, US",
@@ -9115,7 +9129,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ObesityWeek",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-11-10",
    "location": "Orlando, US",
@@ -9136,7 +9150,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ACAAI",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Nashville, US",
@@ -9157,7 +9171,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AAO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-11-15",
    "location": "Las Vegas, US",
@@ -9178,7 +9192,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AASLD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-11-16",
    "location": "Philadelphia, US",
@@ -9199,7 +9213,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SNO",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-11-21",
    "location": "Phoenix, US",
@@ -9220,7 +9234,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/AES",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-12-07",
    "location": "Baltimore, US",
@@ -9241,7 +9255,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ESMO-Asia",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-12-05",
    "location": "Singapore, SG",
@@ -9262,7 +9276,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/ASH",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-12-07",
    "location": "San Diego, US",
@@ -9283,7 +9297,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/CTAD",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-12-10",
    "location": "Barcelona, ES",
@@ -9304,7 +9318,7 @@ export default [
   "cap": "",
   "st": "Scheduled",
   "url": "/conference/SABCS",
-  "ua": "2027-01-02T05:26:56Z",
+  "ua": "2027-01-02T06:04:20Z",
   "_d": {
    "end": "2027-12-10",
    "location": "San Antonio, US",
@@ -10539,8 +10553,8 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT03992430",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "22 sponsor press releases (FMP) through 2027-01-01; ClinicalTrials.gov 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "22 sponsor press releases (FMP) through 2027-01-02; ClinicalTrials.gov 2027-01-02"
    },
    "date_history": [
     {
@@ -12151,8 +12165,8 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT05971251",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "9 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "9 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -12187,8 +12201,8 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT05205330",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "9 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "9 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -12223,8 +12237,8 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT05925608",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "6 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "6 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -12264,8 +12278,8 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "8 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "8 sponsor press releases (FMP) through 2027-01-02"
    },
    "interim_release": {
     "date": "2024-11-05",
@@ -12308,8 +12322,8 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT05383196",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -12539,8 +12553,8 @@ export default [
    "ta_basis": "ClinicalTrials.gov conditions: Focal Impaired Awareness Seizures",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "8 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "8 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -12580,8 +12594,8 @@ export default [
    },
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "3 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "3 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -13389,8 +13403,8 @@ export default [
    "red_team": "2026-11-17: stale-window check; source re-opened by an independent red-team pass. Opened Compass' Q3 release (Nov 9, 2026): 'An update on the study is expected later this year.' is verbatim in the CTX-10726 Phase 1 dose-escalation paragraph (the same sentence also appears for CTX-8371). Label 'later this year (2026)' keeps the words; caveat: the company now says 'update', not\u2026",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "Compass press releases Oct 14 to Nov 23, 2026 and SEC 8-K/6-K full-text search for CTX-10726, 2026-08-17 through 2026-12-31 (one hit, the Nov 9 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"CTX-10726\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -13998,8 +14012,8 @@ export default [
    "red_team": "2026-11-17: source re-opened by an independent red-team pass; quote, program, timing and date checked. REGENXBIO Q3 release 2026-11-05 (PR Newswire) contains the bullet (only spacing around \u00ae differs); body 'REGENXBIO expects to announce topline data with AbbVie from the ATMOSPHERE\u00ae and ASCENT\u00ae pivotal trials' in Q4 2026. FMP: no newer RGNX release reporting data.",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "REGENXBIO press releases Nov 3 to Dec 17, 2026 and SEC 8-K/6-K full-text search for ATMOSPHERE and ASCENT, 2026-08-17 through 2026-12-31 (one hit, the Nov 5 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"RGX-314\" and \"sura-vec\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -14546,8 +14560,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "1 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "1 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -19201,8 +19215,8 @@ export default [
    "ta_basis": "Company release: indication stated as Obesity; type 2 diabetes",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "Structure press releases Sep 3 to Nov 9, 2026 and SEC 8-K/6-K full-text search for aleniglipron, 2026-08-17 through 2026-12-31 (Sep 8 and Nov 9 only); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"aleniglipron\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "3 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -21610,8 +21624,8 @@ export default [
    "ta_basis": "Company release: indication stated as R/R NUP98-rearranged acute leukemia",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "Syndax press releases Nov 2 to Dec 14, 2026, SEC 8-K/6-K full-text search for NUP98, 2026-08-17 through 2026-12-31 (one hit, the Nov 2 release that gave the guidance), and PubMed for revumenib with NUP98 (entries since Aug 1, 2026: no paper of this dataset); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"revumenib\" (no hits), PubMed entries since Dec 1, 2026 (one review, not this dataset), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "19 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -22522,8 +22536,8 @@ export default [
    "meeting_dates_url": "https://sabcs.org/",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -24023,8 +24037,8 @@ export default [
    "ta_basis": "Company release: indication stated as Epilepsy",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "Biohaven press releases Oct 8 to Dec 3, 2026 and SEC 8-K full-text search for RISE 3 with opakalim, 2026-05-17 through 2026-12-31 (latest, Dec 3: no topline, no timing); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"opakalim\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -24676,8 +24690,8 @@ export default [
    "date_quote": "Date: Dec 13, 2026 ... Time: 6:00\u20138:00 PM",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "8 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "8 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -26253,8 +26267,8 @@ export default [
    "ta_basis": "Company release: indication stated as myelofibrosis",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "33 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "33 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -26296,8 +26310,8 @@ export default [
    "ta_basis": "Company release: indication stated as myelofibrosis",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "33 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "33 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -26339,8 +26353,8 @@ export default [
    "ta_basis": "Company release: indication stated as multiple myeloma",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "33 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "33 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -28579,8 +28593,8 @@ export default [
    "ta_basis": "Company release: indication stated as Thromboprophylaxis in total knee arthroplasty",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "CRISPR Therapeutics press releases Oct 25 to Dec 13, 2026 and SEC 8-K full-text search for CTX611, 2026-05-17 through 2026-12-31 (Aug 3 and Nov 2 only); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"CTX611\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "10 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -30463,8 +30477,8 @@ export default [
    "ta_basis": "Company release: indication stated as R/R chronic GVHD",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "19 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "19 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -31167,8 +31181,8 @@ export default [
    "ta_basis": "Company release: indication stated as Polycythemia vera",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "17 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "17 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -32012,8 +32026,8 @@ export default [
    "ta_basis": "Company release: indication stated as Alpha-1 antitrypsin deficiency (AATD)",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "Wave press releases Oct 20 to Nov 25, 2026 and SEC 8-K full-text search for WVE-006, 2026-08-17 through 2026-12-31 (one hit, the Oct 27 filing that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"WVE-006\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "dm": "2026-12"
@@ -34464,8 +34478,8 @@ export default [
    "ta_basis": "Company release: indication stated as type 2 diabetes or metabolic syndrome",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "NewAmsterdam press releases Nov 4 to Dec 4, 2026 and SEC 8-K full-text search for RUBENS, 2026-08-17 through 2026-12-31 (Sep 29 and Nov 4 only), and for obicetrapib, 2026-11-05 through 2026-12-31 (no hits); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"obicetrapib\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -36162,8 +36176,8 @@ export default [
    "ta_basis": "Company release: indication stated as relapsed or refractory chronic lymphocytic leukemia",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "21 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "21 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -36206,8 +36220,8 @@ export default [
    "ta_basis": "Company release: indication stated as first-line diffuse large B-cell lymphoma",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "21 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "21 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -36296,8 +36310,8 @@ export default [
    "ta_basis": "Company release: indication stated as relapsed or refractory systemic light chain (AL) amyloidosis",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "16 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "16 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -36623,8 +36637,8 @@ export default [
    "ta_basis": "Company release: indication stated as breast cancer (per SABCS late-breaking poster)",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -39109,8 +39123,8 @@ export default [
    "ta_basis": "Company release: indication stated as newly diagnosed advanced-stage follicular lymphoma",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -39325,8 +39339,8 @@ export default [
    "ta_basis": "Company release: indication stated as asthma",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "Incyte press releases Nov 4 to Dec 24, 2026 and SEC 8-K full-text search for povorcitinib with asthma, 2026-08-17 through 2026-12-31 (one hit, the Oct 29 release that gave the guidance); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"povorcitinib\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "14 sponsor press releases (FMP) through 2027-01-02"
    },
    "resolution_not": [
     "https://www.businesswire.com/news/home/20261203753483/en/Incyte-Announces-Positive-Topline-Results-from-Phase-3-Povorcitinib-Trials-in-Prurigo-Nodularis/"
@@ -44815,8 +44829,8 @@ export default [
    "source_note": "Read 2026-12-25 on sec.gov: the bms.com PDF now answers with a bot check. Slide 5, \"Significant data expected in 2026\u2026and beyond*\", lists \"Delocamten (MYK-224) HFpEF (AURORA)\" under \"Key next wave early-stage data 2026\", with no reported date beside it.",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "Bristol Myers Squibb press releases Nov 19 to Dec 17, 2026 and SEC 8-K full-text search for delocamten, 2025-11-17 through 2026-12-31 (the Jul 30 and Oct 29 results decks only); read by hand 2026-12-31 (Eastern), no results release for this trial found; re-read 2027-01-01 (Eastern): SEC 8-K/6-K full-text search, 2026-12-28 through 2027-01-01, for \"delocamten\" (no hits), and a web search of the company's newest releases on the program; no results release for this trial found"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47029,8 +47043,8 @@ export default [
    "session_note": "ASH's online program lists the elritercept oral (abstract 809) on Monday, December 14, 2026; Takeda's release gives no session date, so the row keeps the meeting window.",
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "8 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "8 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47367,8 +47381,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47410,8 +47424,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47453,8 +47467,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47496,8 +47510,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47539,8 +47553,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47582,8 +47596,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "16 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "16 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47670,9 +47684,12 @@ export default [
     }
    ],
    "resolution": {
-    "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "16 sponsor press releases (FMP) through 2027-01-01"
+    "state": "sponsor_release",
+    "date": "2026-12-22",
+    "headline": "Cemdisiran and Pozelimab (cemdi-poze) Pivotal Trial Met Co-Primary Endpoints of Non-Inferiority Compared to Eculizumab in Transfusion Avoidance and Control of Hemolysis in Patients with Paroxysmal Noc",
+    "url": "https://www.globenewswire.com/news-release/2026/12/22/3425853/0/en/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary-endpoints-of-non-inferiority-compared-to-eculizumab-in-transfusion-avoidance-and-control-of-hemolysis-in-patients-w.html",
+    "checked": "2027-01-02",
+    "basis": "sponsor press-release headline with results language that names the drug, or names this trial's disease while its text names the drug; outcome not summarised here"
    }
   }
  },
@@ -47906,8 +47923,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "10 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "10 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47949,8 +47966,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "10 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "10 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -47992,8 +48009,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "10 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "10 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48035,8 +48052,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48078,8 +48095,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48166,8 +48183,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48209,8 +48226,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48297,8 +48314,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "9 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "9 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48340,8 +48357,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "9 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "9 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48529,8 +48546,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "19 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "19 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48572,8 +48589,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "19 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "19 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48615,8 +48632,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "19 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "19 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48658,8 +48675,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "19 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "19 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48701,8 +48718,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "21 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "21 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48744,8 +48761,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "21 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "21 sponsor press releases (FMP) through 2027-01-02"
    }
   },
   "_needs_review": "asset name looks like a comparator and no trial id is recorded"
@@ -48788,8 +48805,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "21 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "21 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48831,8 +48848,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "21 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "21 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48874,8 +48891,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "21 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "21 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -48917,8 +48934,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "21 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "21 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49140,8 +49157,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "19 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "19 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49228,8 +49245,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "10 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "10 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49316,8 +49333,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "10 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "10 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49359,8 +49376,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49402,8 +49419,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49445,8 +49462,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49488,8 +49505,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49531,8 +49548,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49574,8 +49591,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49617,8 +49634,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49660,8 +49677,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -49703,8 +49720,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "5 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "5 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50086,8 +50103,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50129,8 +50146,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50172,8 +50189,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50260,8 +50277,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50303,8 +50320,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50346,8 +50363,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "25 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "25 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50434,8 +50451,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "14 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "14 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50477,8 +50494,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "14 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "14 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50520,8 +50537,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "14 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "14 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50563,8 +50580,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "14 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "14 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50696,8 +50713,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "14 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "14 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50739,8 +50756,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -50917,8 +50934,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -51005,8 +51022,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -51048,8 +51065,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -51136,8 +51153,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -51179,8 +51196,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "12 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "12 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -51222,8 +51239,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "16 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "16 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -51265,8 +51282,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "16 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "16 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -53611,8 +53628,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "30 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "30 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -53704,8 +53721,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "30 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "30 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -53747,8 +53764,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "30 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "30 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -53883,8 +53900,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -53927,8 +53944,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -53971,8 +53988,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -54015,8 +54032,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -54059,8 +54076,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -54103,8 +54120,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -54147,8 +54164,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },
@@ -54190,8 +54207,8 @@ export default [
    ],
    "resolution": {
     "state": "no_topline",
-    "checked": "2027-01-01",
-    "searched": "15 sponsor press releases (FMP) through 2027-01-01"
+    "checked": "2027-01-02",
+    "searched": "15 sponsor press releases (FMP) through 2027-01-02"
    }
   }
  },

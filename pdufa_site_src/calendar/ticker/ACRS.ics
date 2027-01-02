@@ -4,12 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ACRS catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for ACRS: FDA PDUFA goal dates
-  and their outcomes\, readouts\, conference presentations and advisory com
- mittees. Refreshed daily. All-day on the US Eastern date\; an entry spanni
- ng a month or quarter is known only to that window. Each entry links its s
- ource. Facts only\, not investment advice. https://www.pdufa.bio/ticker/AC
- RS
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Aclaris Therapeutics\, Inc
+ . (ACRS): FDA PDUFA goal dates and their outcomes\, readouts\, conference 
+ presentations and advisory committees. Refreshed daily. All-day on the US 
+ Eastern date\; an entry spanning a month or quarter is known only to that 
+ window. Each entry links its source. Facts only\, not investment advice. h
+ ttps://www.pdufa.bio/ticker/ACRS
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H

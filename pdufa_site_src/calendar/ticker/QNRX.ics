@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:QNRX catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Quoin Pharmaceuticals Ltd.
+  (QNRX): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/QNRX
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_qnrx_2027-06-30-qrx003@pdufa.bio
+DTSTAMP:20270102T061028Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T061028Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~QNRX Readout: QRX003 (4% lotion) Phase 2/3 CL-QRX003-004 topline d
+ ata (Netherton syndrome)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Dermatology. Status: Guided. Primary sou
+ rce: https://www.sec.gov/Archives/edgar/data/1671502/000110465926123960/tm
+ 2629259d1_ex99-1.htm Source: pdufa.bio. Informational only\, not investmen
+ t advice.
+URL:https://www.pdufa.bio/ticker/QNRX
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

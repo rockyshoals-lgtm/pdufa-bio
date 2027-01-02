@@ -4,12 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:ENGN catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for ENGN: FDA PDUFA goal dates
-  and their outcomes\, readouts\, conference presentations and advisory com
- mittees. Refreshed daily. All-day on the US Eastern date\; an entry spanni
- ng a month or quarter is known only to that window. Each entry links its s
- ource. Facts only\, not investment advice. https://www.pdufa.bio/ticker/EN
- GN
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for enGene Therapeutics Inc. (
+ ENGN): FDA PDUFA goal dates and their outcomes\, readouts\, conference pre
+ sentations and advisory committees. Refreshed daily. All-day on the US Eas
+ tern date\; an entry spanning a month or quarter is known only to that win
+ dow. Each entry links its source. Facts only\, not investment advice. http
+ s://www.pdufa.bio/ticker/ENGN
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H

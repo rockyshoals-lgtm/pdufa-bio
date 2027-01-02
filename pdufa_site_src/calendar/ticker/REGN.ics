@@ -106,19 +106,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_regn_2026-12-14-alncfb@pdufa.bio
-DTSTAMP:20270102T053152Z
-SEQUENCE:0
-LAST-MODIFIED:20270102T053152Z
+DTSTAMP:20270102T061028Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T061028Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:REGN Readout: ALN-CFB (siRNA targeting complement factor B)\, First
- -in-human\, first-in-patient study… (scheduled date passed\, no company 
- results release found)
-DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
- lts release found. Primary source: https://www.globenewswire.com/news-rele
- ase/2026/11/19/3406454/0/en/regeneron-highlights-new-data-across-malignant
- -and-classical-hematology-programs-at-american-society-of-hematology-ash.h
- tml Source: pdufa.bio. Informational only\, not investment advice.
+ -in-human\, first-in-patient study… (results released Dec 22\, 2026)
+DESCRIPTION:Confirmed date. Status: Results released Dec 22\, 2026. Results
+  source: https://www.globenewswire.com/news-release/2026/12/22/3425853/0/e
+ n/cemdisiran-and-pozelimab-cemdi-poze-pivotal-trial-met-co-primary-endpoin
+ ts-of-non-inferiority-compared-to-eculizumab-in-transfusion-avoidance-and-
+ control-of-hemolysis-in-patients-w.html Primary source: https://www.globen
+ ewswire.com/news-release/2026/11/19/3406454/0/en/regeneron-highlights-new-
+ data-across-malignant-and-classical-hematology-programs-at-american-societ
+ y-of-hematology-ash.html Source: pdufa.bio. Informational only\, not inves
+ tment advice.
 URL:https://www.pdufa.bio/ticker/REGN
 TRANSP:TRANSPARENT
 END:VEVENT

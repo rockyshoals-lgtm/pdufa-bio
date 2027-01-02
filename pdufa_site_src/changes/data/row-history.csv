@@ -4275,3 +4275,10 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2027-01-01 13:28 ET,c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e,readout_enlv_2027-06-30-allocetra,ENLV,Allocetra Phase IIb six-month topline data (knee osteoarthritis),row,,entered,,Guided
 2027-01-01 13:28 ET,c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e,readout_imcr_2027-06-30-tebe-am,IMCR,KIMMTRAK (tebentafusp) Phase 3 TEBE-AM topline overall survival (advanced cutaneous melanoma),row,,entered,,Guided
 2027-01-01 13:28 ET,c6ee5900ee1def6c0caa2ac9c1689202b9c75b2e,readout_prfx_2027-12-31-ocur2,PRFX,OcuRing-K Phase 2 OCUR-2 topline results (cataract surgery),row,,entered,,Guided
+2027-01-02 00:03 ET,a570692333c1f04de41445b8202421825e844798,readout_acrs_2027-12-31-alpha,ACRS,modzatinib (ATI-2138) Phase 2b ALPHA topline results (oral erosive lichen planus cohort),row,,entered,,Guided
+2027-01-02 00:03 ET,a570692333c1f04de41445b8202421825e844798,readout_engn_2027-12-31-surfactant,ENGN,detalimogene voraplasmid + surfactant bladder rinse Phase 2 LEGEND surfactant cohort 6-month data (NMIBC),row,,entered,,Guided
+2027-01-02 00:03 ET,a570692333c1f04de41445b8202421825e844798,readout_kprx_2027-12-31-abacus2,KPRX,KIO-301 Phase 2 ABACUS-2 topline data (retinitis pigmentosa),row,,entered,,Guided
+2027-01-02 00:03 ET,a570692333c1f04de41445b8202421825e844798,readout_qnrx_2027-06-30-qrx003,QNRX,QRX003 (4% lotion) Phase 2/3 CL-QRX003-004 topline data (Netherton syndrome),row,,entered,,Guided
+2027-01-02 00:03 ET,a570692333c1f04de41445b8202421825e844798,readout_radx_2027-03-31-rad101,RADX,RAD101 (18F-RAD101) Phase 2b imaging study final analyses (suspected recurrent brain metastases),row,,entered,,Guided
+2027-01-02 00:03 ET,a570692333c1f04de41445b8202421825e844798,readout_tlsa_2027-03-31-ad,TLSA,intranasal foralumab Phase 2 topline data (mild Alzheimer's disease),row,,entered,,Guided
+2027-01-02 00:03 ET,a570692333c1f04de41445b8202421825e844798,readout_tnxp_2027-12-31-oasis,TNXP,"TNX-102 SL Phase 2 OASIS topline data (acute stress reaction, investigator-initiated)",row,,entered,,Guided

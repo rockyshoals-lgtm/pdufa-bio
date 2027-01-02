@@ -8136,5 +8136,36 @@
  "semaglutide-2-4": {
   "name": "semaglutide 2.4",
   "synonyms": []
+ },
+ "detalimogene-voraplasmid": {
+  "name": "detalimogene voraplasmid",
+  "synonyms": [
+   "Detalimogene voraplasmide",
+   "Detalimogene voraplasmido",
+   "EG-70"
+  ]
+ },
+ "kio-301": {
+  "name": "KIO-301",
+  "synonyms": [
+   "KIO-301, (E)-",
+   "KIO-301, TRANS-"
+  ]
+ },
+ "modzatinib": {
+  "name": "modzatinib",
+  "synonyms": []
+ },
+ "qrx003": {
+  "name": "QRX003",
+  "synonyms": []
+ },
+ "rad101": {
+  "name": "RAD101",
+  "synonyms": []
+ },
+ "tnx-102-sl": {
+  "name": "TNX-102 SL",
+  "synonyms": []
  }
 }
