@@ -138,7 +138,7 @@ def key_dates_html(c, today=None):
             pages.append((u, n))
     links = [f'<a href="{esc(u)}" rel="nofollow noopener" style="color:#6fb6ff">{esc(n)}</a>' for u, n in pages]
     named = (links[0] + " page") if len(links) == 1 else (", ".join(links[:-1]) + " and " + links[-1] + " pages")
-    return (f'<h2>Key dates for {esc(c["code"])} {esc(c["start"][:4])}</h2>'
+    return (f'<h2>Key dates for {esc(BC.label(c))} {esc(c["start"][:4])}</h2>'
             f'<div class="card"><div style="font-size:13.5px">{"".join(rows)}</div>'
             f'<div class="note" style="margin:8px 0 0">From the organiser\'s {named}'
             + (f', read {esc(read_h)}' if read_h else '') + '. Dates the organiser gives only as a part of a month are '
@@ -147,7 +147,7 @@ def key_dates_html(c, today=None):
 
 
 def core_html(c, pres, mined):
-    code, name, year = c["code"], c["name"], c["start"][:4]
+    code, name, year = BC.label(c), c["name"], c["start"][:4]
     out = [f'<p class="sub">{esc(short_span(c))} &middot; {esc(c.get("city") or "location per organiser")} &middot; '
            f'{esc(c.get("focus") or "")}.</p>',
            '<div class="card">'
@@ -243,7 +243,7 @@ def upcoming_steps(c, today=None, n=2):
 
 
 def head_bits(c, pres, today=None):
-    code, name, year = c["code"], c["name"], c["start"][:4]
+    code, name, year = BC.label(c), c["name"], c["start"][:4]   # code: what readers see; c["code"] names the page
     city = city_short(c)
     # 2026-12-07 (SEO thread): Bing cuts a title at 70. A name that already carries the year ("ESMO Congress 2027",
     # "ASBMR 2027 Annual Meeting") read "ESMO Congress 2027 2027". Forms richest first; the meeting's name, dates and
@@ -280,9 +280,10 @@ def head_bits(c, pres, today=None):
         lead = f"{who}: {short_span(c)}{where}. Next: {'; '.join(f'{lab} {d}' for lab, d in nxt[:k])}."
         extras = ((f" {tail}",) if pres else ()) + (" Dates from the organiser.", "")
         return_desc = next((lead + x for x in extras if len(lead + x) <= 158), "")
-    desc = return_desc or f"{name} ({code}) {year}: {short_span(c)}{where}. {c.get('focus') or 'Medical'} meeting, dates from the organiser. {tail}"
+    named = BC.paren_name(name, c)
+    desc = return_desc or f"{named} {year}: {short_span(c)}{where}. {c.get('focus') or 'Medical'} meeting, dates from the organiser. {tail}"
     if not return_desc and ny != f"{name} {year}":
-        desc = f"{ny} ({code}): {short_span(c)}{where}. {c.get('focus') or 'Medical'} meeting, dates from the organiser. {tail}"
+        desc = f"{BC.paren_name(ny, c)}: {short_span(c)}{where}. {c.get('focus') or 'Medical'} meeting, dates from the organiser. {tail}"
     if len(desc) > 158:
         desc = f"{ny}: {short_span(c)}{where}. {tail}"
     if len(desc) > 158:
@@ -290,30 +291,31 @@ def head_bits(c, pres, today=None):
     if len(desc) > 158 and rel and c.get("key_dates_source"):
         desc = (f"{code} {year}: {short_span(c)}{where}. Abstracts released {', '.join(rel['when'].split(', ')[:2])}. "
                 "Biotech presenters from company filings and releases.")
-    ev = {"@context": "https://schema.org", "@type": "Event", "name": f"{ny} ({code})",
+    ev = {"@context": "https://schema.org", "@type": "Event", "name": BC.paren_name(ny, c),
           "startDate": c["start"], "endDate": c["end"],
           "eventStatus": "https://schema.org/EventScheduled",
-          "url": f"https://www.pdufa.bio/conference/{BC.conf_slug(code)}"}
+          "url": f"https://www.pdufa.bio/conference/{BC.conf_slug(c["code"])}"}
     if c.get("city"):
-        ev["location"] = {"@type": "Place", "name": c["city"]}
+        ev["location"] = BC.event_location(c)
+    ev["description"] = BC.event_description(c)
     if c.get("source"):
         ev["sameAs"] = c["source"]
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.pdufa.bio/"},
         {"@type": "ListItem", "position": 2, "name": "Conferences", "item": "https://www.pdufa.bio/conferences"},
-        {"@type": "ListItem", "position": 3, "name": ny, "item": f"https://www.pdufa.bio/conference/{BC.conf_slug(code)}"}]}
+        {"@type": "ListItem", "position": 3, "name": ny, "item": f"https://www.pdufa.bio/conference/{BC.conf_slug(c["code"])}"}]}
     return title, desc, json.dumps(ev, ensure_ascii=False), json.dumps(bc, ensure_ascii=False)
 
 
 def apply(doc, c, pres, mined, is_new):
-    code, name, year = c["code"], c["name"], c["start"][:4]
+    code, name, year = BC.label(c), c["name"], c["start"][:4]
     title, desc, ev_ld, bc_ld = head_bits(c, pres)
     doc = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", doc, count=1, flags=re.S)
     doc = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda m: m.group(1) + esc(title) + m.group(2), doc, count=1)
     doc = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), doc, count=1)
     doc = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), doc, count=1)
-    doc = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + f"https://www.pdufa.bio/conference/{BC.conf_slug(code)}" + m.group(2), doc, count=1)
-    doc = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + f"https://www.pdufa.bio/conference/{BC.conf_slug(code)}" + m.group(2), doc, count=1)
+    doc = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + f"https://www.pdufa.bio/conference/{BC.conf_slug(c["code"])}" + m.group(2), doc, count=1)
+    doc = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + f"https://www.pdufa.bio/conference/{BC.conf_slug(c["code"])}" + m.group(2), doc, count=1)
     # JSON-LD: replace the Event and BreadcrumbList blocks (FAQ block belongs to build_conference_faq.py)
     def _ld(m):
         body = m.group(1)

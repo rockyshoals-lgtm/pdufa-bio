@@ -290,7 +290,14 @@ def main():
     # 2027-01-01: rows belong to the month of their GOAL date, so "23 December 2026 decisions have already been made" and
     # "23 FDA decisions so far in December 2026" counted decisions the FDA made in September to November. The count is
     # now of decisions due in the month, and says how many of them came before the month began.
-    early = sum(1 for r in dec if str(r.get("dcd") or "9999")[:10] < f"{y}-{m:02d}-01")
+    # 2027-01-01 (OMW): "before the month began" is said of the FDA's decision, so it is measured on the FDA's action day
+    # where an FDA record holds it (an action on the last day of a month announced on the 1st was counted as in-month).
+    def _act(r):
+        _d = r.get("_d") or {}
+        _f = str(_d.get("fda_action_date") or "")[:10]
+        return _f if (re.match(r"^\d{4}-\d{2}-\d{2}$", _f) and not _d.get("decision_date_unsourced")) \
+            else str(r.get("dcd") or "9999")[:10]
+    early = sum(1 for r in dec if _act(r) < f"{y}-{m:02d}-01")
     cnt = f"{len(dec)} decision{'s' if len(dec) != 1 else ''} on it {'have' if len(dec) != 1 else 'has'} already been made"
     if early:
         cnt += (", before the month began" if len(dec) == 1 else ", both before the month began" if early == len(dec) == 2

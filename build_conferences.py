@@ -51,12 +51,55 @@ def conf_slug(code):
     return re.sub(r"\s+", "-", str(code or "").strip())
 
 
+def label(c):
+    """The short name shown for one edition. 2027-01-01 (red team, PR 1071): the molecular-targets meeting alternates
+    between two organisers. 2026 is EORTC's own "ENA 2026"; 2027 is the AACR-NCI-EORTC International Conference, which
+    AACR never calls ENA. Both keep the code ENA (one page, /conference/ENA, one presenter mapping); an edition whose
+    organiser uses another name carries it as "label"."""
+    return str(c.get("label") or c["code"])
+
+
+def paren_name(name, c):
+    """'Name (CODE)'; an edition with its own label, already in its name, is not followed by it again."""
+    return name if c.get("label") and label(c).lower() in name.lower() else f"{name} ({label(c)})"
+
+
 def name_year(c):
     """'ESMO Congress' + 2027 -> 'ESMO Congress 2027'; a name that already carries its year stays as it is.
     2026-12-16 (SEO thread): ESMO, ESMO Asia and ECTRIMS read 'ESMO Congress 2027 2027' in the title snippet,
     h1, breadcrumb, FAQ and this hub, because conferences.json names them with the year."""
     name, year = str(c.get("name") or c.get("code") or ""), str(c.get("start") or "")[:4]
     return name if (not year or re.search(r"\b" + re.escape(year) + r"\b", name)) else f"{name} {year}"
+
+
+# 2027-01-01 (Search Console, rich results report on /conference/WORLD and /conference/ASCO-GU): the Event had no
+# description and no address. Both come from what conferences.json already holds from the organiser (dates, city, venue)
+# and the focus line the page prints. Organizer is left out: we hold no sourced organiser name, and the organisers'
+# own pages often don't state one. offers, performer and image are left out too: nothing we hold.
+ISO_COUNTRY = {"UK": "GB"}   # addressCountry takes ISO 3166-1 codes; the other countries in the file already are
+
+
+def event_location(c):
+    """The Event's Place: the venue where the organiser names one, else the city, with a PostalAddress of the city."""
+    city = str(c.get("city") or "").strip()
+    place, _, country = (x.strip() for x in city.rpartition(","))
+    loc = {"@type": "Place", "name": c.get("venue") or city}
+    if place and re.fullmatch(r"[A-Z]{2}", country):
+        loc["address"] = {"@type": "PostalAddress", "addressLocality": place,
+                          "addressCountry": ISO_COUNTRY.get(country, country)}
+    return loc
+
+
+def event_description(c):
+    """One sentence of held facts: the meeting, its dates, where, and its field."""
+    where = f" in {c['city']}" if c.get("city") else ""
+    at = f" at {c['venue']}" if c.get("venue") else ""
+    a, b = dt.date.fromisoformat(c["start"]), dt.date.fromisoformat(c["end"])
+    first = f"{a:%B} {a.day}"
+    days = (f"is on {first}, {a.year}" if a == b else
+            f"runs {first} to {b.day}, {b.year}" if (a.year, a.month) == (b.year, b.month) else
+            f"runs {first} to {b:%B} {b.day}, {b.year}")
+    return f"{name_year(c)} {days}{where}{at}." + (f" Field: {c['focus']}." if c.get("focus") else "")
 
 
 def _hub_exists(tk):
@@ -327,10 +370,10 @@ def render(data, by_code, today):
             # internal link at all, so "aasld 2026 dates" (Bing, position 8.8) could only land on
             # this hub. Link the card to its page when the page exists.
             + (f'<div><a href="/conference/{esc(conf_slug(c["code"]))}" style="text-decoration:none">'
-               f'<b class="lit" style="color:#eef4fc;font-size:15px">{esc(c["code"])}</b> '
+               f'<b class="lit" style="color:#eef4fc;font-size:15px">{esc(label(c))}</b> '
                f'<span style="color:#dce7f7;font-size:14px">{esc(name_year(c))}</span></a></div>'
                if os.path.exists(os.path.join(SITE, "conference", conf_slug(c["code"]), "index.html")) else
-               f'<div><b class="lit" style="color:#eef4fc;font-size:15px">{esc(c["code"])}</b> '
+               f'<div><b class="lit" style="color:#eef4fc;font-size:15px">{esc(label(c))}</b> '
                f'<span style="color:#dce7f7;font-size:14px">{esc(c["name"])}</span></div>')
             + f'<div class="lit" style="font-size:12.5px;color:var(--mut2)">'
             f'{esc(pretty(c["start"], c["end"]))}'
@@ -355,13 +398,12 @@ def render(data, by_code, today):
           "numberOfItems": len(confs),
           "itemListElement": [
               {"@type": "ListItem", "position": i + 1,
-               "item": {"@type": "Event", "name": f'{c["name"]} ({c["code"]})',
+               "item": {"@type": "Event", "name": paren_name(c["name"], c),
                         "startDate": c["start"], "endDate": c["end"],
                         "eventStatus": "https://schema.org/EventScheduled",
                         "eventAttendanceMode":
                             "https://schema.org/OfflineEventAttendanceMode",
-                        "location": {"@type": "Place", "name": c["city"],
-                                     "address": c["city"]},
+                        "location": event_location(c), "description": event_description(c),
                         "url": c["source"]}}
               for i, c in enumerate(confs)]}
 

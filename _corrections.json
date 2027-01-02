@@ -4287,6 +4287,27 @@
   },
   {
    "date": "2027-01-01",
+   "page": "/conference/ENA",
+   "was": "The page and the conference hub called the October 26 to 30, 2027 meeting in Chicago \"ENA 2027\". ENA is EORTC's name for its own symposium (ENA 2026 was in Barcelona); the 2027 meeting is the AACR-NCI-EORTC International Conference on Molecular Targets and Cancer Therapeutics, which the American Association for Cancer Research runs under that name.",
+   "now": "The 2027 edition is labelled AACR-NCI-EORTC 2027. Its dates and city were right and are unchanged.",
+   "source": "https://www.aacr.org/meeting/aacr-nci-eortc-international-conference-molecular-targets-and-cancer-therapeutics/"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-approval-decisions-this-week",
+   "was": "The weekly page said no tracked company had reported a clinical readout in the week of December 28. Oculis had reported topline results from PREDICT-1, its dry eye trial of licaminlimab, on December 31, and the result was already on our readout pages. The weekly list read only one of the two ways our data marks a reported readout.",
+   "now": "The list reads both, and shows the Oculis readout with its date.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-decisions-today",
+   "was": "/fda-decisions-today dated each recent FDA decision by the day the company announced it, with no \"announced\" label, where the FDA's own record gives an earlier action day. It listed the Praxis relutrigine Complete Response Letter (PRAX) under December 15, 2026, the Takeda Entyvio approval (TAK) under December 21, 2026 and the Novartis Khondaya approval (NVS) under December 15, 2026.",
+   "now": "Each decision is listed under the FDA's own action day, with the company's announcement day in brackets where it differs: PRAX December 14, 2026 (announced December 15), TAK December 18, 2026 (announced December 21), NVS December 14, 2026 (announced December 15). \"Decided today\" and \"this week\" count by the FDA's day. A decision dated only by the company's announcement still reads \"announced\".",
+   "source": "FDA Complete Response Letter for NDA 221226, signed 12/14/2026: https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf ; FDA approval letter for BLA 125476/S-067 and BLA 761133/S-015, signed 12/18/2026: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/125476Orig1s067;761133Orig1s015ltr.pdf ; FDA Novel Drug Approvals for 2026, no. 59, Khondaya, 12/14/2026: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+  },
+  {
+   "date": "2027-01-01",
    "page": "/calendar/pdufa.ics",
    "was": "The PDUFA calendar feed (/calendar/pdufa.ics, and the same entries in the per-ticker feeds under /calendar/ticker/) put each FDA decision on the day the sponsor announced it, until January 1, 2027. Where the FDA acted a day or more earlier, a calendar app showing only titles gave the wrong day: the Praxis relutrigine CRL sat on December 15, 2026 though the FDA's letter is dated December 14; Takeda's pediatric ENTYVIO approval sat on December 21 though the FDA's letter is dated December 18; Novartis's Khondaya approval sat on December 15 though the FDA approved it on December 14. Twelve decisions in the feed were affected. /calendar.ics placed the Khondaya entry on December 15 the same way.",
    "now": "Each decided entry sits on the FDA's own action day wherever an FDA letter or record gives one, and its notes name the announcement day (\"The FDA acted on December 14, 2026; announced December 15, 2026.\") and the FDA record for the day. A decision known only from the sponsor's announcement stays on that day, and its title now says \"FDA decision announced\". Each entry keeps its calendar id, so a subscriber's calendar moves the existing entry rather than adding a second one.",
@@ -4298,6 +4319,13 @@
    "was": "The keyed Pro calendar feed (/api/v1/calendar.ics) put three FDA approvals whose sponsors stated no PDUFA goal date on the day the approval was announced, or on the first trading day after it, until January 1, 2027, though the FDA acted a day earlier: Novartis's Khondaya (ianalumab-bdux) sat on December 15, 2026 though the FDA approved it on December 14; Merck's Lipfendra (enlicitide) sat on July 16, 2026 though the FDA's approval letter is dated July 15; UCB's KYGEVVI (doxecitine and doxribtimine) sat on November 4, 2025 though the FDA's approval letter is dated November 3.",
    "now": "Each of these entries sits on the FDA's own action day, and its notes name that day and the FDA record for it. A decision known only from the sponsor's announcement would stay on that day with a title that says \"FDA decision announced\" (none in the feed today). Each entry keeps its calendar id and now carries a SEQUENCE number that rises when the entry changes, so a subscriber's calendar moves the existing entry rather than adding a second one. The free feeds (/calendar/pdufa.ics, /calendar.ics and the per-ticker feeds) were corrected the same way the same day.",
    "source": "FDA Novel Drug Approvals for 2026, no. 59, Khondaya (ianalumab-bdux), approval date 12/14/2026: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026 ; FDA approval letter to Merck Sharp & Dohme, NDA 220848 (Lipfendra), signed 07/15/2026: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220848Orig1s000ltr.pdf ; FDA approval letter to UCB, NDA 219792 (Kygevvi), signed 11/03/2025: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/login",
+   "was": "Four contact points named pdufa.bio addresses that no one reads, not the site's working contact mailbox: the sign-in page's error message (shown when sign-in email is not set up), the Pro waitlist service's error message (shown when its storage is down), the contact line in /llms.txt and the contact line in /.well-known/security.txt. A note sent to any of them would have gone unanswered.",
+   "now": "All four name the site's working contact mailbox, info at pdufa.bio.",
+   "source": "pdufa.bio mailbox list, January 2, 2027"
   }
  ],
  "legacy": [
