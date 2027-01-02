@@ -186,6 +186,15 @@
   "record": "NDA 217370",
   "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217370"
  },
+ "ALC-2026-10-16": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102g_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2026-10-16",
+  "name": "Brytly (apraclonidine)",
+  "oc": "Approved",
+  "record": "NDA 220341 original application",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220341Orig1s000ltr.pdf"
+ },
  "ALDX-2025-04-03": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
   "checked": "2026-11-18",
@@ -1245,6 +1254,15 @@
   "oc": "Approved",
   "record": "NDA 211241",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211241Orig1s000ltr.pdf"
+ },
+ "FMS-2026-10-21": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102g_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2026-10-19",
+  "name": "Cienby (sodium citrate)",
+  "oc": "Approved",
+  "record": "NDA 219455 original application",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219455Orig1s000ltr.pdf"
  },
  "GILD-2025-06-18": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
@@ -2399,6 +2417,33 @@
    "insulin"
   ]
  },
+ "NVO-2026-10-23": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102g_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2026-10-23",
+  "name": "Awiqli (insulin icodec-abae)",
+  "oc": "Approved",
+  "record": "BLA 761326 supplement 1",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761326Orig1s001ltr.pdf"
+ },
+ "NVO-2026-11-20": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102g_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2026-11-20",
+  "name": "Sogroya (somapacitan-beco)",
+  "oc": "Approved",
+  "record": "BLA 761156 supplement 16",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s016,s017ltr.pdf"
+ },
+ "NVO-2026-12-02": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102g_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2026-12-02",
+  "name": "Ozempic tablets (oral semaglutide)",
+  "oc": "Approved",
+  "record": "NDA 213051 supplement 32",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032,%20213051Orig1s035ltr.pdf"
+ },
  "NVS-2025-04-03": {
   "basis": "misfiled-page fix 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -3175,6 +3220,15 @@
    "venglustat"
   ]
  },
+ "SNY-2026-12-22": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102g_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2026-12-18",
+  "name": "Cablivi (caplacizumab-yhdp)",
+  "oc": "Approved",
+  "record": "BLA 761112 supplement 22",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761112Orig1s022ltr.pdf"
+ },
  "SPRY-2025-03-05": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -3332,6 +3386,15 @@
    "dexmedetomidine"
   ]
  },
+ "TFX-2026-07-29": {
+  "basis": "OMW 2027-01-02: FDA CBER record read (apply_0102g_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2026-07-29",
+  "name": "EZPLAZ (freeze dried plasma)",
+  "oc": "Approved",
+  "record": "STN 125702/0, a CBER original BLA approval",
+  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-approvals"
+ },
  "TLX-2025-03-21": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -3383,6 +3446,15 @@
    "FILSPARI",
    "sparsentan"
   ]
+ },
+ "UCBJY-2026-10-16": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102g_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2026-10-15",
+  "name": "Zilbrysq (zilucoplan)",
+  "oc": "Approved",
+  "record": "NDA 216834 supplement 15",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216834Orig1s015ltr.pdf"
  },
  "UNCY-2025-06-30": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
