@@ -1,0 +1,101 @@
+{
+ "what": "The size of pdufa.bio's run-up study at the end of each day it changed, with the share of its decisions that were approvals, since the November 20, 2026 re-check.",
+ "page": "https://www.pdufa.bio/runup-by-year",
+ "sizes": [
+  {
+   "date": "2026-11-20",
+   "n": 1124,
+   "approval_rate": 87.1
+  },
+  {
+   "date": "2026-11-21",
+   "n": 1130,
+   "approval_rate": 86.7
+  },
+  {
+   "date": "2026-11-25",
+   "n": 1136,
+   "approval_rate": 86.6
+  },
+  {
+   "date": "2026-11-26",
+   "n": 1147,
+   "approval_rate": 86.7
+  },
+  {
+   "date": "2026-11-27",
+   "n": 1149,
+   "approval_rate": 86.5
+  },
+  {
+   "date": "2026-12-02",
+   "n": 1150,
+   "approval_rate": 86.5
+  },
+  {
+   "date": "2026-12-06",
+   "n": 1153,
+   "approval_rate": 86.6
+  },
+  {
+   "date": "2026-12-08",
+   "n": 1154,
+   "approval_rate": 86.6
+  },
+  {
+   "date": "2026-12-15",
+   "n": 1159,
+   "approval_rate": 86.5
+  },
+  {
+   "date": "2026-12-17",
+   "n": 1160,
+   "approval_rate": 86.5
+  },
+  {
+   "date": "2026-12-20",
+   "n": 1162,
+   "approval_rate": 86.4
+  },
+  {
+   "date": "2026-12-22",
+   "n": 1160,
+   "approval_rate": 86.5
+  },
+  {
+   "date": "2026-12-23",
+   "n": 1164,
+   "approval_rate": 86.4
+  },
+  {
+   "date": "2026-12-24",
+   "n": 1165,
+   "approval_rate": 86.4
+  },
+  {
+   "date": "2026-12-25",
+   "n": 1171,
+   "approval_rate": 86.4
+  },
+  {
+   "date": "2026-12-26",
+   "n": 1177,
+   "approval_rate": 86.5
+  },
+  {
+   "date": "2026-12-27",
+   "n": 1178,
+   "approval_rate": 86.5
+  },
+  {
+   "date": "2026-12-31",
+   "n": 1228,
+   "approval_rate": 86.8
+  },
+  {
+   "date": "2027-01-01",
+   "n": 1232,
+   "approval_rate": 86.7
+  }
+ ]
+}

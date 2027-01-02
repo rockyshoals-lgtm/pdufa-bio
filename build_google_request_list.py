@@ -51,7 +51,7 @@ BING = os.path.join(HERE, "_bing_page_demand.json")
 STATUS = os.path.join(HERE, "_google_index_status.json")
 DEMAND_DAYS = 45
 AHEAD_DAYS = 120
-HUBS = ["/calendar", "/decisions/2026", "/fda-decisions-today", "/crl", "/research/fda-decision-timing", "/runup-by-year",
+HUBS = ["/calendar", "/decisions/2026", "/fda-decisions-today", "/crl", "/research/fda-decision-timing", "/research/fda-decision-timing/2027", "/runup-by-year",
         "/fda-approval-decisions-this-week", "/calendar/2027", "/readouts/oncology", "/sitemap", "/fda-approval-letters"]
 N = 10
 # Tier 0 (2026-12-17, David "Add it"): pages Google has indexed but whose facts changed, so the indexed copy is stale.

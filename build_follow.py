@@ -46,6 +46,7 @@ sys.path.insert(0, HERE)
 import build_upcoming_csv as U  # noqa: E402
 import build_pdufa_ics as P  # noqa: E402
 import build_calendar_feed as F  # noqa: E402
+import ics_seq  # noqa: E402
 
 BASE = "https://www.pdufa.bio"
 FEED_DIR = os.path.join(SITE, "calendar", "ticker")
@@ -162,7 +163,12 @@ def company_of(rows):
     return names
 
 
-def feed_text(t, company, events, hub=""):
+def feed_text(t, company, events, hub="", prev=None):
+    """The feed for ticker t. 2027-01-02 (OMW): each event's SEQUENCE and LAST-MODIFIED come from the published feed
+    (ics_seq.py; `prev` defaults to the file already at /calendar/ticker/{t}.ics), so a changed entry's SEQUENCE rises
+    by one and an ordinary rebuild changes neither."""
+    if prev is None:
+        prev = ics_seq.previous(os.path.join(FEED_DIR, t + ".ics"))
     who = f"{company} ({t})" if company else t
     hub = hub or f"/ticker/{t}"
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//pdufa.bio//ticker catalysts//EN", "CALSCALE:GREGORIAN",
@@ -175,7 +181,7 @@ def feed_text(t, company, events, hub=""):
          "X-WR-TIMEZONE:America/New_York", "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"]
     L += VTIMEZONE
     for _k, lines in sorted(events, key=lambda x: x[0]):
-        L += lines
+        L += ics_seq.stamp(lines, prev, P.STAMP)
     L.append("END:VCALENDAR")
     return "\r\n".join(F.fold(x) for x in L) + "\r\n"
 
@@ -470,6 +476,21 @@ def home_follow(doc, have_feed, redir):
     return base[:s] + blk + base[s:], ticks
 
 
+def pro_feed_state():
+    """2027-01-02 (OMW): the keyed Pro feed /api/v1/calendar.ics is built per request, so its SEQUENCE and LAST-MODIFIED
+    come from a state file written here, from the final dataset, beside the free per-ticker feeds:
+    build_pro_ics_seq.mjs (node). Without node the state stays as committed, and the function serves one above the
+    stored SEQUENCE for any entry whose content changed since (_ics_pro.stamp), the same on every request."""
+    import subprocess
+    try:
+        r = subprocess.run(["node", os.path.join(HERE, "build_pro_ics_seq.mjs")], capture_output=True, timeout=120,
+                           cwd=HERE)
+        msg = (r.stdout or r.stderr).decode("utf-8", "replace").strip().splitlines()
+        print(msg[-1] if msg else f"build_pro_ics_seq.mjs exited {r.returncode}")
+    except Exception as ex:  # noqa: BLE001
+        print(f"Pro feed SEQUENCE state not refreshed: {ex}")
+
+
 def main(dry=False):
     rows = U.load_rows()
     today = U.eastern_today()
@@ -497,6 +518,8 @@ def main(dry=False):
             if not dry:
                 io.open(f, "w", encoding="utf-8", newline="").write(txt)
     have_feed = set(tickers) if TICKER_FEEDS else set()
+    if not dry:
+        pro_feed_state()
 
     # 2. page blocks
     placed = {"hub": 0, "pdufa": 0, "decision": 0}

@@ -4315,10 +4315,38 @@
   },
   {
    "date": "2027-01-02",
+   "page": "/api/v1/calendar.ics",
+   "was": "The keyed Pro calendar feed (/api/v1/calendar.ics) put three FDA approvals whose sponsors stated no PDUFA goal date on the day the approval was announced, or on the first trading day after it, until January 2, 2027, though the FDA acted a day earlier: Novartis's Khondaya (ianalumab-bdux) sat on December 15, 2026 though the FDA approved it on December 14; Merck's Lipfendra (enlicitide) sat on July 16, 2026 though the FDA's approval letter is dated July 15; UCB's KYGEVVI (doxecitine and doxribtimine) sat on November 4, 2025 though the FDA's approval letter is dated November 3.",
+   "now": "Each of these entries sits on the FDA's own action day, and its notes name that day and the FDA record for it. A decision known only from the sponsor's announcement would stay on that day with a title that says \"FDA decision announced\" (none in the feed today). Each entry keeps its calendar id and now carries a SEQUENCE number that rises when the entry changes, so a subscriber's calendar moves the existing entry rather than adding a second one. The free feeds (/calendar/pdufa.ics, /calendar.ics and the per-ticker feeds) were corrected the same way the same day.",
+   "source": "FDA Novel Drug Approvals for 2026, no. 59, Khondaya (ianalumab-bdux), approval date 12/14/2026: https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026 ; FDA approval letter to Merck Sharp & Dohme, NDA 220848 (Lipfendra), signed 07/15/2026: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220848Orig1s000ltr.pdf ; FDA approval letter to UCB, NDA 219792 (Kygevvi), signed 11/03/2025: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219792Orig1000ltr.pdf"
+  },
+  {
+   "date": "2027-01-02",
    "page": "/login",
    "was": "Four contact points named pdufa.bio addresses that no one reads, not the site's working contact mailbox: the sign-in page's error message (shown when sign-in email is not set up), the Pro waitlist service's error message (shown when its storage is down), the contact line in /llms.txt and the contact line in /.well-known/security.txt. A note sent to any of them would have gone unanswered.",
    "now": "All four name the site's working contact mailbox, info at pdufa.bio.",
    "source": "pdufa.bio mailbox list, January 2, 2027"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/decisions/2025",
+   "was": "The 2025 decisions page linked our 2026 decision timing study as the page that counts the 2025 decisions against their goal dates. That study counts 2026 only.",
+   "now": "It links the count of decisions since January 2024, which holds the 2025 decisions: 122 counted, 76 before the goal date, 37 on it and 9 after it.",
+   "source": "https://www.pdufa.bio/research/fda-decision-timing/since-2024"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/earnings/SLGL",
+   "was": "The SLGL earnings page named the company Sol-Gel Technologies. The company changed its corporate name to Sol-Gel Therapeutics Ltd., and its shares began trading on Nasdaq under the new name on December 31, 2026.",
+   "now": "It names the company Sol-Gel Therapeutics Ltd. The ticker stays SLGL, as the company's release says.",
+   "source": "Sol-Gel Form 6-K, exhibit 99.1, December 30, 2026: https://www.sec.gov/Archives/edgar/data/1684693/000117891326005937/exhibit_99-1.htm"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/decisions",
+   "was": "The decisions archive, and its 2025 and 2026 pages, still carried a paragraph written in August 2026: that 307 records had their outcome inferred from the share price, and that the verified 2025 records were 24 CRLs and no approvals. Neither had been true since the records were sourced; the 2025 page lists 205 approvals and 32 CRLs.",
+   "now": "The paragraph says what the archive is: the decisions this site tracked and could source, with a Complete Response Letter added once the company or the FDA has made it public, so a share worked out from it describes our records and not the FDA.",
+   "source": "https://www.pdufa.bio/decisions/2025"
   }
  ],
  "legacy": [

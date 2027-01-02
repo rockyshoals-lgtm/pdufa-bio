@@ -114,14 +114,19 @@ def year_page(template, year, rows):
         doc = re.sub(rf"<!--{k}:BEGIN-->.*?<!--{k}:END-->", "", doc, flags=re.S)
     doc = re.sub(r'<script type="application/ld\+json"[^>]*>\{"@context":"https://schema.org","@type":"FAQPage".*?</script>',
                  "", doc, flags=re.S)
-    tp = os.path.join(SITE, "research", "fda-decision-timing", "index.html")
-    if os.path.exists(tp):
-        t = io.open(tp, encoding="utf-8").read()
-        if f"in {year}" in t or f" {year} " in t:
-            link = (f'<!--TIMINGLINK:BEGIN--><div class="card" style="margin:10px 0">Early, on the day or late: '
-                    f'<a href="/research/fda-decision-timing">FDA decision timing</a> counts the {year} decisions whose '
-                    f'goal date and action date are both stated in a document we link.</div><!--TIMINGLINK:END-->')
-            doc = doc.replace("<!--LEDE:END-->", "<!--LEDE:END-->" + link, 1)
+    # 2027-01-01: every year linked /research/fda-decision-timing, which counts 2026 only, so /decisions/2025 told
+    # readers that page counts 2025 decisions. 2026 keeps it, 2024 and 2025 go to the since-2024 census, and a later
+    # year to its own running count (build_decision_timing_year.py), which puts its line here itself (TIMINGRUN).
+    href = ("/research/fda-decision-timing" if year == "2026" else
+            "/research/fda-decision-timing/since-2024" if year in ("2024", "2025") else "")
+    if href and os.path.exists(os.path.join(SITE, *href.strip("/").split("/"), "index.html")):
+        link = (f'<!--TIMINGLINK:BEGIN--><div class="card" style="margin:10px 0">Early, on the day or late: '
+                f'<a href="{href}">FDA decision timing</a> counts the {year} decisions whose '
+                f'goal date and action date are both stated in a document we link.</div><!--TIMINGLINK:END-->')
+        doc = doc.replace("<!--LEDE:END-->", "<!--LEDE:END-->" + link, 1)
+    # the running count belongs to the current year, not to a finished one
+    if int(year) < 2027:
+        doc = re.sub(r"<!--TIMINGRUN:BEGIN-->.*?<!--TIMINGRUN:END-->", "", doc, flags=re.S)
     crumbs = ('{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": ['
               '{"@type": "ListItem", "position": 1, "name": "FDA Decisions", "item": "' + BASE + '/decisions"}, '
               '{"@type": "ListItem", "position": 2, "name": "' + year + '", "item": "' + BASE + '/decisions/' + year + '"}]}')

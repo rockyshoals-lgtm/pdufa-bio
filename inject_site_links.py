@@ -79,6 +79,8 @@ SITE_LINKS = [
     # 2026-11-26: Google URL Inspection: /research/fda-decision-timing/since-2024 "Discovered - currently not indexed",
     # referring page "None detected"; it had 2 inbound links site-wide (the study hub and /sitemap)
     ("Early or late since 2024", "/research/fda-decision-timing/since-2024"),
+    # 2027-01-01: this year's running count (build_decision_timing_year.py)
+    ("Early or late in 2027", "/research/fda-decision-timing/2027"),
     ("Run-up study", "/runup-by-year"), ("FDA approval rate", "/fda-approval-rate"), ("Oncology readouts", "/readouts/oncology"),
     # 2026-11-26 (moat: earnings dates): the new /earnings hub, linked site-wide so its company pages sit 2 clicks from /
     ("Earnings dates", "/earnings"),
@@ -108,7 +110,7 @@ SITE_GROUPS = [
                    "/research/fda-approval-weekdays", "/devices/decisions"]),
     ("CRLs", ["/crl", "/crl/facts", "/crl/companies", "/crl/review-clock", "/learn/what-is-a-crl"]),
     ("Trials", ["/readouts", "/readouts/oncology", "/conferences", "/clinical-trial-success-rates"]),
-    ("Studies and data", ["/research/fda-decision-timing", "/research/fda-decision-timing/since-2024", "/runup-by-year", "/coverage", "/changes", "/corrections",
+    ("Studies and data", ["/research/fda-decision-timing", "/research/fda-decision-timing/since-2024", "/research/fda-decision-timing/2027", "/runup-by-year", "/coverage", "/changes", "/corrections",
                           "/llms.txt"]),
 ]
 SITE_LAST = "/sitemap"   # "All pages" closes the block on a line of its own

@@ -70,6 +70,11 @@ def facts():
     f["s_n"], f["s_last"], f["s_early"], f["s_on"], f["s_late"] = m4.groups()
     (f["s_blind"], f["s_late_crl"], f["s_late_n"], f["s_early_crl"], f["s_early_n"], f["s_on_crl"],
      f["s_on_n"]) = m5.groups()
+    # 2027-01-01: this year's running count, in the words its own page and the decision pages use
+    import build_decision_timing_year as Y
+    from site_dates import eastern_today
+    f["run_year"] = eastern_today().year
+    f["run_txt"], f["run_path"] = Y.run_line(Y.data(f["run_year"], eastern_today().isoformat()), f["run_year"])
     crl = json.load(io.open(os.path.join(HERE, "_crl_capture_series.json"), encoding="utf-8"))
     last = crl["rows"][-1]
     f["crl_total"], f["crl_approved"] = last["total"], last["approved"]
@@ -248,8 +253,11 @@ the price move. /decisions publishes how many of each there are.
   day, announcement day, margin and the source URL of each date, versioned by row count:
   /research/fda-decision-timing/fda-decision-timing-2026-v{f['t_n']}.csv (always-current copy:
   /research/fda-decision-timing/fda-decision-timing-2026.csv; earlier versions stay at their own addresses).
-  Cite as "pdufa.bio, FDA decision timing 2026 (v{f['t_n']})". The counts grow as decisions are added;
-  an older page copy quoting a smaller census (for example v32) is superseded by the figures above.
+  Cite as "pdufa.bio, FDA decision timing 2026 (v{f['t_n']})". 2026 is a finished year; an older copy quoting a
+  smaller count (for example 48 decisions, 34 early) is superseded by the figures above. Every earlier size with its
+  date: /research/fda-decision-timing/versions.json
+- FDA decision timing, {f['run_year']}, running count, rebuilt daily: {f['run_txt']}
+  ({f['run_path']}, rows at /research/fda-decision-timing/fda-decision-timing-{f['run_year']}.csv)
 - FDA decision timing since January 2024: of **{f['s_n']}** FDA decisions dated January 1, 2024
   through {f['s_last']} with a goal date and an action date each tied to a document, **{f['s_early']}** came
   before the PDUFA goal date in effect, **{f['s_on']}** on it and **{f['s_late']}** after it. Among the {f['s_blind']} decisions
@@ -314,7 +322,8 @@ All readouts by month: https://www.pdufa.bio/readouts
 - /readouts - clinical trial readouts, by month
 - /conferences - medical conference presentations by US-listed sponsors
 - /conferences/abstract-dates - every upcoming abstract submission deadline, acceptance notice and abstract release for the medical meetings whose organiser publishes them, in date order, each from the organiser's own page
-- /research/fda-decision-timing - does the FDA decide early? Sourced cases only
+- /research/fda-decision-timing - does the FDA decide early? The finished count for 2026, sourced cases only
+- {f['run_path']} - this year's running count of FDA decisions before, on or after the goal date, rebuilt daily, with the decisions that wait for an FDA record (CSV)
 - /research/fda-decision-timing/since-2024 - every sourced FDA decision since January 2024: early, on the goal date or late, by year, with CRL counts by timing, extended goal dates shown against both dates, weekend and holiday goal dates, every excluded candidate counted by reason (CSV)
 - /research/fda-letter-signing-times - the hour of day (US Eastern time) and weekday of the last FDA e-signature on every released Complete Response Letter whose signature page prints a time (2019 on), the share signed at or after 4 PM and on Fridays, by year, set beside the same counts on the FDA's 2025 and 2026 original approval letters, with how the stamps' time zone was checked (CSV)
 - /research/fda-decisions-2026 - 2026 in review: goal-date extensions announced in 2026 and how they ended, sourced decisions before, on or after the goal date, the FDA's novel drug approvals as last read, the CRLs the FDA released for 2026, and the FDA decisions pdufa.bio tracked (its own set, not every FDA action); every figure counted at build time.

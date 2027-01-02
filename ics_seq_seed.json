@@ -1,0 +1,24 @@
+{
+ "_note": "Read by ics_seq.py (2027-01-02, OMW 0102d). The calendar events PR 1079 changed (merged as #1082, commit 71294544, 2027-01-02 04:12:48 UTC): 12 decisions moved to the FDA's action day and 5 retitled \"FDA decision announced\" in /calendar/pdufa.ics and the per-ticker feeds (same UIDs), and the NVS Khondaya entry moved in /calendar.ics. UIDs derived by diffing the feeds built from 49caf4c3 (main before #1082) and 71294544. Where the published copy of one of these events has no SEQUENCE line, it gets at least this SEQUENCE and LAST-MODIFIED last_modified (UTC), so calendar apps that go by SEQUENCE move it even when the placement was published before SEQUENCE existed. Once a published copy carries SEQUENCE, this file is not read for it.",
+ "last_modified": "20270102T041248Z",
+ "seq": {
+  "pdufa-06af54a17e9486f17c6a@pdufa.bio": 1,
+  "pdufa-2935fc7b6cfbd6bcd8a5@pdufa.bio": 1,
+  "pdufa-3b9f025b940f27cfec3b@pdufa.bio": 1,
+  "pdufa-477cc93467ddd2c841b1@pdufa.bio": 1,
+  "pdufa-4afd1c67d6c5afe4bbd6@pdufa.bio": 1,
+  "pdufa-548a2f23299867dbd386@pdufa.bio": 1,
+  "pdufa-64c0d18f28246a9e88e6@pdufa.bio": 1,
+  "pdufa-6a7962da679b781456ee@pdufa.bio": 1,
+  "pdufa-7121b51494c7b0182dfd@pdufa.bio": 1,
+  "pdufa-80dfb113c6ec9f91aefa@pdufa.bio": 1,
+  "pdufa-81c1ccc4568c933790ad@pdufa.bio": 1,
+  "pdufa-882aadd5e85e9cb78c75@pdufa.bio": 1,
+  "pdufa-9cec143f8c66fb6b6fff@pdufa.bio": 1,
+  "pdufa-a9a6b40c50e8ad2f64d7@pdufa.bio": 1,
+  "pdufa-b718f8a767c17cf6c6ce@pdufa.bio": 1,
+  "pdufa-e4cf862e5b443ef51156@pdufa.bio": 1,
+  "pdufa-f35f3adcdf44184f79d5@pdufa.bio": 1,
+  "pdufa_nvs_2026-12-15_khondaya_sjogrens@pdufa.bio": 1
+ }
+}
