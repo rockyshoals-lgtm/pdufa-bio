@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""apply_0102k_readouts.py -- 42 company-stated 2027 readouts pdufa.bio did not list, and one duplicate removed (Jan 2, 2027 ET).
+"""apply_0102k_readouts.py -- 40 company-stated 2027 readouts pdufa.bio did not list, and one duplicate removed (Jan 2, 2027 ET).
 
 Companies whose 2027 readouts were missing: most had no row on the site at all. Found by checking company releases,
 SEC filings and decks name by name on Jan 2, 2027.
