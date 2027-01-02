@@ -40,6 +40,13 @@ def main():
         if r.get("type") != "Readout" or str(r.get("st", "")).lower() != "reported":
             continue
         review = str((r.get("_d") or {}).get("review") or "")
+        if (r.get("_d") or {}).get("oc_by_hand") and r.get("oc"):
+            # 2027-01-02 (upkeep red team of PR 1101): a release that reports one dose meeting the primary endpoint
+            # and another showing no difference from placebo, without the words "did not meet", matched only the
+            # "met" rule, so the build served Immunovant's "Met primary endpoint (600 mg dose)" as a plain "Met
+            # primary endpoint". A row whose outcome was written by hand against the release, and says so in
+            # _d.oc_by_hand, keeps that outcome.
+            continue
         if SPLIT_MET.search(review) and re.search(RULES[0][0], review, re.I):
             # 2026-12-01 (live check): Novartis's RECHARGE release says "RECHARGE-2 met its primary endpoint" and
             # RECHARGE-1 "did not meet its primary endpoint". First-match-wins served the split as a plain "Did not
