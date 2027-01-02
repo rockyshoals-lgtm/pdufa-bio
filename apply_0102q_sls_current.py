@@ -35,7 +35,7 @@ LETTER = "https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/tm2
 
 COMMON = [
     ('<div class="big">$138.3M</div><div class="note">Jun 30, 2026 (Q2 10-Q; was $71.8M at YE2025) &middot; $150M ATM unused</div>',
-     '<div class="big">$134.7M</div><div class="note">Sep 30, 2026 (Q3 10-Q; was $71.8M at YE2025) &middot; before the Nov 20 offering, about $161.8M net</div>'),
+     '<div class="big">$134.7M</div><div class="note">Sep 30, 2026 (Q3 10-Q; was $71.8M at YE2025) &middot; does not include the Nov 20 offering (about $161.8M net, after this date)</div>'),
     ('<div class="note">Q2 2026 net loss</div><div class="big">$9.6M</div><div class="note">vs $6.6M in Q2 2025 &middot; R&amp;D $6.3M (BLA prep)</div>',
      '<div class="note">Q3 2026 net loss</div><div class="big">$10.1M</div><div class="note">vs $6.8M in Q3 2025 &middot; R&amp;D $7.0M (BLA prep)</div>'),
     ('<div class="note">Next dated catalyst</div><div class="big" style="font-size:20px">SLS009 Ph2 topline</div><div class="note">Q4 2026 guidance (28 enrolled, Aug 11 8-K)</div>',
@@ -62,7 +62,7 @@ COMMON = [
     ('<h2>Primary sources</h2>\n<ul>\n',
      '<h2>Primary sources</h2>\n<ul>\n'
      f'<li><a href="{LETTER}">SEC 8-K Exhibit 99.1: shareholder letter (Dec 28, 2026)</a>: full REGAL data at a major medical meeting in mid-2027; BLA submission targeted within the first half of 2027; offering proceeds.</li>\n'
-     f'<li><a href="{G4}">SELLAS: SLS009 Group 4 preliminary Phase 2 data (Dec 14, 2026)</a>: 89% ORR (8/9) vs 40% (4/10) in TP53-mutated newly diagnosed AML.</li>\n'
+     f'<li><a href="{G4}">SELLAS: SLS009 Group 4 preliminary Phase 2 data (Dec 14, 2026)</a>: 89% response rate (8/9) with SLS009 added vs 40% (4/10) on aza/ven alone, among evaluable newly diagnosed patients with TP53-mutated AML.</li>\n'
      f'<li><a href="{JPM}">SELLAS: J.P. Morgan Healthcare Conference presentation (Dec 7, 2026)</a>: Jan 13, 2027, 12:45 PM ET.</li>\n'
      f'<li><a href="{CLOSE}">SELLAS: offering closed (Nov 20, 2026)</a>: 13,269,231 shares at $13.00, $172.5M gross, underwriters\' option exercised in full.</li>\n'
      f'<li><a href="{PRICE8K}">SEC Form 8-K, filed Nov 20, 2026 (Items 1.01, 8.01)</a>: underwriting agreement, 11,538,462 shares at $13.00 plus a 1,730,769-share option; about $161.8M net with the option.</li>\n'

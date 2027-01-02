@@ -365,7 +365,7 @@ forecasts, price targets, or recommendations anywhere on this page.</p>
 <div class="grid4">
   <div class="stat"><div class="note">REGAL events (deaths)</div><div class="big">78 / 80</div><div class="note">as of May 11, 2026 &middot; {DAYS_SINCE}d ago</div></div>
   <div class="stat"><div class="note">80th event announced?</div><div class="big" style="color:var(--gold)">Not yet</div><div class="note">company says it will announce it</div></div>
-  <div class="stat"><div class="note">Cash &amp; equivalents</div><div class="big">$134.7M</div><div class="note">Sep 30, 2026 (Q3 10-Q; was $71.8M at YE2025) &middot; before the Nov 20 offering, about $161.8M net</div></div>
+  <div class="stat"><div class="note">Cash &amp; equivalents</div><div class="big">$134.7M</div><div class="note">Sep 30, 2026 (Q3 10-Q; was $71.8M at YE2025) &middot; does not include the Nov 20 offering (about $161.8M net, after this date)</div></div>
   <div class="stat"><div class="note">{px_label}</div><div class="big">${last:.2f}{px_chg}</div><div class="note">52w closes ${lo52:.2f} to ${hi52:.2f} &middot; {lastd}{px_vol}{px_note}</div></div>
 </div>
 <div class="grid4">
@@ -572,7 +572,7 @@ without weighting. Neither column is a recommendation.</p>
 <h2>Primary sources</h2>
 <ul>
 <li><a href="https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/tm2632741d1_ex99-1.htm">SEC 8-K Exhibit 99.1: shareholder letter (Dec 28, 2026)</a>: full REGAL data at a major medical meeting in mid-2027; BLA submission targeted within the first half of 2027; offering proceeds.</li>
-<li><a href="https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/index.html">SELLAS: SLS009 Group 4 preliminary Phase 2 data (Dec 14, 2026)</a>: 89% ORR (8/9) vs 40% (4/10) in TP53-mutated newly diagnosed AML.</li>
+<li><a href="https://www.globenewswire.com/news-release/2026/12/14/3420712/0/en/index.html">SELLAS: SLS009 Group 4 preliminary Phase 2 data (Dec 14, 2026)</a>: 89% response rate (8/9) with SLS009 added vs 40% (4/10) on aza/ven alone, among evaluable newly diagnosed patients with TP53-mutated AML.</li>
 <li><a href="https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-to-Present-at-the-45th-Annual-J-P--Morgan-Healthcare-Conference/default.aspx">SELLAS: J.P. Morgan Healthcare Conference presentation (Dec 7, 2026)</a>: Jan 13, 2027, 12:45 PM ET.</li>
 <li><a href="https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Closing-of-Underwritten-Public-Offering-and-Full-Exercise-of-the-Underwriters-Option-to-Purchase-Additional-Shares/default.aspx">SELLAS: offering closed (Nov 20, 2026)</a>: 13,269,231 shares at $13.00, $172.5M gross, underwriters' option exercised in full.</li>
 <li><a href="https://www.sec.gov/Archives/edgar/data/1390478/000110465926130331/tm2630303d1_8k.htm">SEC Form 8-K, filed Nov 20, 2026 (Items 1.01, 8.01)</a>: underwriting agreement, 11,538,462 shares at $13.00 plus a 1,730,769-share option; about $161.8M net with the option.</li>

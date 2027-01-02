@@ -37,7 +37,7 @@ LOG = os.path.join(HERE, "_sls_activity.json")
 TICKER = "SLS"
 CIK = 1390478                      # SELLAS Life Sciences Group, Inc.
 IR_RSS = "https://ir.sellaslifesciences.com/rss/pressrelease.aspx"
-SEC_UA = {"User-Agent": os.environ.get("SEC_USER_AGENT", "pdufa.bio research contact@pdufa.bio")}
+SEC_UA = {"User-Agent": (os.environ.get("SEC_USER_AGENT", "").strip() or "pdufa.bio research contact@pdufa.bio")}
 WEB_UA = {"User-Agent": "Mozilla/5.0 (compatible; pdufa.bio/1.0; +https://www.pdufa.bio)"}
 
 # Forms that can carry something that matters to the REGAL story or the corporate situation.
