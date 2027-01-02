@@ -37,6 +37,7 @@ from site_dates import eastern_today  # noqa: E402
 B, E = "<!--DSRC:B-->", "<!--DSRC:E-->"
 BLOCK = re.compile(re.escape(B) + ".*?" + re.escape(E), re.S)
 NEXT_N = 12
+HOLD_HUBS = True   # see main(): /calendar and /calendar/{year} tables wait for the Jan 5/7/21 search reads
 MAXQ = 190
 MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
        "December"]
@@ -223,10 +224,17 @@ def main():
     today = eastern_today().isoformat()
     rs = [] if a.strip else rows(today)
     cal = os.path.join(SITE, "calendar")
-    jobs = [(os.path.join(cal, "index.html"), main_block(rs), ["<!--SEARCH:BEGIN-->"])]
+    # HOLD_HUBS (red team, Jan 1, 2027): /calendar and /calendar/{year} stay as they are until the search readings in
+    # handoff/search-plan.md are taken (home title and Google "pdufa calendar" on Jan 5; /calendar/2027 for "pdufa dates
+    # 2027" and "pdufa calendar 2027" on Jan 7 and Jan 21). A table at the top of either would confound those reads.
+    # Set HOLD_HUBS = False after the Jan 21 read, with the revert rule in search-plan.md recorded first. While held, the
+    # strip still removes any block already on those pages.
+    held = HOLD_HUBS and not a.strip
+    jobs = [(os.path.join(cal, "index.html"), "" if held else main_block(rs), ["<!--SEARCH:BEGIN-->"])]
     for y in sorted(d for d in os.listdir(cal) if re.fullmatch(r"\d{4}", d)):
         yp = os.path.join(cal, y, "index.html")
-        jobs.append((yp, year_block([r for r in rs if r["d"][:4] == y], y), ["<!--YFAQ:BEGIN-->", "<!--TICKERIDX:BEGIN-->"]))
+        jobs.append((yp, "" if held else year_block([r for r in rs if r["d"][:4] == y], y),
+                     ["<!--YFAQ:BEGIN-->", "<!--TICKERIDX:BEGIN-->"]))
         for i, mn in enumerate(MON, 1):
             jobs.append((os.path.join(cal, y, mn.lower(), "index.html"),
                          month_block([r for r in rs if r["d"][:7] == f"{y}-{i:02d}"], y, i),
