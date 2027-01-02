@@ -60207,7 +60207,7 @@ export default [
    "ta_basis": "indication named in company source: Non-active secondary progressive multiple sclerosis",
    "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K exhibit 99.1, accession 0001213900-26-114650) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json)."
   },
-  "oc": "Met dual primary endpoints"
+  "oc": "Met dual primary endpoints (PET endpoint met in the 50 ug arm, not the 100 ug arm)"
  },
  {
   "id": "readout_gmab_2026-10-23-rainfol02",
@@ -60280,42 +60280,6 @@ export default [
    "ta_basis": "indication named in company source: Relapsing or refractory eosinophilic granulomatosis with polyangiitis (EGPA)",
    "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K, accession 0001654954-26-010109) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json).",
    "nct_stated": "NCT05263934"
-  },
-  "oc": "Met primary endpoint"
- },
- {
-  "id": "readout_gsk_2026-10-26-artemis011",
-  "t": "GSK",
-  "company": "GSK plc",
-  "d": "2026-10-26",
-  "dp": "day",
-  "name": "risvutatug rezetecan (Ris-Rez) phase III ARTEMIS-011 in China (relapsed osteosarcoma)",
-  "type": "Readout",
-  "ta": "Oncology",
-  "cap": "",
-  "st": "Reported",
-  "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009141/a4463a.htm",
-  "ua": "2027-01-02T09:00:00Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Relapsed or progressed osteosarcoma after at least two prior lines of therapy (China)",
-   "market_cap_usd": null,
-   "program": "risvutatug rezetecan (Ris-Rez), with Hansoh Pharma",
-   "trial": "ARTEMIS-011 (pivotal phase III, China)",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009141/a4463a.htm",
-   "source": "company release (SEC filing)",
-   "readout_described": "topline / primary endpoint results",
-   "review": "GSK plc reported this readout on 2026-10-26: \u201cRis-Rez reduced risk of disease progression or death by 67% versus chemotherapy in patients with relapsed osteosarcoma in China\u201d (GSK release, \u201cIssued: 26 October 2026, London UK\u201d, no time printed; furnished on Form 6-K). Per the company, \u201cThe trial met its primary endpoint, demonstrating a statistically significant and clinically meaningful improvement\u201d. The trial was conducted by Hansoh Pharma in China; GSK holds rights outside mainland China, Hong Kong, Macau and Taiwan.",
-   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009141/a4463a.htm",
-   "accession": "0001654954-26-009141",
-   "date_history": [
-    {
-     "date": "2026-10-26",
-     "note": "created 2027-01-02 from the company's own release of 2026-10-26 reporting the readout"
-    }
-   ],
-   "ta_basis": "indication named in company source: Relapsed or progressed osteosarcoma after at least two prior lines of therapy (China)",
-   "red_team": "2027-01-02: found by an OMW sweep of SEC filings (EDGAR full text, 8-K and 6-K, Oct 1, 2026 to Jan 4, 2027); release read at its SEC exhibit (6-K, accession 0001654954-26-009141) and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the headline announces the result (no earlier topline release); the ticker still trades (no Form 25 or 15, not a target in acquisitions.json)."
   },
   "oc": "Met primary endpoint"
  },

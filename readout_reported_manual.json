@@ -2981,7 +2981,7 @@
    "t": "TLSA",
    "drug": "intranasal foralumab",
    "reported_date": "2026-11-02",
-   "outcome": "positive",
+   "outcome": "reported",
    "summary": "Tiziana Life Sciences, Ltd. reported this readout on 2026-11-02: “Tiziana Announces Positive Topline Results from Phase 2a INFORM-MS Trial of Intranasal Foralumab in Non-Active Secondary Progressive Multiple Sclerosis” (Tiziana release, “BOSTON, MA, November 2, 2026”, no time printed; furnished on Form 6-K). Per the company, “The randomized, double-blind, placebo-controlled trial met its dual primary endpoints.” The release also says: “The trial met its neuroinflammation endpoint (measured by TSPO-PET) in patients treated with 50 ug nasal foralumab.” It reports no statistically significant PET difference in the 100 ug arm.",
    "source_url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026114650/ea031046501ex99-1.htm",
    "guided_window": "",
@@ -3013,19 +3013,6 @@
    "guided_window": "",
    "trial": "OCEAN (phase III, NCT05263934)",
    "indication": "Relapsing or refractory eosinophilic granulomatosis with polyangiitis (EGPA)",
-   "note": "OMW 2027-01-02: Oct-Dec 2026 results the site never listed; red-teamed against the primary release"
-  },
-  {
-   "id": "readout_gsk_2026-10-26-artemis011",
-   "t": "GSK",
-   "drug": "risvutatug rezetecan (Ris-Rez), with Hansoh Pharma",
-   "reported_date": "2026-10-26",
-   "outcome": "positive",
-   "summary": "GSK plc reported this readout on 2026-10-26: “Ris-Rez reduced risk of disease progression or death by 67% versus chemotherapy in patients with relapsed osteosarcoma in China” (GSK release, “Issued: 26 October 2026, London UK”, no time printed; furnished on Form 6-K). Per the company, “The trial met its primary endpoint, demonstrating a statistically significant and clinically meaningful improvement”. The trial was conducted by Hansoh Pharma in China; GSK holds rights outside mainland China, Hong Kong, Macau and Taiwan.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495426009141/a4463a.htm",
-   "guided_window": "",
-   "trial": "ARTEMIS-011 (pivotal phase III, China)",
-   "indication": "Relapsed or progressed osteosarcoma after at least two prior lines of therapy (China)",
    "note": "OMW 2027-01-02: Oct-Dec 2026 results the site never listed; red-teamed against the primary release"
   },
   {

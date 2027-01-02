@@ -57,7 +57,8 @@ Rows (id, ticker, release day by the Eastern calendar, source):
     London UK": depemokimab (Exdensur) vs mepolizumab, OCEAN phase III (NCT05263934), relapsing or refractory EGPA.
     "Primary endpoint met, with twice-yearly depemokimab demonstrating comparable efficacy and safety to monthly
     mepolizumab".
-11. readout_gsk_2026-10-26-artemis011  GSK  2026-10-26  GSK 6-K (acc 0001654954-26-009141), "Issued: 26 October 2026,
+11. HELD on red team (2027-01-02 ET): readout_gsk_2026-10-26-artemis011. GSK and Hansoh first reported the
+    ARTEMIS-011 topline on July 28, 2026 (Hansoh HKEX filing 2026072800772); the Oct 26 6-K is fuller data. Was:  GSK  2026-10-26  GSK 6-K (acc 0001654954-26-009141), "Issued: 26 October 2026,
     London UK": risvutatug rezetecan (Ris-Rez), ARTEMIS-011 pivotal phase III in China (run by Hansoh Pharma; no NCT
     stated), relapsed osteosarcoma. "The trial met its primary endpoint, demonstrating a statistically significant and
     clinically meaningful improvement".
@@ -193,7 +194,7 @@ NEW = [
          tail=(" The release also says: “The trial met its neuroinflammation endpoint (measured by TSPO-PET) in patients "
                "treated with 50 ug nasal foralumab.” It reports no statistically significant PET difference in the "
                "100 ug arm."),
-         oc=("Met dual primary endpoints", "positive")),
+         oc=("Met dual primary endpoints (PET endpoint met in the 50 ug arm, not the 100 ug arm)", "reported")),
     dict(id="readout_gmab_2026-10-23-rainfol02", t="GMAB", company="Genmab A/S", d="2026-10-23",
          name="rinatabart sesutecan (Rina-S) Phase 3 RAINFOL-02 topline (platinum-resistant ovarian cancer)",
          ta="Oncology", program="rinatabart sesutecan (Rina-S, GEN1184)", trial="RAINFOL-02 (Phase 3, NCT06619236)",
@@ -215,18 +216,6 @@ NEW = [
          lead="", quote=("Primary endpoint met, with twice-yearly depemokimab demonstrating comparable efficacy and "
                          "safety to monthly mepolizumab"),
          when="GSK release, “Issued: 25 November 2026, London UK”, no time printed; furnished on Form 6-K",
-         oc=MET),
-    dict(id="readout_gsk_2026-10-26-artemis011", t="GSK", company="GSK plc", d="2026-10-26",
-         name="risvutatug rezetecan (Ris-Rez) phase III ARTEMIS-011 in China (relapsed osteosarcoma)", ta="Oncology",
-         program="risvutatug rezetecan (Ris-Rez), with Hansoh Pharma", trial="ARTEMIS-011 (pivotal phase III, China)",
-         nct=None, indication="Relapsed or progressed osteosarcoma after at least two prior lines of therapy (China)",
-         url=SEC + "1131399/000165495426009141/a4463a.htm", acc="0001654954-26-009141", form="6-K",
-         head=("Ris-Rez reduced risk of disease progression or death by 67% versus chemotherapy in patients with "
-               "relapsed osteosarcoma in China"),
-         lead="", quote=("The trial met its primary endpoint, demonstrating a statistically significant and clinically "
-                         "meaningful improvement"),
-         when="GSK release, “Issued: 26 October 2026, London UK”, no time printed; furnished on Form 6-K",
-         tail=" The trial was conducted by Hansoh Pharma in China; GSK holds rights outside mainland China, Hong Kong, Macau and Taiwan.",
          oc=MET),
     dict(id="readout_valn_2026-11-09-s4v03", t="VALN", company="Valneva SE", d="2026-11-09",
          name="S4V2 Shigella vaccine Phase 2 S4V03 controlled human infection trial", ta="Infectious",

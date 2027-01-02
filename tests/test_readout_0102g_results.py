@@ -13,10 +13,9 @@ EXPECT = {  # id -> (reported day, ticker, outcome words)
     "readout_iron_2026-10-19-apollo": ("2026-10-19", "IRON", "Met primary endpoint"),
     "readout_guts_2026-10-16-remain1": ("2026-10-16", "GUTS", "Met six-month co-primary endpoint"),
     "readout_argx_2026-10-08-fb102": ("2026-10-08", "ARGX", "Met primary endpoint"),
-    "readout_tlsa_2026-11-02-informms": ("2026-11-02", "TLSA", "Met dual primary endpoints"),
+    "readout_tlsa_2026-11-02-informms": ("2026-11-02", "TLSA", "Met dual primary endpoints (PET endpoint met in the 50 ug arm, not the 100 ug arm)"),
     "readout_gmab_2026-10-23-rainfol02": ("2026-10-23", "GMAB", "Met primary endpoint"),
     "readout_gsk_2026-11-25-ocean": ("2026-11-25", "GSK", "Met primary endpoint"),
-    "readout_gsk_2026-10-26-artemis011": ("2026-10-26", "GSK", "Met primary endpoint"),
     "readout_valn_2026-11-09-s4v03": ("2026-11-09", "VALN", "Met primary endpoint"),
     "readout_avbp_2026-10-06-furvent": ("2026-10-06", "AVBP", "Did not meet primary endpoint"),
 }
