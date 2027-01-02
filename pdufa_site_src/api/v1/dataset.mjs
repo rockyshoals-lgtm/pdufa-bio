@@ -59718,46 +59718,6 @@ export default [
   }
  },
  {
-  "id": "readout_lsta_2027-12-31-tydal",
-  "t": "LSTA",
-  "company": "Lisata Therapeutics, Inc.",
-  "d": "2027-12-31",
-  "dp": "quarter",
-  "name": "MAR001 Phase 2b TYDAL-TIMI 78 Part B topline (severe hypertriglyceridemia)",
-  "type": "Readout",
-  "ta": "Cardiovascular",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm",
-  "ua": "2027-01-02T07:20:00Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "severe hypertriglyceridemia (sHTG)",
-   "market_cap_usd": null,
-   "program": "MAR001 (MAR001/005)",
-   "trial": "TYDAL-TIMI 78 Part B (Phase 2b)",
-   "guided_precision": "quarter",
-   "guided_window": "2027-Q4",
-   "guided_label": "Q4 2027",
-   "guided_form": "8-K exhibit 99.1 (company presentation, December 2026)",
-   "guided_filed": "2026-12-07",
-   "guidance_text": "Next: TYDAL-TIMI 78 Part B topline data Q4 2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "Part B topline data",
-   "date_quote": "Next: TYDAL-TIMI 78 Part B topline data Q4 2027",
-   "red_team": "2027-01-02: found by an OMW sweep (deals-tracker leads and EDGAR full-text search, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement. The presentation (Marea Therapeutics, a Lisata company; December 2026) lists \u201cQ4 2027 Phase 2b TYDAL Part B (sHTG) topline data\u201d and describes Part B as about 100 patients with triglycerides of 500 mg/dL or more randomized to MAR001 vs placebo, \u201ctopline Q4 2027\u201d. Lisata's release of September 17, 2026 (8-K exhibit 99.1, acquisition of Marea) said of the MAR001/005 Phase 2b and the MAR002 Phase 2: \u201cBoth studies are expected to report topline data in the fourth quarter of 2027.\u201d The MAR002 Phase 2 is already listed (readout_lsta_2027-12-31); this is the second study. Lisata trades on Nasdaq as LSTA (1-for-15 reverse split effective November 23, 2026, same symbol, 8-K exhibit 99.1 Nov 19, 2026).",
-   "date_history": [
-    {
-     "date": "2027-12-31",
-     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (company presentation, December 2026) 2026-12-07)"
-    }
-   ],
-   "ta_basis": "indication named in company source: severe hypertriglyceridemia (sHTG)",
-   "listing": "Nasdaq: LSTA (Lisata 8-K exhibit 99.1, September 17, 2026: \u201cLisata Therapeutics, Inc. (Nasdaq: LSTA)\u201d)"
-  }
- },
- {
   "id": "readout_tars_2028-12-31-comfort",
   "t": "TARS",
   "company": "Tarsus Pharmaceuticals, Inc.",
@@ -63971,7 +63931,7 @@ export default [
    "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide",
    "source": "company release (company newsroom)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Johnson & Johnson reported this readout on 2026-11-07: \u201cJohnson & Johnson announces ICOTYDE\u00ae (icotrokinra) delivers significant improvement in psoriatic arthritis disease activity among biologic-naive patients with once-daily targeted oral peptide\u201d (Johnson & Johnson release, \u201cNew Brunswick, N.J. (November 7, 2026)\u201d, no time printed). Per the company, \u201cThe Phase 3 ICONIC-PsA 1 study met its primary endpoint\u201d. The release says the data were presented as a late-breaking poster at ACR Convergence 2026.",
+   "review": "Johnson & Johnson reported this readout on 2026-11-07: \u201cJohnson & Johnson announces ICOTYDE\u00ae (icotrokinra) delivers significant improvement in psoriatic arthritis disease activity among biologic-naive patients with once-daily targeted oral peptide\u201d (Johnson & Johnson release, \u201cNew Brunswick, N.J. (November 7, 2026)\u201d, no time printed). Per the company, \u201cThe Phase 3 ICONIC-PsA 1 study met its primary endpoint\u201d. The release says the data were presented as a late-breaking poster at ACR Convergence 2026. Fierce Pharma (November 2026), reporting the trial data, says the 400 mg dose missed the primary endpoint (ACR20 at week 16, 52%, p=0.052) while the 200 mg dose met it (58% vs 41% on placebo); the trial's testing order needed both doses to be significant before the secondary endpoints could be tested formally: https://www.fiercepharma.com/pharma/jj-icotyde-pill-drives-biologic-efficacy-psoriatic-arthritis-despite-high-dose-miss",
    "reported_source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriatic-arthritis-disease-activity-among-biologic-naive-patients-with-once-daily-targeted-oral-peptide",
    "date_history": [
     {
@@ -63983,7 +63943,7 @@ export default [
    "red_team": "2027-01-02: found by an OMW pass over large drugmakers' own newsrooms (Oct 1 to Dec 31, 2026; they seldom file 8-Ks for trial results); release read on the company's site or its wire copy and re-opened by a red-team pass: headline, quote, trial name, phase and NCT checked word for word; the release is the company's first report of the result (no earlier topline found); the ticker still trades (NYSE, not a target in acquisitions.json); no partner row for the trial.",
    "nct_stated": "NCT06878404"
   },
-  "oc": "Met primary endpoint"
+  "oc": "Met primary endpoint with the 200 mg dose; the 400 mg dose missed it"
  },
  {
   "id": "readout_abbv_2026-10-22-intrepid",
@@ -64282,7 +64242,13 @@ export default [
     }
    ],
    "ta_basis": "indication named in company source: postmenopausal osteoporosis",
-   "listing": "Nasdaq: ENTX (Entera 8-K exhibit 99.1, November 6, 2026: \u201cEntera Bio Ltd. (NASDAQ: ENTX)\u201d)"
+   "listing": "Nasdaq: ENTX (Entera 8-K exhibit 99.1, November 6, 2026: \u201cEntera Bio Ltd. (NASDAQ: ENTX)\u201d)",
+   "newer_statement": {
+    "date": "2026-12-22",
+    "url": "https://investors.enterabio.com/news-releases/news-release-details/entera-announces-initiation-global-phase-3-registrational",
+    "quote": "With screening and enrollment expected to be initiated in Q1 2027, topline results for the Phase 3 study are anticipated in the second half of 2028.",
+    "note": "Read 2027-01-02 ET (upkeep red team): Entera's December 22, 2026 release repeats the second half of 2028; window unchanged."
+   }
   }
  },
  {

@@ -25,7 +25,8 @@ Added (guided, company windows):
    repeats it: "We also look forward to the Phase III readout of navtemadlin in myelofibrosis next year."
    Registry NCT06479135 (Phase 3; Active, not recruiting; sponsor "Kartos Therapeutics, Inc., an Ipsen company";
    enrollment 748; primary completion 2027-09-10 estimated).
-3. readout_lsta_2027-12-31-tydal (Lisata Therapeutics, Nasdaq: LSTA). MAR001 Phase 2b TYDAL-TIMI 78 Part B, severe
+3. HELD on red team (2027-01-02 ET): readout_lsta_2027-12-31-tydal, until Lisata's Dec 23, 2026 8-K (Marea cardioendocrine
+   deck) is read for any newer Part B timing. Was: (Lisata Therapeutics, Nasdaq: LSTA). MAR001 Phase 2b TYDAL-TIMI 78 Part B, severe
    hypertriglyceridemia (the second Marea study; the site lists only MAR002). 8-K exhibit 99.1 (company
    presentation, December 2026, filed Dec 7, 2026):
    https://www.sec.gov/Archives/edgar/data/320017/000114036126047090/ef20087204_ex99-1.htm
@@ -168,21 +169,6 @@ ROWS = [
         {"nct": "NCT06479135", "phase": "PHASE3", "sponsor": "Kartos Therapeutics, Inc., an Ipsen company",
          "status": "ACTIVE_NOT_RECRUITING", "pcd": "2027-09-10"},
         source="company guidance (company release)"),
-    row("readout_lsta_2027-12-31-tydal", "LSTA", "LISATA THERAPEUTICS, INC.", "2027-12-31", "quarter", "2027-Q4",
-        "Q4 2027", "MAR001 Phase 2b TYDAL-TIMI 78 Part B topline (severe hypertriglyceridemia)", "Cardiovascular",
-        LSTA_URL, "8-K exhibit 99.1 (company presentation, December 2026)", "2026-12-07",
-        "Next: TYDAL-TIMI 78 Part B topline data Q4 2027",
-        "Part B topline data", "severe hypertriglyceridemia (sHTG)", "MAR001 (MAR001/005)",
-        "TYDAL-TIMI 78 Part B (Phase 2b)",
-        "The presentation (Marea Therapeutics, a Lisata company; December 2026) lists \u201cQ4 2027 Phase 2b TYDAL "
-        "Part B (sHTG) topline data\u201d and describes Part B as about 100 patients with triglycerides of 500 mg/dL "
-        "or more randomized to MAR001 vs placebo, \u201ctopline Q4 2027\u201d. Lisata's release of September 17, 2026 "
-        "(8-K exhibit 99.1, acquisition of Marea) said of the MAR001/005 Phase 2b and the MAR002 Phase 2: \u201cBoth "
-        "studies are expected to report topline data in the fourth quarter of 2027.\u201d The MAR002 Phase 2 is "
-        "already listed (readout_lsta_2027-12-31); this is the second study. Lisata trades on Nasdaq as LSTA "
-        "(1-for-15 reverse split effective November 23, 2026, same symbol, 8-K exhibit 99.1 Nov 19, 2026).",
-        "Nasdaq: LSTA (Lisata 8-K exhibit 99.1, September 17, 2026: \u201cLisata Therapeutics, Inc. (Nasdaq: "
-        "LSTA)\u201d)"),
     row("readout_tars_2028-12-31-comfort", "TARS", "Tarsus Pharmaceuticals, Inc.", "2028-12-31", "year", "2028",
         "in 2028", "IRX-101 Phase 3 Comfort topline results (ocular antiseptic, intravitreal injections)",
         "Ophthalmology", TARS_URL, "8-K exhibit 99.1 (third quarter 2026 results)", "2026-11-03",

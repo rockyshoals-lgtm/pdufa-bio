@@ -240,8 +240,9 @@ NEW = [
                "arthritis disease activity among biologic-naive patients with once-daily targeted oral peptide"),
          lead="", quote="The Phase 3 ICONIC-PsA 1 study met its primary endpoint",
          when="Johnson & Johnson release, “New Brunswick, N.J. (November 7, 2026)”, no time printed",
-         tail=" The release says the data were presented as a late-breaking poster at ACR Convergence 2026.",
-         oc=MET),
+         tail=(" The release says the data were presented as a late-breaking poster at ACR Convergence 2026."
+              " Fierce Pharma (November 2026), reporting the trial data, says the 400 mg dose missed the primary endpoint (ACR20 at week 16, 52%, p=0.052) while the 200 mg dose met it (58% vs 41% on placebo); the trial's testing order needed both doses to be significant before the secondary endpoints could be tested formally: https://www.fiercepharma.com/pharma/jj-icotyde-pill-drives-biologic-efficacy-psoriatic-arthritis-despite-high-dose-miss"),
+         oc=("Met primary endpoint with the 200 mg dose; the 400 mg dose missed it", "reported")),  # red team 2027-01-02: 400 mg missed (Fierce Pharma)
     dict(id="readout_abbv_2026-10-22-intrepid", t="ABBV", company="AbbVie", d="2026-10-22",
          name="lutikizumab Phase 3 INTREPID topline (hidradenitis suppurativa)", ta="Dermatology",
          program="lutikizumab", trial="INTREPID (Phase 3, NCT06468228)", nct="NCT06468228",

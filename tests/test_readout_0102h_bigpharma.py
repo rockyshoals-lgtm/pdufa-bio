@@ -16,7 +16,7 @@ EXPECT = {  # id -> (reported day, ticker, outcome words, NCT stated or None)
     "readout_mrk_2026-11-20-trofuse015": ("2026-11-20", "MRK", "Met primary endpoint", "NCT06356311"),
     "readout_mrk_2026-12-15-atlasuc": ("2026-12-15", "MRK", "Met primary endpoint", "NCT06052059"),
     "readout_mrk_2026-12-16-coralreefcombo": ("2026-12-16", "MRK", "Met primary endpoint", "NCT07216482"),
-    "readout_jnj_2026-11-07-iconicpsa1": ("2026-11-07", "JNJ", "Met primary endpoint", "NCT06878404"),
+    "readout_jnj_2026-11-07-iconicpsa1": ("2026-11-07", "JNJ", "Met primary endpoint with the 200 mg dose; the 400 mg dose missed it", "NCT06878404"),
     "readout_abbv_2026-10-22-intrepid": ("2026-10-22", "ABBV", "Met primary endpoint", "NCT06468228"),
     "readout_abbv_2026-12-14-stepuphs": ("2026-12-14", "ABBV", "Met primary endpoint", "NCT05889182"),
     "readout_bmy_2026-10-12-aloftipf": ("2026-10-12", "BMY", "Met primary endpoint (60 mg dose)", "NCT06003426"),
