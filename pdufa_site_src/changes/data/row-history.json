@@ -2,9 +2,9 @@
  "about": "Changes to 12 fields (listed under fields) of each row of pdufa.bio's published dataset (/api/v1), read from the site's recorded versions (commit and first_commit/last_commit are each version's id). Times are each version's time in US Eastern. Changes to this site's records, not FDA or company actions. st_was and st_now are the row's status in the earlier and the later version.",
  "first_commit": "07d961e5090acccc097cb2ee38eb9c9af384c5ba",
  "first_time_et": "2026-07-26 00:07 ET",
- "last_commit": "2c31df397ee99e9b838f6a21c95cc9dc34e8b9b7",
- "last_time_et": "2027-01-02 00:37 ET",
- "versions": 1026,
+ "last_commit": "8583e8827cc060c08e082b31cabf42a80d7eb925",
+ "last_time_et": "2027-01-02 01:18 ET",
+ "versions": 1028,
  "rebuilds": [],
  "fields": {
   "t": "ticker",
@@ -51415,6 +51415,42 @@
    "new": "entered",
    "t": "TNXP",
    "name": "TNX-102 SL Phase 2 OASIS topline data (acute stress reaction, investigator-initiated)",
+   "st_was": "",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "d1152e370379b377d2835fb3a19b4c3d12144673",
+   "ts": "2027-01-02 01:02 ET",
+   "id": "readout_abvx_2027-12-31",
+   "field": "url",
+   "old": "https://ir.abivax.com/news-releases/news-release-details/abivax-presents-business-updates-and-first-half-2026-financial",
+   "new": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm",
+   "t": "ABVX",
+   "name": "obefazimod Phase 2b ENHANCE-CD induction trial topline results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "d1152e370379b377d2835fb3a19b4c3d12144673",
+   "ts": "2027-01-02 01:02 ET",
+   "id": "readout_abvx_2027-12-31",
+   "field": "source_url",
+   "old": "https://ir.abivax.com/news-releases/news-release-details/abivax-presents-business-updates-and-first-half-2026-financial",
+   "new": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm",
+   "t": "ABVX",
+   "name": "obefazimod Phase 2b ENHANCE-CD induction trial topline results",
+   "st_was": "Guided",
+   "st_now": "Guided"
+  },
+  {
+   "sha": "d1152e370379b377d2835fb3a19b4c3d12144673",
+   "ts": "2027-01-02 01:02 ET",
+   "id": "readout_stok_2027-09-30-emperor",
+   "field": "row",
+   "old": "",
+   "new": "entered",
+   "t": "STOK",
+   "name": "zorevunersen (STK-001) Phase 3 EMPEROR data readout (Dravet syndrome)",
    "st_was": "",
    "st_now": "Guided"
   }

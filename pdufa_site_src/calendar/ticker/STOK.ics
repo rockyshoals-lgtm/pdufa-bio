@@ -62,4 +62,20 @@ DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://inves
 URL:https://www.pdufa.bio/ticker/STOK
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_stok_2027-09-30-emperor@pdufa.bio
+DTSTAMP:20270102T073000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T064425Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:~STOK Readout: zorevunersen (STK-001) Phase 3 EMPEROR data readout 
+ (Dravet syndrome)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: CNS. Status: Guided. Primary source: htt
+ ps://www.sec.gov/Archives/edgar/data/1623526/000119312526437775/stok-ex99_
+ 1.htm Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/STOK
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
