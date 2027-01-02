@@ -162,9 +162,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2027-01-02",
-"hash": "25225e4d7de5aad6",
+"hash": "0759288ed8b32de9",
 "hv": 4,
-"ts": "2027-01-02T09:23:22-05:00"
+"ts": "2027-01-02T09:58:47-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2027-01-02",
@@ -660,9 +660,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2027-01-02",
-"hash": "461eab4a320e9786",
+"hash": "7f038f44a3baa0e8",
 "hv": 4,
-"ts": "2027-01-02T09:23:24-05:00"
+"ts": "2027-01-02T09:58:49-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-27",
@@ -20896,10 +20896,10 @@
 "ts": "2026-12-23T20:18:16-05:00"
 },
 "pdufa_site_src/pdufa/ARGX-efgartigimod-pediatric-gmg/index.html": {
-"date": "2027-01-01",
-"hash": "092cdf6e3f0f31e5",
+"date": "2027-01-02",
+"hash": "3c056dbf5145a5e9",
 "hv": 4,
-"ts": "2027-01-01T06:26:57-05:00"
+"ts": "2027-01-02T09:58:51-05:00"
 },
 "pdufa_site_src/pdufa/ARGX/index.html": {
 "date": "2026-12-24",
@@ -22553,9 +22553,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2027-01-02",
-"hash": "b9ac7684026815f7",
+"hash": "9e229bae8e6f1c2f",
 "hv": 4,
-"ts": "2027-01-02T09:23:34-05:00"
+"ts": "2027-01-02T09:58:59-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2027-01-02",
@@ -23147,10 +23147,10 @@
 "ts": "2026-12-31T19:24:38-05:00"
 },
 "pdufa_site_src/ticker/BHVN/index.html": {
-"date": "2027-01-01",
-"hash": "751298bd08e4755f",
+"date": "2027-01-02",
+"hash": "c5e2af31cae4e584",
 "hv": 4,
-"ts": "2027-01-01T06:26:54-05:00"
+"ts": "2027-01-02T09:58:49-05:00"
 },
 "pdufa_site_src/ticker/BIIB/index.html": {
 "date": "2026-12-31",
