@@ -4501,6 +4501,27 @@
    "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 6, 2025 approval of Furoscix (scPharmaceuticals Inc.), so /decisions and the 2025 counts left it out.",
    "now": "Added: the FDA approved a supplemental application revising the FUROSCIX (furosemide injection) indication to add use in patients with chronic kidney disease, including the nephrotic syndrome on March 6, 2025 (NDA 209988 supplement 3); scPharmaceuticals release (GlobeNewswire), March 6, 2025. The decision has its own page at /fda-decision/SCPH-2025-03-06 and a row on /decisions.",
    "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s003ltr.pdf; scPharmaceuticals release (GlobeNewswire), March 6, 2025: https://www.globenewswire.com/news-release/2025/03/06/3038597/0/en/scPharmaceuticals-Announces-FDA-Approval-of-Supplemental-New-Drug-Application-Expanding-the-FUROSCIX-Indication-to-Include-the-Treatment-of-Edema-in-Patients-with-Chronic-Kidney-Di.html; MannKind release, October 7, 2025: https://investors.mannkindcorp.com/node/20771"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/ticker/AVIR",
+   "was": "Atea's Phase 3 C-BEYOND trial of bemnifosbuvir/ruzasvir (NCT06868264) was listed as reported in a sponsor release of November 9, 2026 (Atea's third-quarter 2026 results release).",
+   "now": "Atea first reported the C-BEYOND topline on July 28, 2026: “These results achieved the primary endpoint of statistical non-inferiority”. The row now shows that release and date.",
+   "source": "Atea Pharmaceuticals press release, July 28, 2026 (GlobeNewswire): https://ir.ateapharma.com/node/10461/pdf"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/ticker/OGN",
+   "was": "Organon's Phase 3 study of tapinarof in pediatric plaque psoriasis (NCT05172726) was listed as an open readout, with an estimated October 2026 window and no topline found.",
+   "now": "Removed: Organon is no longer a public company. Sun Pharma completed its acquisition of Organon on December 11, 2026 and Organon's common stock ceased trading before the market opened that day. pdufa.bio lists catalysts of US-listed companies only; Organon's past FDA decisions stay on the site as history.",
+   "source": "Organon Form 8-K, December 11, 2026: https://www.sec.gov/Archives/edgar/data/1821825/000119312526493929/d269449d8k.htm"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/ticker/SUPN",
+   "was": "The BIS-001ER (huperzine A) readout row (NCT03474770) named the company Supernus Pharmaceuticals, Inc.",
+   "now": "The row names the company Supernus, Inc., the name the combined company of Supernus Pharmaceuticals and Indivior Pharmaceuticals has used since the merger closed on November 2, 2026. The ticker is still SUPN.",
+   "source": "Supernus, Inc. press release, November 2, 2026 (GlobeNewswire, BioSpace copy): https://biospace.com/press-releases/supernus-and-indivior-complete-merger-creating-a-diversified-cns-biopharmaceutical-leader"
   }
  ],
  "legacy": [

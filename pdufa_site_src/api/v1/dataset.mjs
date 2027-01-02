@@ -739,12 +739,12 @@ export default [
    "source_url": "https://clinicaltrials.gov/study/NCT06868264",
    "resolution": {
     "state": "sponsor_release",
-    "date": "2026-11-09",
-    "headline": "Atea Pharmaceuticals Reports Third Quarter 2026 Financial Results and Provides Business Update",
-    "url": "https://ir.ateapharma.com/news-releases/news-release-details/atea-pharmaceuticals-reports-third-quarter-2026-financial",
-    "checked": "2026-12-11",
-    "reviewed": "2026-12-11",
-    "basis": "read by hand 2026-12-11: the release says \u201cBEM/RZR demonstrated statistical non-inferiority compared to SOF/VEL in the modified intent-to-treat (mITT) population\u201d; the release names C-BEYOND (NCT06868264) and says its positive topline was announced in July 2026; the daily headline matcher had not tied it to this row; an earlier sponsor release on this result may exist, this is the release read"
+    "date": "2026-07-28",
+    "headline": "Atea Pharmaceuticals Meets Both Its Primary and Secondary Endpoints in the Phase 3 C-BEYOND North America Trial Evaluating Bemnifosbuvir/Ruzasvir for Hepatitis C Virus",
+    "url": "https://ir.ateapharma.com/node/10461/pdf",
+    "checked": "2027-01-02",
+    "reviewed": "2027-01-02",
+    "basis": "read by hand 2027-01-02: Atea's release dated \u201cBOSTON, July 28, 2026 (GLOBE NEWSWIRE)\u201d names C-BEYOND and NCT06868264, this row's trial, and says \u201cThese results achieved the primary endpoint of statistical non-inferiority\u201d; it replaces the Nov 9, 2026 third-quarter release the row showed since 2026-12-11, which says the topline was announced in July 2026; no time of day is printed"
    },
    "date_history": [
     {
@@ -10165,52 +10165,6 @@ export default [
   }
  },
  {
-  "id": "readout_ogn_2026-10-15",
-  "t": "OGN",
-  "company": "Organon & Co.",
-  "d": "2026-10-15",
-  "dp": "month",
-  "name": "Tapinarof (pediatric plaque psoriasis)",
-  "type": "Readout",
-  "ta": "Immunology",
-  "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT05172726",
-  "ua": "2026-07-11T15:23:27Z",
-  "_d": {
-   "nct_id": {
-    "nct": "NCT05172726",
-    "status": "completed",
-    "pcd": "2026-10-14",
-    "pcd_type": "actual",
-    "updated": "2026-12-08",
-    "ongoing": false,
-    "title": "A Phase 3 Study of Tapinarof for the Treatment of Plaque Psoriasis in Pediatric Subjects",
-    "brief_title": "Tapinarof for the Treatment of Plaque Psoriasis in Pediatric Subjects"
-   },
-   "indication": null,
-   "market_cap_usd": null,
-   "source": "trial-estimate (not company-confirmed)",
-   "source_url": "https://clinicaltrials.gov/study/NCT05172726",
-   "resolution": {
-    "state": "no_topline",
-    "checked": "2026-12-19",
-    "reviewed": "2026-12-19",
-    "searched": "Organon releases and ClinicalTrials.gov NCT05172726, re-read 2026-12-19",
-    "basis": "re-checked by hand 2026-12-19: NCT05172726 is an open-label Phase 3 in ages 2 to 17 with safety and tolerability primary endpoints, completed 2026-10-14 with no results posted; Organon has announced no results and given no timing"
-   },
-   "registry": {
-    "overall_status": "COMPLETED",
-    "primary_completion": "2026-10-14",
-    "primary_completion_type": "ACTUAL",
-    "results_first_submitted": null,
-    "checked": "2027-01-02",
-    "source_url": "https://clinicaltrials.gov/study/NCT05172726"
-   }
-  },
-  "dm": "2026-10"
- },
- {
   "id": "readout_olma_2026-06-15",
   "t": "OLMA",
   "company": "Olema Pharmaceuticals, Inc.",
@@ -12539,7 +12493,7 @@ export default [
  {
   "id": "readout_supn_2026-12-15",
   "t": "SUPN",
-  "company": "Supernus Pharmaceuticals, Inc.",
+  "company": "Supernus, Inc.",
   "d": "2026-12-15",
   "dp": "month",
   "name": "BIS-001",
@@ -12569,7 +12523,8 @@ export default [
     "state": "no_topline",
     "checked": "2027-01-02",
     "searched": "8 sponsor press releases (FMP) through 2027-01-02"
-   }
+   },
+   "listing": "Nasdaq: SUPN (Supernus, Inc., the combined company of Supernus Pharmaceuticals, Inc. and Indivior Pharmaceuticals, Inc., trading as SUPN from November 3, 2026; Supernus, Inc. release, Nov. 2, 2026)"
   },
   "dm": "2026-12"
  },
