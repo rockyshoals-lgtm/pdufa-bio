@@ -3287,6 +3287,72 @@
    "trial": "CUV105 (non-registration Phase III)",
    "indication": "Vitiligo (Fitzpatrick skin types III to VI)",
    "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR and newsroom pass); red-teamed against the primary release"
+  },
+  {
+   "id": "readout_acrs_2026-11-16-admiration",
+   "t": "ACRS",
+   "drug": "bosakitug (ATI-045, anti-TSLP antibody)",
+   "reported_date": "2026-11-16",
+   "outcome": "primary endpoint not met",
+   "summary": "Aclaris Therapeutics, Inc. reported this readout on 2026-11-16: “Aclaris Therapeutics Announces Top Line Phase 2 Results for its Anti-TSLP Monoclonal Antibody Bosakitug (ATI-045) in Atopic Dermatitis (AD)” (Aclaris release, “WAYNE, Pa., November 16, 2026”, no time printed). Per the company, “The ADMIRATION Trial Did Not Achieve its Primary Endpoint of Percent Change in Eczema Area and Severity Index (EASI) Score from Baseline at Week 24”. The release adds: “The trial did not achieve the primary or secondary endpoints; however, pharmacodynamic (PD) results showed robust target engagement of TSLP and downregulation of biomarkers related to immune activation including Th1, Th2, and Th17.”",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d1.htm",
+   "guided_window": "",
+   "trial": "ADMIRATION (Phase 2)",
+   "indication": "Moderate-to-severe atopic dermatitis in adults",
+   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
+  },
+  {
+   "id": "readout_sndx_2026-10-12-maxpire",
+   "t": "SNDX",
+   "drug": "axatilimab",
+   "reported_date": "2026-10-12",
+   "outcome": "primary endpoint not met",
+   "summary": "Syndax Pharmaceuticals, Inc. reported this readout on 2026-10-12: “Syndax Announces Topline Results from MAXPIRe Phase 2 Trial of Axatilimab in Idiopathic Pulmonary Fibrosis” (GlobeNewswire release, “NEW YORK, Oct. 12, 2026”, listed at 4:01 PM ET, after the close; quote from Syndax's Q3 release of November 2, 2026). Per the company, “In October 2026, the Company announced that the MAXPIRe Phase 2 trial of axatilimab in idiopathic pulmonary fibrosis (IPF) did not meet its primary endpoint.” The Q3 release adds: “The safety and tolerability profile observed in MAXPIRe was consistent with previous clinical studies of axatilimab, with no new safety signals identified.”",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm",
+   "guided_window": "",
+   "trial": "MAXPIRe (Phase 2)",
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "released_after_close": true,
+   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
+  },
+  {
+   "id": "readout_amgn_2026-11-03-chronicj",
+   "t": "AMGN",
+   "drug": "teprotumumab (TEPEZZA)",
+   "reported_date": "2026-11-03",
+   "outcome": "positive",
+   "summary": "Amgen Inc. reported this readout on 2026-11-03: “AMGEN REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS” (Amgen release, “THOUSAND OAKS, Calif. (Nov. 3, 2026)”, no time printed). Per the company, “Chronic-J, a Phase 3 study of TEPEZZA in Japanese patients with chronic thyroid eye disease (TED) met both primary endpoints, with a safety profile consistent with the established profile.” The release says the results will be shared with the scientific community and regulatory authorities. It is the first disclosure of the result found (EDGAR full-text search, 2026).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+   "guided_window": "",
+   "trial": "Chronic-J (Phase 3, Japan)",
+   "indication": "Chronic thyroid eye disease (TED) in Japanese patients",
+   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
+  },
+  {
+   "id": "readout_rcus_2026-11-23-prism1",
+   "t": "RCUS",
+   "drug": "quemliclustat + gemcitabine/nab-paclitaxel",
+   "reported_date": "2026-11-23",
+   "outcome": "primary endpoint not met",
+   "summary": "Arcus Biosciences, Inc. reported this readout on 2026-11-23: “Arcus Provides Update on Phase 3 PRISM-1 Study of Quemliclustat in Metastatic Pancreatic Cancer” (Arcus release (Business Wire, “HAYWARD, Calif.”, November 23, 2026, no time printed) and 8-K Item 8.01). Per the company, “On November 23, 2026, Arcus Biosciences, Inc. (“Arcus”) announced the discontinuation of the Phase 3 PRISM-1 clinical study as a result of not reaching the pre-specified efficacy boundary for overall survival (“OS”), the study’s primary endpoint.” Per the 8-K, the decision followed the Independent Data Monitoring Committee's review of an event-driven, pre-specified interim analysis of OS, at which “the quemliclustat regimen showed similar efficacy for the primary and secondary endpoints compared with gemcitabine/nab-paclitaxel alone.”",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000061/rcus-20261123.htm",
+   "guided_window": "",
+   "trial": "PRISM-1 (Phase 3)",
+   "indication": "Treatment-naive metastatic pancreatic ductal adenocarcinoma (PDAC)",
+   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
+  },
+  {
+   "id": "readout_zura_2026-11-15",
+   "t": "ZURA",
+   "drug": "tibulizumab (ZB-106)",
+   "reported_date": "2026-11-09",
+   "outcome": "primary endpoint not met",
+   "summary": "Zura Bio Ltd reported this readout on 2026-11-09: “Zura Bio Provides Clinical Update on Phase 2 TibuSHIELD Study of Tibulizumab (ZB-106) in Hidradenitis Suppurativa” (Zura release, Business Wire, “HENDERSON, Nev.”, November 9, 2026, 7:00 AM ET, before the open). Per the company, “its Phase 2 TibuSHIELD study, which evaluated tibulizumab (ZB-106) in adults with moderate-to-severe hidradenitis suppurativa (HS), did not meet its primary endpoint of percentage change from baseline in total abscess and inflammatory nodule (AN) count at Week 16 in either the 300 mg or 150 mg treatment arm.” The release says the study enrolled 247 participants.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1855644/000110465926124149/tm2629310d1_ex99-1.htm",
+   "guided_window": "2026-09 (ClinicalTrials.gov primary completion, not company-confirmed)",
+   "trial": "TibuSHIELD (Phase 2, NCT06993610)",
+   "indication": "Moderate-to-severe hidradenitis suppurativa",
+   "note": "OMW 2027-01-02: passed registry window; the company's 7:00 AM ET release, before the open"
   }
  ]
 }

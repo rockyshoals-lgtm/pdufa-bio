@@ -7010,15 +7010,15 @@ export default [
   "id": "readout_zura_2026-11-15",
   "t": "ZURA",
   "company": "Zura Bio Ltd",
-  "d": "2026-09-15",
-  "dp": "month",
+  "d": "2026-11-09",
+  "dp": "day",
   "name": "Tibulizumab",
   "type": "Readout",
   "ta": "Dermatology",
   "cap": "",
-  "st": "Estimated",
-  "url": "https://clinicaltrials.gov/study/NCT06993610",
-  "ua": "2026-10-19T16:47:21Z",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1855644/000110465926124149/tm2629310d1_ex99-1.htm",
+  "ua": "2027-01-02T11:30:00Z",
   "_d": {
    "nct_id": {
     "nct": "NCT06993610",
@@ -7030,7 +7030,7 @@ export default [
     "title": "A Phase 2, Multi-Center Study Consisting of a Randomized, Placebo-Controlled Period, Followed by an Open-Label Extension Period to Assess the Efficacy, Safety, and Tolerability of Tibulizumab in Adults With Hidradenitis Suppurativa",
     "brief_title": "Tibulizumab Skin Healing and Inflammation Evaluation for Lasting Defense"
    },
-   "indication": null,
+   "indication": "Moderate-to-severe hidradenitis suppurativa",
    "market_cap_usd": null,
    "source": "trial-estimate (not company-confirmed)",
    "source_url": "https://clinicaltrials.gov/study/NCT06993610",
@@ -7044,6 +7044,11 @@ export default [
      "date": "2026-09-15",
      "changed": "2026-10-19",
      "why": "ClinicalTrials.gov's primary-completion date for NCT06993610 is now 2026-09-18 (actual; registry status active_not_recruiting, record updated 2026-10-16); the row's window moved from 2026-11 to 2026-09 on 2026-10-19. /readouts defines an estimated date as that registry window, so the row follows it."
+    },
+    {
+     "date": "2026-11-09",
+     "changed": "2027-01-02",
+     "why": "The company's release of 2026-11-09 (7:00 AM ET) reports this readout: \u201cZura Bio Provides Clinical Update on Phase 2 TibuSHIELD Study of Tibulizumab (ZB-106) in Hidradenitis Suppurativa\u201d. A reported row carries the day it was reported. Was 2026-09-15 (month, ClinicalTrials.gov primary-completion window)."
     }
    ],
    "registry": {
@@ -7054,17 +7059,13 @@ export default [
     "checked": "2027-01-02",
     "source_url": "https://clinicaltrials.gov/study/NCT06993610"
    },
-   "resolution": {
-    "state": "sponsor_release",
-    "date": "2026-11-09",
-    "headline": "Zura Bio Provides Clinical Update on Phase 2 TibuSHIELD Study of Tibulizumab (ZB-106) in Hidradenitis Suppurativa",
-    "url": "https://investors.zurabio.com/news-releases/news-release-details/zura-bio-provides-clinical-update-phase-2-tibushield-study",
-    "checked": "2026-12-11",
-    "reviewed": "2026-12-11",
-    "basis": "read by hand 2026-12-11: the release says \u201cdid not meet its primary endpoint of percentage change from baseline in total abscess and inflammatory nodule (AN) count\u201d; TibuSHIELD is the registry acronym of NCT06993610 (Tibulizumab Skin Healing and Inflammation Evaluation for Lasting Defense), a randomized placebo-controlled Phase 2 in hidradenitis suppurativa; the daily headline matcher had not tied it to this row"
-   }
+   "review": "Zura Bio Ltd reported this readout on 2026-11-09: \u201cZura Bio Provides Clinical Update on Phase 2 TibuSHIELD Study of Tibulizumab (ZB-106) in Hidradenitis Suppurativa\u201d (Zura release, Business Wire, \u201cHENDERSON, Nev.\u201d, November 9, 2026, 7:00 AM ET, before the open). Per the company, \u201cits Phase 2 TibuSHIELD study, which evaluated tibulizumab (ZB-106) in adults with moderate-to-severe hidradenitis suppurativa (HS), did not meet its primary endpoint of percentage change from baseline in total abscess and inflammatory nodule (AN) count at Week 16 in either the 300 mg or 150 mg treatment arm.\u201d The release says the study enrolled 247 participants.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1855644/000110465926124149/tm2629310d1_ex99-1.htm",
+   "program": "tibulizumab (ZB-106)",
+   "trial": "TibuSHIELD (Phase 2, NCT06993610)",
+   "red_team": "2027-01-02: results release read at its primary source (Zura 8-K exhibit 99.1); headline, quote and time checked word for word. "
   },
-  "dm": "2026-09"
+  "oc": "Did not meet primary endpoint"
  },
  {
   "id": "pdufa_lly_2026-09-18",
@@ -65097,5 +65098,145 @@ export default [
    "ta_basis": "indication named in company source: uncontrolled hypertension in pacemaker-indicated patients",
    "listing": "Nasdaq: OBIO (release: \u201cOrchestra BioMed Holdings, Inc. (Nasdaq: OBIO)\u201d)"
   }
+ },
+ {
+  "id": "readout_acrs_2026-11-16-admiration",
+  "t": "ACRS",
+  "company": "Aclaris Therapeutics, Inc.",
+  "d": "2026-11-16",
+  "dp": "day",
+  "name": "bosakitug (ATI-045) Phase 2 ADMIRATION topline (atopic dermatitis)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d1.htm",
+  "ua": "2027-01-02T11:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderate-to-severe atopic dermatitis in adults",
+   "market_cap_usd": null,
+   "program": "bosakitug (ATI-045, anti-TSLP antibody)",
+   "trial": "ADMIRATION (Phase 2)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d1.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Aclaris Therapeutics, Inc. reported this readout on 2026-11-16: \u201cAclaris Therapeutics Announces Top Line Phase 2 Results for its Anti-TSLP Monoclonal Antibody Bosakitug (ATI-045) in Atopic Dermatitis (AD)\u201d (Aclaris release, \u201cWAYNE, Pa., November 16, 2026\u201d, no time printed). Per the company, \u201cThe ADMIRATION Trial Did Not Achieve its Primary Endpoint of Percent Change in Eczema Area and Severity Index (EASI) Score from Baseline at Week 24\u201d. The release adds: \u201cThe trial did not achieve the primary or secondary endpoints; however, pharmacodynamic (PD) results showed robust target engagement of TSLP and downregulation of biomarkers related to immune activation including Th1, Th2, and Th17.\u201d",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1557746/000110465926127478/acrs-ex99d1.htm",
+   "date_history": [
+    {
+     "date": "2026-11-16",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-11-16"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderate-to-severe atopic dermatitis in adults",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026); source re-opened by a red-team pass: headline, quote, trial name and phase checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner or sponsor row for the trial."
+  },
+  "oc": "Did not achieve primary endpoint (company's words)"
+ },
+ {
+  "id": "readout_sndx_2026-10-12-maxpire",
+  "t": "SNDX",
+  "company": "Syndax Pharmaceuticals, Inc.",
+  "d": "2026-10-12",
+  "dp": "day",
+  "name": "axatilimab Phase 2 MAXPIRe topline (idiopathic pulmonary fibrosis)",
+  "type": "Readout",
+  "ta": "Respiratory",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm",
+  "ua": "2027-01-02T11:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Idiopathic pulmonary fibrosis (IPF)",
+   "market_cap_usd": null,
+   "program": "axatilimab",
+   "trial": "MAXPIRe (Phase 2)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1, Q3 2026 results)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Syndax Pharmaceuticals, Inc. reported this readout on 2026-10-12: \u201cSyndax Announces Topline Results from MAXPIRe Phase 2 Trial of Axatilimab in Idiopathic Pulmonary Fibrosis\u201d (GlobeNewswire release, \u201cNEW YORK, Oct. 12, 2026\u201d, listed at 4:01 PM ET, after the close; quote from Syndax's Q3 release of November 2, 2026). Per the company, \u201cIn October 2026, the Company announced that the MAXPIRe Phase 2 trial of axatilimab in idiopathic pulmonary fibrosis (IPF) did not meet its primary endpoint.\u201d The Q3 release adds: \u201cThe safety and tolerability profile observed in MAXPIRe was consistent with previous clinical studies of axatilimab, with no new safety signals identified.\u201d",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1395937/000119312526443613/sndx-ex99_1.htm",
+   "date_history": [
+    {
+     "date": "2026-10-12",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-10-12"
+    }
+   ],
+   "ta_basis": "indication named in company source: Idiopathic pulmonary fibrosis (IPF)",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026); source re-opened by a red-team pass: headline, quote, trial name and phase checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner or sponsor row for the trial."
+  },
+  "oc": "Did not meet primary endpoint"
+ },
+ {
+  "id": "readout_amgn_2026-11-03-chronicj",
+  "t": "AMGN",
+  "company": "Amgen Inc.",
+  "d": "2026-11-03",
+  "dp": "day",
+  "name": "teprotumumab (TEPEZZA) Phase 3 Chronic-J results (chronic thyroid eye disease, Japan)",
+  "type": "Readout",
+  "ta": "Ophthalmology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+  "ua": "2027-01-02T11:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Chronic thyroid eye disease (TED) in Japanese patients",
+   "market_cap_usd": null,
+   "program": "teprotumumab (TEPEZZA)",
+   "trial": "Chronic-J (Phase 3, Japan)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1, Q3 2026 results)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Amgen Inc. reported this readout on 2026-11-03: \u201cAMGEN REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS\u201d (Amgen release, \u201cTHOUSAND OAKS, Calif. (Nov. 3, 2026)\u201d, no time printed). Per the company, \u201cChronic-J, a Phase 3 study of TEPEZZA in Japanese patients with chronic thyroid eye disease (TED) met both primary endpoints, with a safety profile consistent with the established profile.\u201d The release says the results will be shared with the scientific community and regulatory authorities. It is the first disclosure of the result found (EDGAR full-text search, 2026).",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+   "date_history": [
+    {
+     "date": "2026-11-03",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-11-03"
+    }
+   ],
+   "ta_basis": "indication named in company source: Chronic thyroid eye disease (TED) in Japanese patients",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026); source re-opened by a red-team pass: headline, quote, trial name and phase checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner or sponsor row for the trial."
+  },
+  "oc": "Met both primary endpoints"
+ },
+ {
+  "id": "readout_rcus_2026-11-23-prism1",
+  "t": "RCUS",
+  "company": "Arcus Biosciences, Inc.",
+  "d": "2026-11-23",
+  "dp": "day",
+  "name": "quemliclustat Phase 3 PRISM-1 interim overall survival analysis (metastatic pancreatic cancer)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000061/rcus-20261123.htm",
+  "ua": "2027-01-02T11:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Treatment-naive metastatic pancreatic ductal adenocarcinoma (PDAC)",
+   "market_cap_usd": null,
+   "program": "quemliclustat + gemcitabine/nab-paclitaxel",
+   "trial": "PRISM-1 (Phase 3)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000061/rcus-20261123.htm",
+   "source": "company statement (SEC filing, 8-K Item 8.01)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Arcus Biosciences, Inc. reported this readout on 2026-11-23: \u201cArcus Provides Update on Phase 3 PRISM-1 Study of Quemliclustat in Metastatic Pancreatic Cancer\u201d (Arcus release (Business Wire, \u201cHAYWARD, Calif.\u201d, November 23, 2026, no time printed) and 8-K Item 8.01). Per the company, \u201cOn November 23, 2026, Arcus Biosciences, Inc. (\u201cArcus\u201d) announced the discontinuation of the Phase 3 PRISM-1 clinical study as a result of not reaching the pre-specified efficacy boundary for overall survival (\u201cOS\u201d), the study\u2019s primary endpoint.\u201d Per the 8-K, the decision followed the Independent Data Monitoring Committee's review of an event-driven, pre-specified interim analysis of OS, at which \u201cthe quemliclustat regimen showed similar efficacy for the primary and secondary endpoints compared with gemcitabine/nab-paclitaxel alone.\u201d",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1724521/000172452126000061/rcus-20261123.htm",
+   "date_history": [
+    {
+     "date": "2026-11-23",
+     "note": "created 2027-01-02 from the company's own statement of the result announced 2026-11-23"
+    }
+   ],
+   "ta_basis": "indication named in company source: Treatment-naive metastatic pancreatic ductal adenocarcinoma (PDAC)",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026); source re-opened by a red-team pass: headline, quote, trial name and phase checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner or sponsor row for the trial."
+  },
+  "oc": "Discontinued: interim OS efficacy boundary not reached (company's words)"
  }
 ];
