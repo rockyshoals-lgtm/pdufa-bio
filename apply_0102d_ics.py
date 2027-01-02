@@ -31,7 +31,7 @@ import subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
 CORR = os.path.join(HERE, "_corrections.json")
 STATE = os.path.join(HERE, "pdufa_site_src", "api", "v1", "_ics_pro_seq.mjs")
-DAY = "2027-01-01"
+DAY = "2027-01-02"   # Eastern day the fix goes live (_corrections _note); FDA records read 2027-01-01 ET
 
 # the Pro feed's event content before 2027-01-02, line for line (calendar.ics.mjs at 28dea8d965d6)
 SEED_JS = r"""
@@ -65,7 +65,7 @@ CORRS = [{
     "date": DAY,
     "page": "/api/v1/calendar.ics",
     "was": ("The keyed Pro calendar feed (/api/v1/calendar.ics) put three FDA approvals whose sponsors stated no PDUFA "
-            "goal date on the day the approval was announced, or on the first trading day after it, until January 1, "
+            "goal date on the day the approval was announced, or on the first trading day after it, until January 2, "
             "2027, though the FDA acted a day earlier: Novartis's Khondaya (ianalumab-bdux) sat on December 15, 2026 "
             "though the FDA approved it on December 14; Merck's Lipfendra (enlicitide) sat on July 16, 2026 though the "
             "FDA's approval letter is dated July 15; UCB's KYGEVVI (doxecitine and doxribtimine) sat on November 4, "
