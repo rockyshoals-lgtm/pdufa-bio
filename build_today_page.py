@@ -60,6 +60,40 @@ def _ann(r):
     return bool((r.get("_d") or {}).get("decision_date_unsourced"))
 
 
+_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def act_day(r):
+    """The FDA's own action day where an FDA record holds it (_d.fda_action_date), else the row's dcd.
+
+    2027-01-01 (OMW): this page dated every decision by dcd, the page key, which is often the sponsor's
+    announcement day. "PRAX, December 15, 2026, CRL" while the FDA's letter (CRL_NDA221226_20261214) is dated
+    December 14; TAK Entyvio (FDA December 18, announced December 21) and NVS Khondaya (FDA December 14, announced
+    December 15) the same. A row dated only by the announcement (_ann) keeps its dcd and says "announced"."""
+    fad = str((r.get("_d") or {}).get("fda_action_date") or "")[:10]
+    if not _ann(r) and _ISO.match(fad):
+        return fad
+    return str(r.get("dcd") or "")[:10]
+
+
+def announce_day(r):
+    """The sponsor's announcement day: _d.announcement_date where held, else dcd (the page key)."""
+    a = str((r.get("_d") or {}).get("announcement_date") or "")[:10]
+    return a if _ISO.match(a) else str(r.get("dcd") or "")[:10]
+
+
+def when_text(r):
+    """Plain date words for a decided row: the FDA's day, with the announcement day in brackets where it differs;
+    "announced <day>" where only the announcement dates the decision."""
+    if _ann(r):
+        return f"announced {pretty(r.get('dcd'))}"
+    fad, ann = act_day(r), announce_day(r)
+    if not ann or ann == fad:
+        return pretty(fad)
+    short_ann = pretty(ann).rsplit(",", 1)[0] if ann[:4] == fad[:4] else pretty(ann)   # the year once when it is one
+    return f"{pretty(fad)} (announced {short_ann})"
+
+
 def esc(s):
     return html.escape(str(s or "").strip())
 
@@ -201,7 +235,7 @@ def snippet_desc(dec_today, newest, nxt, tiso, limit=158):
     elif newest:
         prod, v = _short_product(_dname(newest)), verb(newest)
         if prod and v:
-            lead = f"Latest: {newest.get('t')} {prod} {v} {pretty(newest.get('dcd'))}."
+            lead = f"Latest: {newest.get('t')} {prod} {v} {pretty(act_day(newest))}."
     nx = ""
     if nxt:
         prod = _short_product(nxt.get("name"))
@@ -234,10 +268,12 @@ def main():
 
     dec = [r for r in rows if r.get("type") == "PDUFA"
            and str(r.get("st", "")).lower() == "decided" and r.get("dcd")]
-    dec.sort(key=lambda r: str(r.get("dcd")), reverse=True)
-    dec_today = [r for r in dec if str(r.get("dcd")) == tiso]
+    # 2027-01-01 (OMW): listed, counted and dated by the FDA's action day (act_day), as the week page is; a decision
+    # the sponsor announced today for an FDA action on an earlier day is not one the FDA "decided today".
+    dec.sort(key=lambda r: (act_day(r), str(r.get("dcd"))), reverse=True)
+    dec_today = [r for r in dec if act_day(r) == tiso]
     week_ago = (today - dt.timedelta(days=7)).isoformat()
-    dec_week = [r for r in dec if week_ago <= str(r.get("dcd")) <= tiso]
+    dec_week = [r for r in dec if week_ago <= act_day(r) <= tiso]
     recent = dec[:8]
 
     up = [r for r in rows if r.get("type") == "PDUFA"
@@ -251,7 +287,7 @@ def main():
         oc = str(r.get("oc") or "Decided")
         col, icon = ("#7ee2a0", "&#10003;") if oc == "Approved" else ("#ff8a8a", "&#10007;")
         return (f'<a class="row" href="/fda-decision/{tk}-{d}">'
-                f'<div class="t">{tk} &middot; {"announced " if _ann(r) else ""}{pretty(d)} '
+                f'<div class="t">{tk} &middot; {esc(when_text(r))} '
                 f'<span style="color:{col};font-weight:700">{icon} {esc(oc)}</span></div>'
                 f'<div class="d">{esc(_dname(r))}</div></a>')
 
@@ -271,15 +307,17 @@ def main():
     if dec_today:
         lede = (f"The FDA decided {len(dec_today)} tracked application"
                 f"{'s' if len(dec_today) != 1 else ''} today, {pretty(tiso)}: "
-                + "; ".join(f"{r.get('t')} ({r.get('oc')})" for r in dec_today)
+                + "; ".join(f"{r.get('t')} ({r.get('oc')}{', announced by the sponsor' if _ann(r) else ''})"
+                            for r in dec_today)
                 + ". Each links its decision page and primary source below.")
     else:
         newest = dec[0] if dec else None
-        lede = (f"No FDA decision on a tracked application has been published today, "
+        lede = (f"No FDA decision on a tracked application is dated today, "
                 f"{pretty(tiso)}. The most recent was "
                 + (f"{newest.get('t')}'s {_dname(newest)} "
                    f"({newest.get('oc')}{', announced by the sponsor' if _ann(newest) else ''}) on "
-                   f"{pretty(newest.get('dcd'))}. " if newest else "")
+                   f"{when_text(newest).replace('announced ', '', 1) if _ann(newest) else when_text(newest)}. "
+                   if newest else "")
                 + "Decisions from the past week and the next scheduled dates are below.")
 
     nxt = up_next[0] if up_next else None
