@@ -38,7 +38,7 @@ Added (one row each unless noted):
    "Surfactant Cohort 6-month Data: Mid-2027" Year row (mid-2027, as the CUV105 row). The same 8-K's press
    release (exhibit 99.3) says enGene "expects to provide an update on the detalimogene plus surfactant bladder
    rinse cohort mid- 2027". Registry NCT04752722 includes the surfactant substudy.
-7-8. readout_smmt_2027-06-30-os-interim and readout_smmt_2027-06-30-nsq-pfs (Summit, Nasdaq SMMT). Ivonescimab
+7-8. HELD (not added): readout_smmt_2027-06-30-os-interim and readout_smmt_2027-06-30-nsq-pfs (Summit, Nasdaq SMMT). Held on review: the release plans an analysis and an event count, not a time for results. Ivonescimab
    Phase 3 HARMONi-3. 8-K exhibit 99.1 (dateline November 4, 2026, filed 2026-11-04):
    https://www.sec.gov/Archives/edgar/data/1599298/000159929826000088/a2026_prx1105xq32026earn.htm
    "An interim analysis for OS independent of PFS is planned for the first half of 2027." and "For the
@@ -240,31 +240,6 @@ ROWS = [
         extra={"newer_statement": {"date": "2026-11-11", "url": ENGN_PR,
                                    "quote": "expects to provide an update on the detalimogene plus surfactant "
                                             "bladder rinse cohort mid- 2027"}}),
-    row("readout_smmt_2027-06-30-os-interim", "SMMT", "Summit Therapeutics Inc.", "2027-06-30", "half", "2027-H1",
-        "first half of 2027",
-        "ivonescimab Phase 3 HARMONi-3 overall survival interim analysis (independent of PFS)", "Oncology", SMMT_URL,
-        "8-K exhibit 99.1 (third quarter 2026 results)", "2026-11-04",
-        "An interim analysis for OS independent of PFS is planned for the first half of 2027.",
-        "interim analysis for overall survival", "First-line metastatic non-small cell lung cancer (NSCLC)",
-        "ivonescimab (PD-1/VEGF bispecific antibody) plus chemotherapy", "HARMONi-3 (Phase 3, NCT05899608)",
-        SMMT_RED + "The release plans the analysis; it does not say when results will be announced. "
-        f"ClinicalTrials.gov NCT05899608 (read {DAY}): HARMONi-3, Phase 3, Active, not recruiting, enrollment 1600, "
-        "primary completion 2028-12-31.",
-        SMMT_LISTING, SMMT_REG),
-    row("readout_smmt_2027-06-30-nsq-pfs", "SMMT", "Summit Therapeutics Inc.", "2027-06-30", "half", "2027-H1",
-        "first half of 2027",
-        "ivonescimab Phase 3 HARMONi-3 (non-squamous cohort) PFS analysis", "Oncology", SMMT_URL,
-        "8-K exhibit 99.1 (third quarter 2026 results)", "2026-11-04",
-        "For the non-squamous cohort, the number of events needed to conduct the PFS analysis is expected to be "
-        "reached in the first half of 2027.",
-        "PFS analysis (events needed expected to be reached)",
-        "First-line metastatic non-squamous non-small cell lung cancer (NSCLC)",
-        "ivonescimab (PD-1/VEGF bispecific antibody) plus chemotherapy",
-        "HARMONi-3 (Phase 3, NCT05899608), non-squamous cohort",
-        SMMT_RED + "The window is when the events for the analysis are expected, as Summit words it, not a date "
-        "for results. The squamous and non-squamous cohorts are separately powered, with independent analyses "
-        f"(Nov 30 release). ClinicalTrials.gov NCT05899608 (read {DAY}): primary completion 2028-12-31.",
-        SMMT_LISTING, SMMT_REG),
     row("readout_radx_2027-03-31-rad101", "RADX", "Radiopharm Theranostics Limited", "2027-03-31", "quarter",
         "2027-Q1", "in Q1 2027",
         "RAD101 (18F-RAD101) Phase 2b imaging study final analyses (suspected recurrent brain metastases)",
