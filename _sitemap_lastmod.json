@@ -162,9 +162,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2027-01-02",
-"hash": "a0b3914a9085bcde",
+"hash": "f17f0201ef8a75f8",
 "hv": 4,
-"ts": "2027-01-02T06:59:56-05:00"
+"ts": "2027-01-02T07:44:18-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2027-01-02",
@@ -660,9 +660,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2027-01-02",
-"hash": "6fc38343ee1bd9a0",
+"hash": "f4592aa2d3934772",
 "hv": 4,
-"ts": "2027-01-02T06:59:58-05:00"
+"ts": "2027-01-02T07:44:19-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-27",
@@ -6786,10 +6786,10 @@
 "ts": "2026-12-31T17:59:28-05:00"
 },
 "pdufa_site_src/drug/avmapki-fakzynja/index.html": {
-"date": "2026-12-31",
-"hash": "29742dc53a9a464e",
+"date": "2027-01-02",
+"hash": "1e20c5e6db8ca8ae",
 "hv": 4,
-"ts": "2026-12-31T17:59:29-05:00"
+"ts": "2027-01-02T07:44:23-05:00"
 },
 "pdufa_site_src/drug/avt03/index.html": {
 "date": "2026-12-31",
@@ -8626,10 +8626,10 @@
 "ts": "2026-11-27T01:44:51-05:00"
 },
 "pdufa_site_src/drug/enspryng/index.html": {
-"date": "2026-12-31",
-"hash": "3902d2774c9ee9b1",
+"date": "2027-01-02",
+"hash": "0df669b2f786c424",
 "hv": 4,
-"ts": "2026-12-31T17:59:29-05:00"
+"ts": "2027-01-02T07:44:23-05:00"
 },
 "pdufa_site_src/drug/entr-601-44/index.html": {
 "date": "2026-12-31",
@@ -10364,10 +10364,10 @@
 "hv": 4
 },
 "pdufa_site_src/drug/lunsumio-velo/index.html": {
-"date": "2026-12-31",
-"hash": "30b289059a13d3c1",
+"date": "2027-01-02",
+"hash": "b1253fba8754e8b1",
 "hv": 4,
-"ts": "2026-12-31T17:59:28-05:00"
+"ts": "2027-01-02T07:44:24-05:00"
 },
 "pdufa_site_src/drug/lurbinectedin/index.html": {
 "date": "2026-11-27",
@@ -12520,10 +12520,10 @@
 "ts": "2026-12-31T17:59:29-05:00"
 },
 "pdufa_site_src/drug/satralizumab/index.html": {
-"date": "2026-12-31",
-"hash": "84ce7f596943983c",
+"date": "2027-01-02",
+"hash": "698eb779dea2e691",
 "hv": 4,
-"ts": "2026-12-31T17:59:29-05:00"
+"ts": "2027-01-02T07:44:23-05:00"
 },
 "pdufa_site_src/drug/sc451/index.html": {
 "date": "2026-12-31",
@@ -17315,9 +17315,9 @@
 },
 "pdufa_site_src/fda-approval-decisions-this-week/index.html": {
 "date": "2027-01-02",
-"hash": "87069fb9f527cb5c",
+"hash": "b970bb6c971b2021",
 "hv": 4,
-"ts": "2027-01-02T01:09:33-05:00"
+"ts": "2027-01-02T07:44:19-05:00"
 },
 "pdufa_site_src/fda-approval-letters/index.html": {
 "date": "2027-01-02",
@@ -20001,10 +20001,10 @@
 "ts": "2026-12-31T06:22:58-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-10-15/index.html": {
-"date": "2026-12-31",
-"hash": "fb79bd8eb6d07e9b",
+"date": "2027-01-02",
+"hash": "294c27d0b0064e4c",
 "hv": 4,
-"ts": "2026-12-31T06:22:58-05:00"
+"ts": "2027-01-02T07:44:22-05:00"
 },
 "pdufa_site_src/fda-decision/RHHBY-2026-11-13/index.html": {
 "date": "2027-01-02",
@@ -20461,15 +20461,15 @@
 },
 "pdufa_site_src/fda-decisions-today/index.html": {
 "date": "2027-01-02",
-"hash": "37b0d3c3c3d58488",
+"hash": "b612754d0e4ef2ba",
 "hv": 4,
-"ts": "2027-01-02T03:53:02-05:00"
+"ts": "2027-01-02T07:44:19-05:00"
 },
 "pdufa_site_src/fda-this-month/index.html": {
 "date": "2027-01-02",
-"hash": "b8e17f6c4f14bf0d",
+"hash": "991044d8edc4770a",
 "hv": 4,
-"ts": "2027-01-02T03:52:59-05:00"
+"ts": "2027-01-02T07:44:24-05:00"
 },
 "pdufa_site_src/feed/index.html": {
 "date": "2027-01-02",
@@ -20485,9 +20485,9 @@
 },
 "pdufa_site_src/index.html": {
 "date": "2027-01-02",
-"hash": "e9dc9fc18203f5f0",
+"hash": "9aee0ed16b40fd5f",
 "hv": 4,
-"ts": "2027-01-02T06:27:18-05:00"
+"ts": "2027-01-02T07:44:18-05:00"
 },
 "pdufa_site_src/learn/accelerated-approval-explained/index.html": {
 "date": "2026-11-27",
@@ -21964,10 +21964,10 @@
 "ts": "2027-01-01T06:26:57-05:00"
 },
 "pdufa_site_src/pdufa/RHHBY-enspryng-mogad/index.html": {
-"date": "2027-01-01",
-"hash": "5a9cf1bc59421742",
+"date": "2027-01-02",
+"hash": "80061cc2951090f3",
 "hv": 4,
-"ts": "2027-01-01T06:26:57-05:00"
+"ts": "2027-01-02T07:44:20-05:00"
 },
 "pdufa_site_src/pdufa/RHHBY-enspryng/index.html": {
 "date": "2026-12-25",
@@ -22005,10 +22005,10 @@
 "ts": "2026-12-30T21:40:37-05:00"
 },
 "pdufa_site_src/pdufa/RHHBY-lunsumio-polivy/index.html": {
-"date": "2027-01-01",
-"hash": "914d8852ad21dd84",
+"date": "2027-01-02",
+"hash": "1c4d817fc215ae9f",
 "hv": 4,
-"ts": "2027-01-01T06:26:57-05:00"
+"ts": "2027-01-02T07:44:20-05:00"
 },
 "pdufa_site_src/pdufa/RHHBY-tecentriq/index.html": {
 "date": "2026-12-25",
@@ -22228,10 +22228,10 @@
 "ts": "2027-01-01T06:26:57-05:00"
 },
 "pdufa_site_src/pdufa/VSTM-avmapki-fakzynja-blister-pack/index.html": {
-"date": "2027-01-01",
-"hash": "eb311a356fa76035",
+"date": "2027-01-02",
+"hash": "68bf4e3f54f5a392",
 "hv": 4,
-"ts": "2027-01-01T06:26:57-05:00"
+"ts": "2027-01-02T07:44:20-05:00"
 },
 "pdufa_site_src/pdufa/VSTM/index.html": {
 "date": "2026-12-23",
@@ -22548,9 +22548,9 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2027-01-02",
-"hash": "0ee8e452af13bfef",
+"hash": "9b7da87c27802ebf",
 "hv": 4,
-"ts": "2027-01-02T07:00:05-05:00"
+"ts": "2027-01-02T07:44:24-05:00"
 },
 "pdufa_site_src/sls/index.html": {
 "date": "2026-12-28",
@@ -25098,9 +25098,9 @@
 },
 "pdufa_site_src/ticker/RHHBY/index.html": {
 "date": "2027-01-02",
-"hash": "9db2c4197d2d7693",
+"hash": "adb771582eae64fa",
 "hv": 4,
-"ts": "2027-01-02T05:01:39-05:00"
+"ts": "2027-01-02T07:44:19-05:00"
 },
 "pdufa_site_src/ticker/RIGL/index.html": {
 "date": "2026-12-15",
