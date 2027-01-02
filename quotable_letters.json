@@ -1,0 +1,20 @@
+{
+ "_what": "The line in an FDA Complete Response Letter that states its main point, for the letters other sites quote most (citations list of 2027-01-01). Each quote is copied from the letter's text in the openFDA release (CRL_corpus_openFDA_*.json) and tests/test_quotable.py fails if the letter does not contain it word for word. 'plain' is our one-sentence summary of that quote and nothing more.",
+ "letters": [
+  {"page": "SMMT-2026-11-16", "file": "CRL_BLA761524_20261113.pdf",
+   "plain": "The FDA said substantial evidence of effectiveness was not established. The first of its reasons: 257 of the 275 progression-free survival events in the trial, 93%, were in patients enrolled in China, so it cannot be established that the result applies to the US population.",
+   "quote": "The applicability of the prespecified primary endpoint of progression-free survival (PFS) to the US population cannot be established as 93% of events (257 of 275 PFS events) occurred in patients enrolled in China."},
+  {"page": "CAPR-2026-11-20", "file": "CRL_BLA125842_20261120.pdf",
+   "plain": "The FDA named two major deficiencies: how the study was conducted, and a failure to provide substantial evidence of effectiveness.",
+   "quote": "we have concluded that we cannot grant final approval due to the following major deficiencies: (1) critical violations of proper study conduct that compromise the reliability and interpretability of the clinical evidence submitted in support of effectiveness, and (2) failure to provide substantial evidence of effectiveness for the proposed indication, independent of those conduct concerns."},
+  {"page": "PRAX-2026-12-15", "file": "CRL_NDA221226_20261214.pdf",
+   "plain": "The FDA said the one study submitted, EMBOLD, was not adequate and well controlled, so it could not show that relutrigine works.",
+   "quote": "We have concluded that this study is not an adequate and well-controlled study (21 CFR 314.126) capable of providing evidence of effectiveness of relutrigine in this population, for the reasons described below."},
+  {"page": "ACHV-2026-06-22", "file": "CRL_NDA218995_20260620_Redacted.pdf",
+   "plain": "The letter asks for the deficiencies found at an inspection of a facility listed in the application to be resolved, and for revised labeling.",
+   "quote": "The facility should provide satisfactory responses to these deficiencies to the FDA office indicated on FDA Form 483 prior to your Complete Response submission."},
+  {"page": "IRON-2026-02-13", "file": "CRL_NDA220707_20260213.pdf", "decision_page_only": true,
+   "plain": "The FDA agreed bitopertin lowered the blood marker it was tested on, but said it is unknown whether a drop of that size predicts a benefit for patients.",
+   "quote": "The percent change in PPIX was relatively modest (about 40% reduction from baseline to Day 121 for the higher 60 mg dose) and whether that magnitude of change in whole blood metal-free PPIX is reasonably likely to predict clinical benefit is unknown."}
+ ]
+}

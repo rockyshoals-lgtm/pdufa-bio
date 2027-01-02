@@ -456,18 +456,26 @@
    }
   },
   "pdufa_cogt_2027-06-29": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
+   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Cogent Nov 5, 2026 8-K EX-99.1 still carries the AdvSM goal date; no SEC filing from Nov 18 to Dec 30 names bezuclastinib.",
-   "sig": "832bf8f4771625c9",
+   "note": "Re-read 2027-01-02 ~04:20 UTC (Jan 1, 11:20 PM ET). Cogent 8-K filed Dec 30, 2026: \"The PDUFA target action date is now March 30, 2027.\" The extension is for the NonAdvSM NDA only; the filing does not mention AdvSM. The AdvSM goal of June 29, 2027 stands on the Nov 5, 2026 8-K EX-99.1.",
+   "sig": "9e0be837a353ef29",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
-    "by": "red team 2026-11-17",
-    "note": "Q3 2026 release (8-K EX-99.1, Nov 5 2026) contains 'AdvSM PDUFA target action date June 29, 2027' and 'Potential FDA approval of bezuclastinib in AdvSM - PDUFA date of June 29, 2027'. NDA acceptance r"
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Cogent Nov 5, 2026 8-K EX-99.1 still carries the AdvSM goal date; no SEC filing from Nov 18 to Dec 30 names bezuclastinib.",
+    "sig": "832bf8f4771625c9",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
+     "by": "red team 2026-11-17",
+     "note": "Q3 2026 release (8-K EX-99.1, Nov 5 2026) contains 'AdvSM PDUFA target action date June 29, 2027' and 'Potential FDA approval of bezuclastinib in AdvSM - PDUFA date of June 29, 2027'. NDA acceptance r"
+    }
    }
   },
   "pdufa_bmy_2027-03-11": {
@@ -8568,18 +8576,26 @@
    }
   },
   "readout_ptix_2027-12-31": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-02",
    "verdict": "CONFIRMED",
    "source": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226052871/ex99-1.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Protagenic 8-K EX-99.1 (Nov 11, 2026): \"The Company expects topline safety data in the second half of 2027 and exploratory efficacy data in the first half of 2028.\"",
+   "note": "Re-read 2027-01-02 ~05:05 UTC (Jan 2, 12:05 AM ET). Protagenic 8-K ex.99.1 (Nov 11, 2026): \"The Company expects topline safety data in the second half of 2027 and exploratory efficacy data in the first half of 2028.\" Newer Form S-1 (filed Dec 30, 2026): \"We expect to begin a Phase 2 study in the second quarter of 2027\"; it gives no topline timing.",
    "sig": "20471f463c050a28",
    "prior": {
-    "checked": "2026-11-26",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226052871/ex99-1.htm",
-    "by": "red team 2026-11-26",
-    "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Protagenic 8-K EX-99.1 (Nov 11, 2026): \"The Company expects topline safety data in the second half of 2027 and exploratory efficacy data in the first half of 2028.\"",
+    "sig": "20471f463c050a28",
+    "prior": {
+     "checked": "2026-11-26",
+     "verdict": "CONFIRMED",
+     "source": "https://www.sec.gov/Archives/edgar/data/1022899/000149315226052871/ex99-1.htm",
+     "by": "red team 2026-11-26",
+     "note": "From the row's own red-team note: source re-opened, quote, program, timing and date checked."
+    }
    }
   },
   "readout_ptix_2028-06-30": {
@@ -12734,12 +12750,20 @@
    "sig": "1cb0dc15637f2111"
   },
   "pdufa_camrf_cam2029_resub": {
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "verdict": "CONFIRMED",
    "source": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
    "by": "manual",
-   "note": "Re-read 2026-12-28 (UTC). Camurus 23 December 2026: \"The FDA will assign a new PDUFA target action date on acceptance of the resubmission.\" No date yet; row stays a sort key.",
-   "sig": "c104abb4ded4fe0c"
+   "note": "Re-read 2027-01-02 ~04:25 UTC (Jan 1, 11:25 PM ET). Camurus press-release list: newest items are the Dec 30, 2026 share-count notice and the Dec 23 resubmission release (\"The FDA will assign a new PDUFA target action date on acceptance of the resubmission.\"). No acceptance or goal date yet; row stays a sort key.",
+   "sig": "89c5161230cbcb73",
+   "prior": {
+    "checked": "2026-12-28",
+    "verdict": "CONFIRMED",
+    "source": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
+    "by": "manual",
+    "note": "Re-read 2026-12-28 (UTC). Camurus 23 December 2026: \"The FDA will assign a new PDUFA target action date on acceptance of the resubmission.\" No date yet; row stays a sort key.",
+    "sig": "c104abb4ded4fe0c"
+   }
   },
   "pdufa_iron_bitopertin_resub": {
    "checked": "2026-12-28",
@@ -12980,6 +13004,46 @@
    "by": "manual",
    "note": "First check, 2026-12-30 (UTC). BioAge 8-K EX-99.1 (Dec 22, 2026): \"BioAge plans to report additional QUELL-CV results in 2027, including additional inflammatory, cardiometabolic, and imaging biomarkers.\"",
    "sig": "5f7e40668f830842"
+  },
+  "readout_rlay_2027-12-31-reinspire": {
+   "checked": "2027-01-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1812364/000119312526495912/rlay-ex99_1.htm",
+   "by": "manual",
+   "note": "Re-read 2027-01-02 ~05:05 UTC (Jan 2, 12:05 AM ET). Relay 8-K ex.99.1 (Dec 14, 2026): \"Relay Therapeutics anticipates topline data by the end of 2027 to support a potential accelerated approval filing.\" No newer Relay filing names ReInspire (EDGAR full text).",
+   "sig": "831a0ce1575f856d"
+  },
+  "readout_cuvl_2027-12-31-cuv105": {
+   "checked": "2027-01-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
+   "by": "manual",
+   "note": "Re-read 2027-01-02 ~05:05 UTC (Jan 2, 12:05 AM ET). Clinuvel 6-K ex.99.1 (16 December 2026): \"Final results from CUV105 are expected in the middle of 2027.\" EDGAR full text \"CUV105\", Dec 17, 2026 to Jan 4, 2027: no hits.",
+   "sig": "103c01684c2b261d"
+  },
+  "readout_okyo_2027-12-31-neptune": {
+   "checked": "2027-01-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226059057/ex99-1.htm",
+   "by": "manual",
+   "note": "Re-read 2027-01-02 ~05:05 UTC (Jan 2, 12:05 AM ET). OKYO 6-K ex.99.1 (December 31, 2026): \"We anticipate top line results from this trial at the end of 2027.\" Same release: \"Full enrolment is expected mid-2027.\"",
+   "sig": "850819971a1c70c5"
+  },
+  "readout_crdl_2027-12-31-maveric": {
+   "checked": "2027-01-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1702123/000110465926126269/tm2629596d1_ex99-2.htm",
+   "by": "manual",
+   "note": "Re-read 2027-01-02 ~05:05 UTC (Jan 2, 12:05 AM ET). Cardiol MD&A (dated November 12, 2026): \"Topline results are anticipated in mid-2027, following completion of expanded enrollment and the required patient follow-up.\"",
+   "sig": "4e13e2a6b02e1bdb"
+  },
+  "readout_prfx_2027-12-31-ocur2": {
+   "checked": "2027-01-02",
+   "verdict": "CONFIRMED",
+   "source": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005608/exhibit_99-1.htm",
+   "by": "manual",
+   "note": "Re-read 2027-01-02 ~05:05 UTC (Jan 2, 12:05 AM ET). PRF Technologies 6-K ex.99.1 (December 9, 2026): \"The trial is expected to enroll approximately 80 patients at six sites, with topline results expected in mid-2027.\"",
+   "sig": "35dce9455987af51"
   }
  },
  "sweep": {

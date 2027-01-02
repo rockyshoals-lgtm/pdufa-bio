@@ -58,6 +58,9 @@ HUB = "/research/fda-decision-timing"
 FDA = re.compile(r"^https://(www\.)?(fda\.gov|accessdata\.fda\.gov|download\.open\.fda\.gov)/")
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
+# the FDA's own words on a margin where the company gave no goal day, each read at the record the row links
+FDA_SAYS = {"https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dostarlimab-"
+            "locally-advanced-rectal-cancer": "4 months ahead of the FDA goal date"}
 CARD_B, CARD_E = "<!--TIMINGRUN-CARD:BEGIN-->", "<!--TIMINGRUN-CARD:END-->"
 RUN_B, RUN_E = "<!--TIMINGRUN:BEGIN-->", "<!--TIMINGRUN:END-->"
 CSV_HEAD = ["ticker", "drug", "outcome", "goal_date", "fda_action_date", "announcement_date", "margin_days", "timing",
@@ -121,15 +124,24 @@ def data(year, today):
     open_ = [r for r in rows if not is_closed(r) and is_day(r) and re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("d")))]
     passed = sorted((r for r in open_ if str(r["d"]) < today), key=lambda r: (r["d"], r["t"]))
     ahead = sorted((r for r in open_ if str(r["d"]) >= today), key=lambda r: (r["d"], r["t"]))
-    before = []
+    before = []      # goal date in `year`, FDA action in an earlier year: listed on its own, never in this year's count
     for r in rows:
-        if (str(r.get("st") or "").lower() == "decided" and is_day(r) and str(r.get("d") or "").startswith(str(year))
-                and act_day(r) < f"{year}-01-01" and not (r.get("_d") or {}).get("goal_unsourced")
-                and FDA.match((r.get("_d") or {}).get("fda_action_source_url") or "")):
+        d = r.get("_d") or {}
+        if (str(r.get("st") or "").lower() == "decided" and re.match(rf"^{year}-\d{{2}}-\d{{2}}$", str(r.get("d") or ""))
+                and act_day(r) < f"{year}-01-01" and not d.get("goal_unsourced")
+                and FDA.match(d.get("fda_action_source_url") or "")):
             g, x = str(r["d"]), act_day(r)
-            before.append({"t": str(r["t"]).upper(), "drug": drug(r.get("name")), "goal": g, "day": x, "url": url_of(r),
-                           "early": (dt.date.fromisoformat(g) - dt.date.fromisoformat(x)).days})
-    before.sort(key=lambda b: b["goal"])
+            page = f"/fda-decision/{str(r['t']).upper()}-{str(r.get('dcd') or '')[:10]}"
+            exact = is_day(r)                    # "February 2027" is a goal month: shown as stated, no days early
+            before.append({"t": str(r["t"]).upper(), "drug": drug(r.get("name")), "goal": g, "day": x,
+                           "url": page if os.path.exists(os.path.join(SITE, *page.strip("/").split("/"), "index.html")) else url_of(r),
+                           "oc": {"crl": "Complete Response Letter"}.get(str(r.get("oc") or "").lower(), str(r.get("oc") or "")),
+                           "stated": long_date(g) if exact else MONTHS[int(g[5:7]) - 1] + f" {year}" if r.get("dp") == "month"
+                           else f"Q{(int(g[5:7]) + 2) // 3} {year}" if r.get("dp") == "quarter" else str(year),
+                           "goal_url": d.get("source_url") or "", "fda_url": d["fda_action_source_url"],
+                           "fda_record": d.get("fda_action_record") or "FDA record",
+                           "early": (dt.date.fromisoformat(g) - dt.date.fromisoformat(x)).days if exact else None})
+    before.sort(key=lambda b: (b["goal"], b["t"]))
     return {"counted": counted, "waiting": waiting, "unmeasured": unmeasured, "passed": passed, "ahead": ahead,
             "before": before, "n": len(counted), "early": sum(1 for x in counted if x["delta"] < 0),
             "on": sum(1 for x in counted if x["delta"] == 0), "late": sum(1 for x in counted if x["delta"] > 0)}
@@ -164,6 +176,51 @@ def headline(D, year, today):
         s += (f" That is {100 * D['early'] / D['n']:.0f}% before the date, {100 * D['on'] / D['n']:.0f}% on it and "
               f"{100 * D['late'] / D['n']:.0f}% after it.")
     return s + wait_words(D)
+
+
+def short(name):
+    """The name a sentence can carry: 'ANKTIVA (N-803) + BCG - papillary-only ...' -> 'ANKTIVA'."""
+    return re.split(r"\s+(?:\(|\+|-\s|IV\b)", name)[0]
+
+
+def decided_words(D, year):
+    """The sentence a writer can lift about goal dates in `year` that the FDA met in an earlier one. Plain text."""
+    b, n = D["before"], len(D["before"])
+    num = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine"}.get(n, str(n))
+    bits = [f'{short(x["drug"])} ({x["t"]}, goal date {x["stated"]}, FDA acted {long_date(x["day"])}'
+            + (f', {days(x["early"])} early)' if x["early"] else ")") for x in b]
+    lst = bits[0] if n == 1 else ", ".join(bits[:-1]) + " and " + bits[-1]
+    same = ", all approvals" if n > 1 and all(x["oc"].lower() == "approved" for x in b) else ""
+    return f"Of the {year} goal dates we track, the FDA had already decided {num} before {year} began{same}: {lst}."
+
+
+def decided_section(D, year, day):
+    """The table of those decisions, and its own small CSV at one address."""
+    b = D["before"]
+    if not b:
+        return ""
+    name = f"{year}-goal-dates-already-decided.csv"
+    with io.open(os.path.join(SITE, *HUB.strip("/").split("/"), name), "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["ticker", "drug", "outcome", "goal_date_as_stated", "fda_action_date", "days_early", "goal_source_url",
+                    "fda_record", "fda_record_url", "decision_page", "license"])
+        for x in b:
+            w.writerow([x["t"], x["drug"], x["oc"], x["stated"], x["day"], "" if x["early"] is None else x["early"],
+                        x["goal_url"], x["fda_record"], x["fda_url"], BASE + x["url"] if x["url"] else "",
+                        "CC BY 4.0 https://pdufa.bio"])
+    trs = "".join(
+        f'<tr><td>{esc(x["stated"])}</td><td><b>{esc(x["t"])}</b> &middot; {linked(x["drug"], x["url"])}</td><td>{esc(x["oc"])}</td>'
+        f'<td>{esc(long_date(x["day"]))}</td><td>{"<b>" + days(x["early"]) + "</b>" if x["early"] else "no goal day given" + (f"<br><span class='p'>FDA notice: &ldquo;{esc(FDA_SAYS[x['fda_url']])}&rdquo;</span>" if x["fda_url"] in FDA_SAYS else "")}</td>'
+        f'<td class="s">' + (f'<a href="{esc(x["goal_url"])}" rel="nofollow noopener">goal date</a> &middot; ' if x["goal_url"] else "")
+        + f'<a href="{esc(x["fda_url"])}" rel="nofollow noopener">{esc(x["fda_record"])}</a></td></tr>' for x in b)
+    month = (" Where the company gave only a month or a quarter, it is shown as stated and no days-early figure is worked out."
+             if any(x["early"] is None for x in b) else "")
+    return (f'<h2 id="already-decided">{year} goal dates already decided</h2><p class="sub" data-run="before-line">As of {esc(day)}: '
+            f'{esc(decided_words(D, year))}</p><p class="note">A calendar that still lists one of these as upcoming is out of date. A '
+            f'decision belongs to the year the FDA acted, so none of them is in the {year} count above.{month}</p>'
+            f'<div class="tw"><table data-run="before"><tr><th>Goal date</th><th>Decision</th><th>Outcome</th><th>FDA acted</th>'
+            f'<th>Days early</th><th>Sources</th></tr>{trs}</table></div><p class="note"><a href="{HUB}/{name}" download>Download '
+            f'these rows (CSV)</a></p>')
 
 
 def prior_years(year):
@@ -286,13 +343,6 @@ def build(year, today):
                 f'acts, so a goal date that has gone by is listed here until then. As of {esc(day)}:</p><ul class="note" data-run="passed">'
                 + "".join(f'<li><b>{esc(r["t"])}</b> {linked(drug(r.get("name")), url_of(r))}: goal date {esc(long_date(r["d"]))}</li>'
                           for r in D["passed"]) + "</ul>")
-    if D["before"]:
-        out += (f'<h2>{year} goal dates the FDA decided before {year}</h2><p class="note">A decision counts in the year the FDA acted. '
-                f'{plural(len(D["before"]), "drug", "drugs")} with a day-exact goal date in {year} '
-                f'{"was" if len(D["before"]) == 1 else "were"} decided earlier and {"is" if len(D["before"]) == 1 else "are"} not in '
-                f'this count:</p><ul class="note" data-run="before">'
-                + "".join(f'<li><b>{esc(b["t"])}</b> {linked(b["drug"], b["url"])}: goal date {esc(long_date(b["goal"]))}, decided '
-                          f'{esc(long_date(b["day"]))}, {days(b["early"])} early</li>' for b in D["before"]) + "</ul>")
 
     ahead = ""
     if D["ahead"] and not done:
@@ -328,6 +378,8 @@ def build(year, today):
            "Most often the FDA has not yet posted the document that gives the day it acted, or the company never published a "
            "goal date to the day. Both kinds are listed on this page when there are any, and the first kind joins once the "
            "FDA's record appears.")]
+    if D["before"]:
+        qa.insert(1, (f"Which {year} PDUFA dates have already been decided?", decided_words(D, year)))
     faq = "".join(f'<div class="q"><b>{esc(q)}</b><div>{esc(a)}</div></div>' for q, a in qa)
     title = f"FDA Decisions in {year}: Early, on Time or Late, Running Count"
     desc = (f"{D['n']} FDA decisions of {year} counted against their PDUFA goal dates: {D['early']} early, {D['on']} on "
@@ -359,7 +411,7 @@ def build(year, today):
             f'<a href="/research">Research</a></div></div><div class="bc"><a href="/">Home</a> &rsaquo; <a href="/research">Research</a> '
             f'&rsaquo; <a href="{HUB}">Decision timing</a> &rsaquo; {year}</div>'
             f'<h1>FDA decisions in {year}: early, on time or late</h1><div class="sub" data-run="lede">{esc(lede)}</div>'
-            f'<div class="tiles">{tiles}</div>{small}<h2>Every {year} decision counted</h2>{rows}{out}{ahead}{past}{how}'
+            f'<div class="tiles">{tiles}</div>{small}<h2>Every {year} decision counted</h2>{rows}{decided_section(D, year, day)}{out}{ahead}{past}{how}'
             + table(versions, year, HUB + "/fda-decision-timing-{y}-v{n}.csv", SITE) + cite
             + f'<h2>Questions</h2>{faq}<p class="note">A record of past decisions, each linked to its sources. Not a prediction '
               f'about any pending application, and not investment advice.</p><footer><b>Not affiliated with or endorsed by the FDA.</b> '

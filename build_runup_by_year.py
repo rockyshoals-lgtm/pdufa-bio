@@ -99,6 +99,32 @@ def tier_runup_chart(rows, order):
     return "".join(out)
 
 
+SIZES = os.path.join(os.path.dirname(PAGE), "versions.json")
+
+
+def sizes_table(n, rate, day):
+    """2027-01-01: other sites quote this study at an earlier size (1,178 decisions, 90.0% of 2026 approved, as of
+    December 27). versions.json keeps the size at the end of each day it changed; the table says which day a figure
+    belongs to. One entry per day, the last build of the day; earlier days are never edited."""
+    import json
+    doc = json.load(open(SIZES, encoding="utf-8")) if os.path.exists(SIZES) else {"sizes": []}
+    rows = doc["sizes"]
+    now = {"date": day, "n": n, "approval_rate": rate}
+    if not rows or (rows[-1]["n"], rows[-1]["approval_rate"]) != (n, rate):
+        if rows and rows[-1]["date"] == day:
+            rows.pop()
+        rows.append(now)
+        open(SIZES, "w", encoding="utf-8", newline="\n").write(json.dumps(doc, indent=1))
+    long = lambda iso: dt.date.fromisoformat(iso).strftime("%B ") + f"{int(iso[8:])}, {iso[:4]}"
+    trs = "".join(f'<tr><td>{long(r["date"])}{" (current)" if i == 0 else ""}</td><td class="num">{r["n"]:,}</td>'
+                  f'<td class="num">{r["approval_rate"]:.1f}%</td></tr>' for i, r in enumerate(reversed(rows)))
+    return ('<h2 id="sizes">If you have seen a different count</h2><p>Decisions are added as they are published, and some have been taken '
+            'out when a check showed they did not belong, so an article may carry an earlier size. Each line is the size at the end '
+            'of a day it changed, since every event was re-checked on November 20, 2026.</p><div class="card"><details><summary>Every '
+            f'size since then ({len(rows)})</summary><table><tr><th>Day</th><th class="num">Decisions</th><th class="num">Share '
+            f'approved</th></tr>{trs}</table></details></div>')
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -253,6 +279,8 @@ on the table for anyone who sold into the run-up rather than holding to the last
 ({sum(1 for r in rows if str(r.get("pdufa_date", ""))[:4] < "2025"):,}) were re-checked on 2026-11-20 against the FDA&rsquo;s
 records, the company&rsquo;s own release or filing, or a dated report of the action, and rows that were not a PDUFA approval
 or CRL were removed (see Method &amp; limits); they have no per-decision pages.</div></div>
+
+{sizes_table(len(rows), round(100*appr_all/len(rows), 1), TODAY.isoformat())}
 
 <h2>Run-up by market-cap tier</h2>
 <p>How a stock typically moved over the 120 trading days into its decision, by company size: the median return from

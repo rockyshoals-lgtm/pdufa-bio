@@ -1394,6 +1394,12 @@ jobs:
       - name: "Year in review linked from /decisions/2026 and /fda-approvals/2026"
         run: python build_fda_decisions_2026.py --links || echo "::warning::year in review links not added"
 
+      # 2027-01-01 (David: "look at the quotes we are getting and buildout around that"): on the pages behind the facts
+      # other sites quote most, the plain sentence, the as-of date, the source and the download a writer needs. After
+      # the steps that rewrite those pages, before the One look pass. tests/test_quotable.py.
+      - name: "Quoted facts: plain sentence, date, source and download on the pages behind them"
+        run: python inject_quotable.py || echo "::warning::quotable blocks not added"
+
       # 2027-01-01: the running count in one line on /decisions, its current-year page, today, this week and this month.
       # Here because the steps above rewrite those pages. tests/test_decision_timing_year.py.
       - name: "Running count of early, on-time and late decisions on the decision pages"
