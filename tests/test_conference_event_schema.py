@@ -28,12 +28,21 @@ y = dict(x, start="2027-03-05", end="2027-03-05", venue="Hall 1")
 if BC.event_location(y)["name"] != "Hall 1" or " is on March 5, 2027 in London, UK at Hall 1." not in BC.event_description(y):
     fail.append(f"venue row: {BC.event_location(y)} {BC.event_description(y)}")
 
+# an edition whose organiser does not use the code is shown under its own label (red team, 2027-01-01: AACR's 2027
+# molecular-targets meeting read "ENA 2027", EORTC's name for its own symposium); the page and mapping keep the code
+z = dict(x, code="ENA", label="AACR-X", name="AACR-X Conference")
+if BC.label(z) != "AACR-X" or BC.label(x) != "X" or BC.paren_name("AACR-X Conference 2027", z) != "AACR-X Conference 2027":
+    fail.append("label: an edition's own label is not used")
+
 # every row can be written: a city the address can't parse would quietly lose its address
 rows = json.load(open(os.path.join(ROOT, "conferences.json"), encoding="utf-8"))["conferences"]
 for c in rows:
     a = BC.event_location(c).get("address") or {}
     if not re.fullmatch(r"[A-Z]{2}", a.get("addressCountry", "")) or not a.get("addressLocality"):
         fail.append(f"{c['code']} {c['start']}: no address from city {c.get('city')!r}")
+for c in rows:
+    if c["code"] == "ENA" and "eortc.org" not in c["source"] and not c.get("label"):
+        fail.append(f"ENA {c['start']}: not EORTC's own symposium, and no label with its organiser's name")
 held = {(c["start"], c["end"], BC.event_description(c)) for c in rows}
 
 
