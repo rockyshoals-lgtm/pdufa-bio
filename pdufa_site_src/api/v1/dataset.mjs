@@ -64290,5 +64290,216 @@ export default [
    "ta_basis": "indication named in company source: eosinophilic esophagitis (EoE)",
    "listing": "Nasdaq: ABEO (Abeona 8-K exhibit 99.1, November 9, 2026: \u201cAbeona Therapeutics Inc. (Nasdaq: ABEO)\u201d)"
   }
+ },
+ {
+  "id": "readout_jnj_2026-11-10-caplyta452",
+  "t": "JNJ",
+  "company": "Johnson & Johnson",
+  "d": "2026-11-10",
+  "dp": "day",
+  "name": "lumateperone (CAPLYTA) Phase 3 Study 452 topline (bipolar mania)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-caplyta-lumateperone-shows-significant-and-rapid-improvement-in-bipolar-mania-in-second-pivotal-phase-3-study",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Manic episodes, with or without mixed features, associated with bipolar I disorder in adults",
+   "market_cap_usd": null,
+   "program": "lumateperone (CAPLYTA)",
+   "trial": "Study 452 (second pivotal Phase 3, NCT06462612)",
+   "source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-caplyta-lumateperone-shows-significant-and-rapid-improvement-in-bipolar-mania-in-second-pivotal-phase-3-study",
+   "source": "company release (company newsroom)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Johnson & Johnson reported this readout on 2026-11-10: \u201cJohnson & Johnson Announces CAPLYTA (lumateperone) Shows Significant and Rapid Improvement in Bipolar Mania in Second Pivotal Phase 3 Study\u201d (J&J release, \u201cNew Brunswick, N.J. (November 10, 2026)\u201d, no time printed). Per the company, \u201cStudy 452, the second pivotal Phase 3 study evaluating CAPLYTA (lumateperone) for the treatment of manic episodes with or without mixed features in adults with bipolar I disorder, met its primary and key secondary endpoints.\u201d The release says the two positive Phase 3 studies will support a planned U.S. regulatory submission; the first, Study 451, was announced on September 21, 2026.",
+   "reported_source_url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-caplyta-lumateperone-shows-significant-and-rapid-improvement-in-bipolar-mania-in-second-pivotal-phase-3-study",
+   "date_history": [
+    {
+     "date": "2026-11-10",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-10 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Manic episodes, with or without mixed features, associated with bipolar I disorder in adults",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial.",
+   "nct_stated": "NCT06462612"
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_imvt_2026-11-09-d2tra",
+  "t": "IMVT",
+  "company": "Immunovant, Inc.",
+  "d": "2026-11-09",
+  "dp": "day",
+  "name": "IMVT-1402 Phase 2b difficult-to-treat rheumatoid arthritis Period 2 primary endpoint results",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000121/exhibit9912026119.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Active, difficult-to-treat, ACPA-positive rheumatoid arthritis",
+   "market_cap_usd": null,
+   "program": "IMVT-1402",
+   "trial": "Potentially registrational trial in difficult-to-treat rheumatoid arthritis (Phase 2b per ClinicalTrials.gov NCT06754462)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000121/exhibit9912026119.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Immunovant, Inc. reported this readout on 2026-11-09: \u201cImmunovant Provides Corporate Updates and Reports Financial Results for the Quarter Ended September 30, 2026\u201d (Immunovant release, \u201cDURHAM, N.C. November 9, 2026\u201d, no time printed (conference call 8:00 a.m. ET)). Per the company, \u201cIMVT-1402 600 mg met the primary endpoint of ACR20 response at Week 28 (92.5% vs. 75.6% placebo, p=0.0139).\u201d The release says participants randomized to IMVT-1402 300 mg did not show a difference from placebo. It names no phase or NCT number; ClinicalTrials.gov NCT06754462 describes this Phase 2b randomized withdrawal trial.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000121/exhibit9912026119.htm",
+   "date_history": [
+    {
+     "date": "2026-11-09",
+     "note": "created 2027-01-02 from the company's own release of 2026-11-09 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Active, difficult-to-treat, ACPA-positive rheumatoid arthritis",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial."
+  },
+  "oc": "Met primary endpoint (600 mg dose)"
+ },
+ {
+  "id": "readout_orka_2026-10-26-everlastb",
+  "t": "ORKA",
+  "company": "Oruka Therapeutics, Inc.",
+  "d": "2026-10-26",
+  "dp": "day",
+  "name": "ORKA-001 Phase 2b EVERLAST-B Week 16 results (psoriasis)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Moderate-to-severe plaque psoriasis",
+   "market_cap_usd": null,
+   "program": "ORKA-001",
+   "trial": "EVERLAST-B (Phase 2b)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm",
+   "source": "company release (SEC filing, 8-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Oruka Therapeutics, Inc. reported this readout on 2026-10-26: \u201cOruka Therapeutics Announces Positive Week 16 Results for ORKA-001 from the Ongoing EVERLAST-B Trial in Moderate-to-Severe Psoriasis\u201d (Oruka release, \u201cMENLO PARK, Calif., October 26, 2026\u201d, no time printed (webcast 8:00 a.m. ET)). Per the company, \u201c61% of patients in the high-dose group achieved the primary endpoint of PASI 100 at Week 16, compared to 0% of patients receiving placebo (p<0.0001).\u201d The release says EVERLAST-B randomized 187 patients 1:1:1:1 to a low, mid or high dose of ORKA-001 or placebo.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/907654/000121390026112281/ea030959401ex99-1.htm",
+   "date_history": [
+    {
+     "date": "2026-10-26",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-26 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Moderate-to-severe plaque psoriasis",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial."
+  },
+  "oc": "Positive Week 16 results (company's words)"
+ },
+ {
+  "id": "readout_mirm_2026-10-12-expand",
+  "t": "MIRM",
+  "company": "Mirum Pharmaceuticals, Inc.",
+  "d": "2026-10-12",
+  "dp": "day",
+  "name": "maralixibat (LIVMARLI) Phase 3 EXPAND topline (cholestatic pruritus)",
+  "type": "Readout",
+  "ta": "Hepatology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1759425/000175942526000051/mirm-20261012.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Cholestatic pruritus in ultra-rare cholestatic liver diseases, children and adults",
+   "market_cap_usd": null,
+   "program": "maralixibat (LIVMARLI)",
+   "trial": "EXPAND (Phase 3)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1759425/000175942526000051/mirm-20261012.htm",
+   "source": "company statement (SEC filing, 8-K Item 8.01)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Mirum Pharmaceuticals, Inc. reported this readout on 2026-10-12: \u201cMirum Pharmaceuticals Announces Primary Endpoint Met in Phase 3 EXPAND Study of LIVMARLI (maralixibat) in Ultra-Rare Cholestatic Liver Diseases\u201d (Mirum 8-K Item 8.01, \u201cOn October 12, 2026, Mirum Pharmaceuticals, Inc. ... announced topline results from the Phase 3 EXPAND study\u201d; Business Wire release listed at 8:00 AM that day). Per the company, \u201cThe study met its primary endpoint and achieved statistical significance across all five prespecified secondary endpoints, including the three endpoints in patients with BA and a native liver.\u201d The 8-K says EXPAND enrolled 52 patients, 46 pediatric and six adult.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1759425/000175942526000051/mirm-20261012.htm",
+   "date_history": [
+    {
+     "date": "2026-10-12",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-12 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Cholestatic pruritus in ultra-rare cholestatic liver diseases, children and adults",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial."
+  },
+  "oc": "Met primary endpoint"
+ },
+ {
+  "id": "readout_cuvl_2026-12-16-cuv105",
+  "t": "CUVL",
+  "company": "Clinuvel Pharmaceuticals Ltd",
+  "d": "2026-12-16",
+  "dp": "day",
+  "name": "afamelanotide (SCENESSE) Phase III CUV105 topline (vitiligo)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Vitiligo (Fitzpatrick skin types III to VI)",
+   "market_cap_usd": null,
+   "program": "afamelanotide (SCENESSE) with adjunct NB-UVB",
+   "trial": "CUV105 (non-registration Phase III)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
+   "source": "company release (SEC filing, 6-K exhibit 99.1)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Clinuvel Pharmaceuticals Ltd reported this readout on 2026-12-16: \u201cSCENESSE \u00ae in vitiligo: CUV105 topline results\u201d (Clinuvel release, \u201cMelbourne\u201d dateline, 16 December 2026 (Melbourne date, no time printed); 6-K filed Dec 16). Per the company, \u201cSCENESSE \u00ae and adjunct NB-UVB therapy did not provide statistically significant benefit over NB-UVB monotherapy\u201d. The release says the primary endpoint was the proportion of patients reaching T-VASI50 at Day 140 and that final results are expected in the middle of 2027.",
+   "reported_source_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
+   "date_history": [
+    {
+     "date": "2026-12-16",
+     "note": "created 2027-01-02 from the company's own release of 2026-12-16 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Vitiligo (Fitzpatrick skin types III to VI)",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial."
+  },
+  "oc": "No statistically significant benefit (company's words)"
+ },
+ {
+  "id": "readout_vnda_2026-10-27-nereus3601",
+  "t": "VNDA",
+  "company": "Vanda Pharmaceuticals Inc.",
+  "d": "2026-10-27",
+  "dp": "day",
+  "name": "tradipitant (NEREUS) Phase III Study 3601 results (GLP-1-induced vomiting)",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Reported",
+  "url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-announces-positive-results-from-study-3601-of-nereus-tradipitant-for-prevention-of-glp-1induced-vomiting-302920054.html",
+  "ua": "2027-01-02T09:30:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "Prevention of vomiting associated with GLP-1 receptor agonist therapy",
+   "market_cap_usd": null,
+   "program": "tradipitant (NEREUS)",
+   "trial": "Study 3601 (VP-VLY-686-3601, Phase III)",
+   "source_url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-announces-positive-results-from-study-3601-of-nereus-tradipitant-for-prevention-of-glp-1induced-vomiting-302920054.html",
+   "source": "company release (PR Newswire)",
+   "readout_described": "topline / primary endpoint results",
+   "review": "Vanda Pharmaceuticals Inc. reported this readout on 2026-10-27: \u201cVanda Pharmaceuticals Announces Positive Results from Study 3601 of NEREUS\u2122 (tradipitant) for Prevention of GLP-1-Induced Vomiting\u201d (Vanda release, \u201cWASHINGTON, Oct. 27, 2026 /PRNewswire/\u201d, 06:50 ET). Per the company, \u201cAny vomiting (primary) 43.0% (61/142) vs 58.5% (96/164) placebo (p=0.006); 27% relative reduction\u201d. Participants received a single 1 mg dose of semaglutide, per the release. The site's other tradipitant row (Motion Delos, motion sickness) is a different trial.",
+   "reported_source_url": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-announces-positive-results-from-study-3601-of-nereus-tradipitant-for-prevention-of-glp-1induced-vomiting-302920054.html",
+   "date_history": [
+    {
+     "date": "2026-10-27",
+     "note": "created 2027-01-02 from the company's own release of 2026-10-27 reporting the readout"
+    }
+   ],
+   "ta_basis": "indication named in company source: Prevention of vomiting associated with GLP-1 receptor agonist therapy",
+   "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial."
+  },
+  "oc": "Positive results (company's words)"
  }
 ];
