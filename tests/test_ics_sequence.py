@@ -9,7 +9,7 @@ themselves with the published copy (ics_seq.py), the keyed Pro feed reads a stat
 Fails if an unchanged rebuild changes an event's SEQUENCE, LAST-MODIFIED or DTSTAMP-vs-content; if a changed event
 (DTSTART, DTEND, SUMMARY, DESCRIPTION, LOCATION, STATUS or URL) does not get exactly one more (1 where the published
 copy had none); if a new event is not 0; if a change to DTSTAMP, SEQUENCE or LAST-MODIFIED alone counts as a change;
-if folding changes the hash; if DTSTAMP precedes LAST-MODIFIED; if a built feed (/calendar/pdufa.ics, /calendar.ics,
+if folding changes the hash; if DTSTAMP precedes LAST-MODIFIED; if an event seeded in ics_seq_seed.json (PR 1079's moves) whose published copy has no SEQUENCE does not end at SEQUENCE 1 with the seed's LAST-MODIFIED, whether the published copy shows the old or the new placement, or the seed applies once a SEQUENCE was published; if a built feed (/calendar/pdufa.ics, /calendar.ics,
 /calendar/ticker/*.ics, the /pdufa/*/event.ics files) lacks one SEQUENCE and one LAST-MODIFIED per event; or, where
 node is installed, if build_pro_ics_seq.mjs churns on an unchanged dataset, misses a changed row, or the Pro feed's
 stamp() is not the stored value, one above it after a change, or 0 for a new row.
@@ -132,6 +132,63 @@ def real_rows(bad):
         bad.append("an unmoved decision lost SEQUENCE 0 or its row-dated LAST-MODIFIED")
 
 
+SEED_LM = "20270102T041248Z"   # the #1082 merge time (PR 1079), UTC
+
+
+def seeded(bad):
+    """ics_seq_seed.json: an event PR 1079 moved, whose published copy has no SEQUENCE line, ends at SEQUENCE 1 with the
+    seed's LAST-MODIFIED whether the published copy shows the old placement (a) or already the new one (b); a second
+    build changes nothing; a published SEQUENCE (even 0) switches the seed off; other events are untouched."""
+    S._SEED = None
+    sd = S.seed()
+    raw = json.load(io.open(S.SEED_FILE, encoding="utf-8"))
+    if not sd or len(sd) != len(raw.get("seq") or {}) or any(s < 1 or not S.UTC.match(lm) for s, lm in sd.values()):
+        bad.append(f"ics_seq_seed.json does not load as {{uid: (SEQUENCE >= 1, LAST-MODIFIED)}}: {len(sd)} entries")
+    saved = S._SEED
+    today = dt.date(2027, 1, 1)
+    r = {"id": "pdufa_seed_2026-12-27", "t": "SEED", "name": "Synthetic", "type": "PDUFA", "d": "2026-12-27",
+         "dp": "day", "st": "Decided", "oc": "CRL", "dcd": "2026-12-15", "ua": "2026-12-15T22:00:00Z",
+         "url": "/fda-decision/SEED-2026-12-15",
+         "_d": {"decision_source_url": "https://download.open.fda.gov/crl/x.pdf", "goal_source_url": "https://e.com/g"}}
+    u = P.uid(r, set())
+    other = dict(r, id="pdufa_seed2_2026-12-27", t="SEEDB", url="/fda-decision/SEEDB-2026-12-15")
+    u2 = P.uid(other, {u})
+    old, *_ = P.event(r, "decided", today, u)
+    moved = dict(r, _d=dict(r["_d"], fda_action_date="2026-12-14",
+                            fda_action_source_url="https://download.open.fda.gov/crl/x.pdf"))
+    new, *_ = P.event(moved, "decided", today, u)
+    oth, *_ = P.event(other, "decided", today, u2)
+    try:
+        S._SEED = {u: (1, SEED_LM)}
+        for case, published in (("a (old placement published)", old), ("b (new placement published)", new)):
+            pub = S.parse(feed(published, oth))
+            x = S.stamp(new, pub, "20270102T090000Z")
+            if (val(x, "SEQUENCE"), val(x, "LAST-MODIFIED"), val(x, "DTSTART;VALUE=DATE")) != ("1", SEED_LM, "20261214"):
+                bad.append(f"seed, case {case}: SEQUENCE {val(x, 'SEQUENCE')}, LAST-MODIFIED "
+                           f"{val(x, 'LAST-MODIFIED')}, start {val(x, 'DTSTART;VALUE=DATE')}")
+            if val(x, "DTSTAMP") < SEED_LM:
+                bad.append(f"seed, case {case}: DTSTAMP {val(x, 'DTSTAMP')} precedes LAST-MODIFIED")
+            y = S.stamp(oth, pub, "20270102T090000Z")
+            if val(y, "SEQUENCE") != "0":
+                bad.append(f"seed, case {case}: an event not in the seed got SEQUENCE {val(y, 'SEQUENCE')}")
+            text1 = feed(x, y)
+            p1 = S.parse(text1)
+            if feed(S.stamp(new, p1, "20270103T090000Z"), S.stamp(oth, p1, "20270103T090000Z")) != text1:
+                bad.append(f"seed, case {case}: the second build changed the feed")
+            renamed = [ln + " (renamed)" if ln.startswith("SUMMARY:") else ln for ln in new]
+            z = S.stamp(renamed, p1, "20270104T090000Z")
+            if (val(z, "SEQUENCE"), val(z, "LAST-MODIFIED")) != ("2", "20270104T090000Z"):
+                bad.append(f"seed, case {case}: once SEQUENCE is published the seed still applied: "
+                           f"{val(z, 'SEQUENCE')} {val(z, 'LAST-MODIFIED')}")
+        # a published SEQUENCE:0 line switches the seed off
+        pub0 = S.parse(feed(new[:3] + ["SEQUENCE:0"] + new[3:]))
+        w = S.stamp(new, pub0, "20270102T090000Z")
+        if val(w, "SEQUENCE") != "0":
+            bad.append(f"seed: applied though the published copy carries SEQUENCE:0 ({val(w, 'SEQUENCE')})")
+    finally:
+        S._SEED = saved
+
+
 def built_feeds(bad):
     files = [os.path.join(SITE, "calendar", "pdufa.ics"), os.path.join(SITE, "calendar.ics")] + \
         sorted(glob.glob(os.path.join(SITE, "calendar", "ticker", "*.ics"))) + \
@@ -244,6 +301,7 @@ def main():
     bad = []
     unit(bad)
     real_rows(bad)
+    seeded(bad)
     built_feeds(bad)
     node_checks(bad)
     return bad

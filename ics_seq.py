@@ -21,6 +21,14 @@ How it is derived, deterministically and without a database:
     where the builder gives one), else this build's time. An event the published copy held without LAST-MODIFIED
     and whose content is unchanged gets the same, once; later builds copy it.
 
+Seed (ics_seq_seed.json, 2027-01-02): the 18 events that PR 1079 (#1082, merged 2027-01-02 04:12:48 UTC) moved to the
+FDA's action day or retitled "announced" (17 in /calendar/pdufa.ics and the per-ticker feeds, 1 in /calendar.ics). A
+rebuild may publish those placements before SEQUENCE exists, and then the next build would see an unchanged hash and
+keep SEQUENCE 0, so an app that goes by SEQUENCE would never move them. Where the published copy of such an event has
+no SEQUENCE line, its SEQUENCE is at least the seeded value and its LAST-MODIFIED is the seed's (the #1082 merge time),
+whether or not its content changed since. Once a published copy carries SEQUENCE the seed is never read for it, so the
+seed has no effect after the first build that publishes SEQUENCE, and repeated builds write the same lines.
+
 DTSTAMP stays whatever each builder writes (its reasons are in each builder), raised to LAST-MODIFIED when it would
 otherwise be earlier, because an object's stamp cannot precede its own last revision.
 
@@ -28,6 +36,7 @@ tests/test_ics_sequence.py.
 """
 import hashlib
 import io
+import json
 import os
 import re
 import subprocess
@@ -36,6 +45,23 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CONTENT = ("DTSTART", "DTEND", "SUMMARY", "DESCRIPTION", "LOCATION", "STATUS", "URL")
 STAMPED = ("SEQUENCE", "LAST-MODIFIED")
 UTC = re.compile(r"^\d{8}T\d{6}Z$")
+SEED_FILE = os.path.join(HERE, "ics_seq_seed.json")
+_SEED = None
+
+
+def seed():
+    """{uid: (seq, lm)} from ics_seq_seed.json ({} when missing or unreadable)."""
+    global _SEED
+    if _SEED is None:
+        _SEED = {}
+        try:
+            d = json.load(io.open(SEED_FILE, encoding="utf-8"))
+            lm = str(d.get("last_modified") or "")
+            if UTC.match(lm):
+                _SEED = {str(u): (int(s), lm) for u, s in (d.get("seq") or {}).items() if int(s) > 0}
+        except Exception:  # noqa: BLE001 -- no seed: plain rules
+            _SEED = {}
+    return _SEED
 
 
 def _name(line):
@@ -82,7 +108,7 @@ def parse(text):
                     seq = _value(cur, "SEQUENCE")
                     lm = _value(cur, "LAST-MODIFIED")
                     out[u] = {"hash": content_hash(cur), "seq": int(seq) if seq.isdigit() else 0,
-                              "lm": lm if UTC.match(lm) else ""}
+                              "lm": lm if UTC.match(lm) else "", "has_seq": seq.isdigit()}
             cur = None
         elif cur is not None:
             cur.append(ln)
@@ -117,6 +143,9 @@ def stamp(lines, prev, now):
         seq, lm = p["seq"] + 1, now
     else:
         seq, lm = 0, own_lm or now
+    sd = seed().get(u) if p and not p.get("has_seq", True) else None
+    if sd:   # published before SEQUENCE existed and moved by PR 1079 (module docstring)
+        seq, lm = max(seq, sd[0]), sd[1]
     out = []
     for ln in body:
         if _name(ln) == "DTSTAMP":
