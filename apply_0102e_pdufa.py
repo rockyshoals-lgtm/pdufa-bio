@@ -45,7 +45,7 @@ ROW = {
     "name": "MIUDELLA (copper intrauterine system) - extended duration of use up to 6 years (sNDA)",
     "type": "PDUFA", "ta": "Women's Health", "cap": "", "st": "Upcoming", "ua": NOW, "url": f"/pdufa/{SLUG}",
     "_d": {
-        "indication": "Prevention of pregnancy: extending MIUDELLA's approved duration of use from 3 to 6 years",
+        "indication": "Prevention of pregnancy: extending MIUDELLA's labeled duration of use from 3 to 6 years",
         "event_slug": SLUG,
         "source": "Organon release, September 14, 2026, 7:30 am EDT (Business Wire; sNDA accepted for review)",
         "source_url": URL,

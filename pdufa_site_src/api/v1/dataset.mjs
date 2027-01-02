@@ -58812,7 +58812,7 @@ export default [
   "ua": "2027-01-02T05:31:28Z",
   "url": "/pdufa/OGN-miudella-6-year",
   "_d": {
-   "indication": "Prevention of pregnancy: extending MIUDELLA's approved duration of use from 3 to 6 years",
+   "indication": "Prevention of pregnancy: extending MIUDELLA's labeled duration of use from 3 to 6 years",
    "event_slug": "OGN-miudella-6-year",
    "source": "Organon release, September 14, 2026, 7:30 am EDT (Business Wire; sNDA accepted for review)",
    "source_url": "https://www.organon.com/news/organon-announces-us-fda-has-accepted-for-review-a-supplemental-new-drug-application-for-miudella-a-hormone-free-intrauterine-device/",
