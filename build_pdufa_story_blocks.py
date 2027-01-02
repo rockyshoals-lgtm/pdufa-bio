@@ -93,7 +93,7 @@ def parse_page(path):
         drug = text_of(m.group(1)).strip()
     date = company = indic = ""
     s = re.search(
-        r'</h1>\s*<div class="sub">FDA decision \(PDUFA\) target <b>(.*?)</b> . (.*?) . (.*?)</div>',
+        r'</h1>\s*<div class="sub">FDA decision (?:\(PDUFA\) target|expected by) <b>(.*?)</b> . (.*?) . (.*?)</div>',
         h, re.S)
     if s:
         date = text_of(s.group(1)).strip()
@@ -351,7 +351,7 @@ def main():
             name, p["base"], p["drug"], p["date"], p["company"], p["indic"],
             p["tier"], cat_row, crl_row, nbrs)
         anchor_re = re.compile(
-            r'(</h1>\s*<div class="sub">FDA decision \(PDUFA\) target.*?</div>)', re.S)
+            r'(</h1>\s*<div class="sub">FDA decision (?:\(PDUFA\) target|expected by).*?</div>)', re.S)
         m = anchor_re.search(h)
         if not m:
             m2 = re.search(r"</h1>", h)

@@ -116,6 +116,11 @@ def when_of(r):
             note = ""
         if note:
             return pretty(r["d"], dp), f"the last one stated, and {note}"
+        # 2027-01-02 (OMW): a day the company only expects a decision by is not called "a confirmed date"
+        import goal_wording as _gw
+        _x = _gw.expected_by(r)
+        if _x:
+            return pretty(r["d"], dp), f"the day by which {_x['who']} expects an FDA decision, not a stated PDUFA goal date"
     if dp != "year":
         return pretty(r["d"], dp), {"day": "a confirmed date", "month": "known to the month only",
                                     "quarter": "known to the quarter only"}.get(dp, "known to the quarter only")

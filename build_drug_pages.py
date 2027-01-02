@@ -48,6 +48,7 @@ BASE = "https://www.pdufa.bio"
 
 from prior_approvals import drug_answer as prior_answer  # noqa: E402
 from held_rows import held as _held, held_label as _held_label  # 2026-12-24: shared HELD rows
+import goal_wording as _gw  # noqa: E402  (2027-01-02 OMW)
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 # Trailing descriptors that name an EVENT about the drug, not the drug.
@@ -1304,6 +1305,10 @@ def main():
             if str(n.get("st") or "").lower() == "under review":
                 lede += ("It is under FDA review; the agency's action date has not been "
                          "publicly disclosed. ")
+            elif _gw.expected_by(n):
+                _x = _gw.expected_by(n)
+                lede += (f"{esc(_x['who'])} says the FDA is expected to decide by "
+                         f"<b>{esc(pretty(n['d'], n.get('dp') or 'day'))}</b>; it has not called that day a PDUFA goal date. ")
             elif str(n.get("type") or "").upper() == "PDUFA":
                 lede += (f"Its PDUFA date is "
                          f"<b>{esc(pretty(n['d'], n.get('dp') or 'day'))}</b>, the FDA's "
@@ -1484,6 +1489,10 @@ def main():
                       + (f" ({n0['when_text']})" if n0.get("when_text") else "")
                       + ". The review status row below links the sponsor's own announcement; "
                         "this page updates when a date becomes public.")
+            elif _gw.expected_by(n0):
+                a1 = (f"{_gw.expected_by(n0)['who']} says the FDA is expected to decide on {name} by "
+                      f"{pretty(n0['d'], n0.get('dp') or 'day')}. It has not called that day a PDUFA goal date; "
+                      f"the agency can act before or after it.")
             elif str(n0.get("type") or "").upper() == "PDUFA":
                 a1 = (f"{name}'s PDUFA date is {pretty(n0['d'], n0.get('dp') or 'day')}. "
                       f"That is the FDA's goal date to complete review of the application; "
@@ -1499,7 +1508,10 @@ def main():
                 pd_up = next((r for r in up[1:]
                               if str(r.get("type") or "").upper() == "PDUFA" and r.get("d")
                               and str(r.get("st") or "").lower() != "under review"), None)
-                if pd_up:
+                if pd_up and _gw.expected_by(pd_up):
+                    a1 += (f" {_gw.expected_by(pd_up)['who']} says the FDA is expected to decide by "
+                           f"{pretty(pd_up['d'], 'day')}; it has not called that day a PDUFA goal date.")
+                elif pd_up:
                     a1 += (f" Its PDUFA date, the FDA's goal date to decide on the application, "
                            f"{'is' if (pd_up.get('dp') or 'day') == 'day' else 'falls in'} "
                            f"{pretty(pd_up['d'], pd_up.get('dp') or 'day')}; the agency can act "
@@ -1647,8 +1659,12 @@ def main():
                 qa.append((f"Has {name} been approved by the FDA?",
                            f"Yes. The FDA has already approved {name} for the uses and forms on its current label. The "
                            f"review now open is of a supplement ({_at}), which asks the FDA to change that label; "
-                           f"pdufa.bio has no FDA decision on record in it. The FDA's goal date to decide (PDUFA date) "
-                           f"{'is' if _dp == 'day' else 'falls in'} {pretty(_pd['d'], _dp)}. Drugs@FDA is the full "
+                           f"pdufa.bio has no FDA decision on record in it. "
+                           + (f"{_gw.expected_by(_pd)['who']} says the FDA is expected to decide by {pretty(_pd['d'], _dp)}. "
+                              if _gw.expected_by(_pd) else
+                              f"The FDA's goal date to decide (PDUFA date) "
+                              f"{'is' if _dp == 'day' else 'falls in'} {pretty(_pd['d'], _dp)}. ")
+                           + f"Drugs@FDA is the full "
                            f"record of the product's approvals."))
         qa.append(("Where does this data come from?",
                    "FDA announcements, sponsor press releases and SEC filings. Each FDA decision links its "
@@ -1729,7 +1745,9 @@ def main():
                      and re.match(r"^\d{4}-\d{2}-\d{2}$", str(r.get("d") or ""))), None)
         if _upd is not None:
             _d = pretty(_upd["d"])
-            title = _fit([f"{n} PDUFA Date: {_d}{t}" for n in _names for t in (
+            # 2027-01-02 (OMW): a day the company only expects a decision by is not titled a PDUFA date
+            _tl = "FDA Decision Expected by" if _gw.expected_by(_upd) else "PDUFA Date:"
+            title = _fit([f"{n} {_tl} {_d}{t}" for n in _names for t in (
                 " and Catalyst History | pdufa.bio", " | pdufa.bio", "")])
         # Clause-fitting, not slicing: desc[:158] cut two long drug names mid-word on the first
         # run ("...links its primary sourc"), which is the exact defect test_meta_lengths exists
@@ -1750,7 +1768,8 @@ def main():
         if up_pdufa is not None:
             when = (full_date(up_pdufa["d"]) if (up_pdufa.get("dp") or "day") == "day"
                     else pretty(up_pdufa["d"], up_pdufa.get("dp") or "day"))
-            brand_desc = f"{name}: FDA PDUFA date {when}."
+            brand_desc = (f"{name}: FDA decision expected by {when}, per {_gw.expected_by(up_pdufa)['who']}."
+                          if _gw.expected_by(up_pdufa) else f"{name}: FDA PDUFA date {when}.")
         elif dec0 is not None and dec0[2] != "sourced":
             brand_desc = (f"{name}: our record shows "
                           + ("an FDA approval" if dec0[1] == "Approved" else "a Complete Response Letter")

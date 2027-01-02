@@ -35,7 +35,7 @@ import inject_goal_date_facts as G  # noqa: E402
 SITE = G.SITE
 B, E = "<!--EVST:B-->", "<!--EVST:E-->"
 STRIP = re.compile(re.escape(B) + ".*?" + re.escape(E), re.S)
-SUB = re.compile(r'<div class="sub">FDA decision \(PDUFA\) target <b>.*?</div>', re.S)
+SUB = re.compile(r'<div class="sub">FDA decision (?:\(PDUFA\) target|expected by) <b>.*?</div>', re.S)
 TYPES = ("NDA", "BLA", "sNDA", "sBLA")
 
 
@@ -59,10 +59,16 @@ def lines(x):
     drug = drug_label(x["drug"])
     if not w or not drug:
         return None
-    if x["date_precision"] == "day":
+    eb = x.get("_expected_by")
+    if eb:
+        # 2027-01-02 (OMW, red team on #1110): the company said only that it expects a decision by this day.
+        goal = (f"{w}. {eb.split(', per ')[-1]} says the FDA is expected to decide by this day; it has not called it a "
+                f"PDUFA goal date. The FDA can act before or after it.")
+    elif x["date_precision"] == "day":
         goal = f"{w}. This is the FDA's goal date to decide on the application; the FDA can act before or after it."
     else:
         goal = f"{w}. The company has given this window, not a day."
+    dlabel, dhead = ("FDA decision expected by", "FDA decision date") if eb else ("PDUFA date", "PDUFA date")
     at = x["application_type"]
     sup = at.startswith("s")
     co, ff = x["company"].rstrip("."), x["filed_for"].rstrip(".")
@@ -72,12 +78,12 @@ def lines(x):
         # use or combination (dasiglucagon as Zegalogue, cannabidiol as Epidiolex, pitolisant as Wakix, relacorilant
         # as Lifyorli, the Verastem co-pack itself), and "no FDA decision on record" under "approval status" read as
         # "not approved". So these rows state the date and the application only, with no approval-status line.
-        return f"{drug}: PDUFA date and application", [
-            ("PDUFA date", goal),
+        return f"{drug}: {dhead} and application", [
+            (dlabel, goal),
             ("Application", f"{at}. Company: {co}. Filed for: {ff}."),
         ]
-    return f"{drug}: PDUFA date and FDA approval status", [
-        ("PDUFA date", goal),
+    return f"{drug}: {dhead} and FDA approval status", [
+        (dlabel, goal),
         # Second red team 2027-01-01: not "this product", which read as covering the heading's new form or
         # combination ("Yeztugo (lenacapavir) once-weekly oral", "XPOVIO (selinexor) + ruxolitinib").
         ("FDA approval", "pdufa.bio has no FDA decision on record for what this supplement asks for (see Filed for). "
