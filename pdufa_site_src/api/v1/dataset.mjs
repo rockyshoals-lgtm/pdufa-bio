@@ -58784,60 +58784,6 @@ export default [
   }
  },
  {
-  "id": "readout_tlsa_2027-06-30-msa",
-  "t": "TLSA",
-  "company": "Tiziana Life Sciences, Ltd.",
-  "d": "2027-06-30",
-  "dp": "quarter",
-  "name": "intranasal foralumab Phase 2 topline data (multiple system atrophy)",
-  "type": "Readout",
-  "ta": "CNS",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026117429/ea031145701ex99-2.htm",
-  "ua": "2027-01-02T04:30:00Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Multiple system atrophy (MSA)",
-   "market_cap_usd": null,
-   "program": "intranasal foralumab (anti-CD3 monoclonal antibody)",
-   "trial": "Phase 2 MSA study",
-   "guided_precision": "quarter",
-   "guided_window": "2027-Q2",
-   "guided_label": "Q2 2027",
-   "guided_form": "6-K exhibit 99.2 (KOL call presentation, November 9, 2026)",
-   "guided_filed": "2026-11-09",
-   "guidance_text": "Multiple System Atrophy (MSA) Phase 2 Study Expecting Topline Data Q2 2027",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026117429/ea031145701ex99-2.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "topline data",
-   "date_quote": "Multiple System Atrophy (MSA) Phase 2 Study Expecting Topline Data Q2 2027",
-   "red_team": "2027-01-01: found by an OMW sweep of SEC filings (EDGAR full text, 8-K, 6-K and 10-Q, Oct 1, 2026 to Jan 1, 2027); quote, program, timing and date copied from the company's own filing. The line is on the deck's \u201cIntranasal Foralumab Pipeline\u201d slide (cover: \u201cKOL Call November 9th 2026 Nasdaq: TLSA\u201d). Tiziana's 6-K of Dec 2, 2026 says intranasal foralumab \u201cis also currently being studied in additional Phase 2 trials in Alzheimer's disease (AD), multiple system atrophy (MSA), and amyotrophic lateral sclerosis (ALS)\u201d with no timing; its two 6-Ks of Dec 24, 2026 give none. ClinicalTrials.gov NCT06868628 (read 2027-01-01): Phase 2a, Recruiting, sponsor Tiziana, enrollment 5 (estimated), primary completion 2027-04-01; the deck names no NCT number.",
-   "date_history": [
-    {
-     "date": "2027-06-30",
-     "note": "created 2027-01-01 from the company's own statement (6-K exhibit 99.2 (KOL call presentation, November 9, 2026) 2026-11-09)"
-    }
-   ],
-   "ta_basis": "indication named in company source: Multiple system atrophy (MSA)",
-   "listing": "Nasdaq: TLSA (Tiziana 6-K exhibit 99.1, December 2, 2026: \u201cTiziana Life Sciences, Ltd. (Nasdaq: TLSA)\u201d)",
-   "registry_context": {
-    "nct": "NCT06868628",
-    "phase": "PHASE2",
-    "sponsor": "Tiziana Life Sciences LTD",
-    "status": "RECRUITING",
-    "pcd": "2027-04-01",
-    "checked": "2027-01-01",
-    "note": "context only; the row's window is the company's statement"
-   },
-   "newer_statement": {
-    "date": "2026-12-02",
-    "url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026125731/ea031411701ex99-1.htm",
-    "quote": "is also currently being studied in additional Phase 2 trials in Alzheimer's disease (AD), multiple system atrophy (MSA)"
-   }
-  }
- },
- {
   "id": "readout_tlsa_2027-03-31-ad",
   "t": "TLSA",
   "company": "Tiziana Life Sciences, Ltd.",

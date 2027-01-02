@@ -15,7 +15,10 @@ Added (one row each unless noted):
    "Quoin expects to complete recruitment of all 20 participants by the end of 2026 and to report topline data
    in the second quarter of 2027." Q2 2027. Registry NCT05789056 (Phase 2/3, open label, 20 estimated, primary
    completion 2027-06-30, sponsor Quoin) matches the 20-participant study; the release prints no NCT number.
-2-3. readout_tlsa_2027-06-30-msa and readout_tlsa_2027-03-31-ad (Tiziana, Nasdaq TLSA). Intranasal foralumab.
+2-3. readout_tlsa_2027-03-31-ad (Tiziana, Nasdaq TLSA). HELD on red team (2027-01-02 ET, not added): readout_tlsa_2027-06-30-msa.
+   Tiziana announced "Positive Results from Phase 2 Study of Nasal Foralumab in Multiple System Atrophy (MSA)" on
+   Nov 30, 2026 (6-K accession 0001213900-26-124655), after the Nov 9 deck that expected MSA topline in Q2 2027. Not
+   read yet, so no MSA row until it is. Intranasal foralumab.
    6-K exhibit 99.2 (KOL call deck, November 9, 2026), slide "Intranasal Foralumab Pipeline":
    https://www.sec.gov/Archives/edgar/data/1723069/000121390026117429/ea031145701ex99-2.htm
    "Multiple System Atrophy (MSA) Phase 2 Study Expecting Topline Data Q2 2027" (Q2 2027) and "Alzheimer's
@@ -149,25 +152,6 @@ ROWS = [
         "QNRX)\u201d)",
         {"nct": "NCT05789056", "phase": "PHASE2/PHASE3", "sponsor": "Quoin Pharmaceuticals", "status": "RECRUITING",
          "pcd": "2027-06-30"}),
-    row("readout_tlsa_2027-06-30-msa", "TLSA", "Tiziana Life Sciences, Ltd.", "2027-06-30", "quarter", "2027-Q2",
-        "Q2 2027", "intranasal foralumab Phase 2 topline data (multiple system atrophy)", "CNS", TLSA_URL,
-        "6-K exhibit 99.2 (KOL call presentation, November 9, 2026)", "2026-11-09",
-        "Multiple System Atrophy (MSA) Phase 2 Study Expecting Topline Data Q2 2027",
-        "topline data", "Multiple system atrophy (MSA)", "intranasal foralumab (anti-CD3 monoclonal antibody)",
-        "Phase 2 MSA study",
-        "The line is on the deck's \u201cIntranasal Foralumab Pipeline\u201d slide (cover: \u201cKOL Call November "
-        "9th 2026 Nasdaq: TLSA\u201d). Tiziana's 6-K of Dec 2, 2026 says intranasal foralumab \u201cis also "
-        "currently being studied in additional Phase 2 trials in Alzheimer's disease (AD), multiple system atrophy "
-        "(MSA), and amyotrophic lateral sclerosis (ALS)\u201d with no timing; its two 6-Ks of Dec 24, 2026 give none. "
-        f"ClinicalTrials.gov NCT06868628 (read {DAY}): Phase 2a, Recruiting, sponsor Tiziana, enrollment 5 "
-        "(estimated), primary completion 2027-04-01; the deck names no NCT number.",
-        "Nasdaq: TLSA (Tiziana 6-K exhibit 99.1, December 2, 2026: \u201cTiziana Life Sciences, Ltd. (Nasdaq: "
-        "TLSA)\u201d)",
-        {"nct": "NCT06868628", "phase": "PHASE2", "sponsor": "Tiziana Life Sciences LTD", "status": "RECRUITING",
-         "pcd": "2027-04-01"},
-        extra={"newer_statement": {"date": "2026-12-02", "url": TLSA_DEC2,
-                                   "quote": "is also currently being studied in additional Phase 2 trials in "
-                                            "Alzheimer's disease (AD), multiple system atrophy (MSA)"}}),
     row("readout_tlsa_2027-03-31-ad", "TLSA", "Tiziana Life Sciences, Ltd.", "2027-03-31", "quarter", "2027-Q1",
         "Q1 2027", "intranasal foralumab Phase 2 topline data (mild Alzheimer's disease)", "CNS", TLSA_URL,
         "6-K exhibit 99.2 (KOL call presentation, November 9, 2026)", "2026-11-09",
