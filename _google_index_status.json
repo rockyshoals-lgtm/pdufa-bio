@@ -12059,6 +12059,12 @@
 "state": "Submitted and indexed",
 "verdict": "PASS"
 },
+"/fda-approvals/novel": {
+"checked": "2027-01-02",
+"crawled": null,
+"state": "Discovered - currently not indexed",
+"verdict": "NEUTRAL"
+},
 "/fda-approvals/types": {
 "checked": "2026-12-27",
 "crawled": "2026-11-26",

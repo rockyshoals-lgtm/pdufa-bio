@@ -162,9 +162,9 @@
 },
 "pdufa_site_src/changes/index.html": {
 "date": "2027-01-02",
-"hash": "3de86e221f004dc5",
+"hash": "25225e4d7de5aad6",
 "hv": 4,
-"ts": "2027-01-02T08:32:46-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/clinical-trial-success-rates/index.html": {
 "date": "2027-01-02",
@@ -660,9 +660,9 @@
 },
 "pdufa_site_src/corrections/index.html": {
 "date": "2027-01-02",
-"hash": "04d33a750a521651",
+"hash": "461eab4a320e9786",
 "hv": 4,
-"ts": "2027-01-02T08:32:48-05:00"
+"ts": "2027-01-02T09:23:24-05:00"
 },
 "pdufa_site_src/coverage/index.html": {
 "date": "2026-12-27",
@@ -5722,112 +5722,112 @@
 "ts": "2027-01-01T13:01:37-05:00"
 },
 "pdufa_site_src/devices/decisions/2010/index.html": {
-"date": "2027-01-01",
-"hash": "f137cfb137ff3989",
+"date": "2027-01-02",
+"hash": "6013c105fdf65b1a",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2011/index.html": {
-"date": "2027-01-01",
-"hash": "e2509c6ca577e80d",
+"date": "2027-01-02",
+"hash": "2dd18788c4cad1af",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2012/index.html": {
-"date": "2027-01-01",
-"hash": "a5869d893acc541b",
+"date": "2027-01-02",
+"hash": "4c09e1b3216a675b",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2013/index.html": {
-"date": "2027-01-01",
-"hash": "e8ae6958cbc1eeb5",
+"date": "2027-01-02",
+"hash": "8407fb3e10bc6800",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2014/index.html": {
-"date": "2027-01-01",
-"hash": "5129bd56f9a1b4e6",
+"date": "2027-01-02",
+"hash": "1330f7405d12ebbe",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2015/index.html": {
-"date": "2027-01-01",
-"hash": "03f25f6ae9bbeca8",
+"date": "2027-01-02",
+"hash": "7f7e1e235cfc0e7c",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2016/index.html": {
-"date": "2027-01-01",
-"hash": "8a1881ae314a887b",
+"date": "2027-01-02",
+"hash": "558f2f75738bceca",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2017/index.html": {
-"date": "2027-01-01",
-"hash": "ca53d7c9a713c703",
+"date": "2027-01-02",
+"hash": "b1caed12b748bb75",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2018/index.html": {
-"date": "2027-01-01",
-"hash": "2ff3c8c03d278ae2",
+"date": "2027-01-02",
+"hash": "f5169f4417a49b30",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2019/index.html": {
 "date": "2027-01-02",
-"hash": "847fa5988f950dd8",
+"hash": "1b97fe86c985e151",
 "hv": 4,
-"ts": "2027-01-02T03:53:04-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2020/index.html": {
-"date": "2027-01-01",
-"hash": "4ea8e825bee4edf2",
+"date": "2027-01-02",
+"hash": "14b618fb329d2306",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2021/index.html": {
 "date": "2027-01-02",
-"hash": "05687a73fdb4d32e",
+"hash": "d0d9f194ad7ffa47",
 "hv": 4,
-"ts": "2027-01-02T03:53:04-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2022/index.html": {
-"date": "2027-01-01",
-"hash": "35a81b9dfbac1dd6",
+"date": "2027-01-02",
+"hash": "fb8874fb76907df1",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2023/index.html": {
-"date": "2027-01-01",
-"hash": "e533d2f5b3f85dda",
+"date": "2027-01-02",
+"hash": "35af1bf40069b8a1",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2024/index.html": {
-"date": "2027-01-01",
-"hash": "5b91cd47d6059484",
+"date": "2027-01-02",
+"hash": "9e3d102278a9eda7",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2025/index.html": {
-"date": "2027-01-01",
-"hash": "cc7281ba92861417",
+"date": "2027-01-02",
+"hash": "a0f51ed8a0401de3",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/2026/index.html": {
-"date": "2027-01-01",
-"hash": "6f4251b100a08328",
+"date": "2027-01-02",
+"hash": "f1f2372d98dcf1ee",
 "hv": 4,
-"ts": "2027-01-01T13:01:37-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/decisions/index.html": {
 "date": "2027-01-02",
-"hash": "95637429c5c5c24c",
+"hash": "35d893bd99f0198b",
 "hv": 4,
-"ts": "2027-01-02T03:53:04-05:00"
+"ts": "2027-01-02T09:23:22-05:00"
 },
 "pdufa_site_src/devices/index.html": {
 "date": "2027-01-01",
@@ -22534,10 +22534,10 @@
 "ts": "2026-12-24T11:32:13-05:00"
 },
 "pdufa_site_src/research/sls-deep-dive/index.html": {
-"date": "2026-12-24",
-"hash": "da1d850e8527bfd8",
+"date": "2027-01-02",
+"hash": "23bb6d1a46a3e47a",
 "hv": 4,
-"ts": "2026-12-24T16:49:13-05:00"
+"ts": "2027-01-02T09:23:25-05:00"
 },
 "pdufa_site_src/runup-by-year/index.html": {
 "date": "2027-01-02",
@@ -22553,15 +22553,15 @@
 },
 "pdufa_site_src/sitemap/index.html": {
 "date": "2027-01-02",
-"hash": "cb2a7d0fc0e41a4d",
+"hash": "b9ac7684026815f7",
 "hv": 4,
-"ts": "2027-01-02T08:32:58-05:00"
+"ts": "2027-01-02T09:23:34-05:00"
 },
 "pdufa_site_src/sls/index.html": {
-"date": "2026-12-28",
-"hash": "88977ee26ceb1545",
+"date": "2027-01-02",
+"hash": "059d60c62a39b276",
 "hv": 4,
-"ts": "2026-12-28T15:56:06-05:00"
+"ts": "2027-01-02T09:23:25-05:00"
 },
 "pdufa_site_src/sources/index.html": {
 "date": "2026-11-05",
