@@ -4347,6 +4347,160 @@
    "was": "The decisions archive, and its 2025 and 2026 pages, still carried a paragraph written in August 2026: that 307 records had their outcome inferred from the share price, and that the verified 2025 records were 24 CRLs and no approvals. Neither had been true since the records were sourced; the 2025 page lists 205 approvals and 32 CRLs.",
    "now": "The paragraph says what the archive is: the decisions this site tracked and could source, with a Complete Response Letter added once the company or the FDA has made it public, so a share worked out from it describes our records and not the FDA.",
    "source": "https://www.pdufa.bio/decisions/2025"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/TFX-2026-07-29",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's July 29, 2026 approval of EZPLAZ (Teleflex Incorporated), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA licensed EZPLAZ Freeze Dried Plasma, the first freeze-dried plasma product licensed in the US, for transfusion in adults when plasma is required and other plasma products are not available on July 29, 2026 (STN 125702/0, a CBER original BLA approval); Teleflex release (Business Wire), July 29, 2026. The decision has its own page at /fda-decision/TFX-2026-07-29 and a row on /decisions.",
+   "source": "FDA CBER, 2026 biological license application approvals: https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2026-biological-license-application-approvals; Teleflex release (Business Wire), July 29, 2026: https://www.businesswire.com/news/home/20260729569808/en/; FDA press announcement, July 29, 2026: https://fda.gov/news-events/press-announcements/fda-licenses-first-ever-freeze-dried-plasma-product-us"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/UCBJY-2026-10-16",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 15, 2026 approval of Zilbrysq (UCB S.A.), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved a single-dose prefilled autoinjector presentation of ZILBRYSQ (zilucoplan), the first self-administered once-daily autoinjector option for generalized myasthenia gravis on October 15, 2026 (NDA 216834 supplement 15); UCB release (PR Newswire), October 16, 2026, 07:00 ET. The decision has its own page at /fda-decision/UCBJY-2026-10-16 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/216834Orig1s015ltr.pdf; UCB release (PR Newswire), October 16, 2026, 07:00 ET: https://www.prnewswire.com/news-releases/ucb-announces-us-fda-approval-for-zilbrysq-zilucoplan-autoinjector-self-administration-for-adults-living-with-generalized-myasthenia-gravis-302911160.html"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/ALC-2026-10-16",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 16, 2026 approval of Brytly (Alcon Inc.), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved BRYTLY (apraclonidine) ophthalmic solution, 0.125%, for nonprescription use to relieve redness of the eye due to minor eye irritations on October 16, 2026 (NDA 220341 original application); Alcon release (Business Wire), October 16, 2026. The decision has its own page at /fda-decision/ALC-2026-10-16 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220341Orig1s000ltr.pdf; Alcon release (Business Wire), October 16, 2026: https://www.businesswire.com/news/home/20261016454136/en/"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/FMS-2026-10-21",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 19, 2026 approval of Cienby (Fresenius Medical Care AG), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved Cienby (sodium citrate solution) for regional citrate anticoagulation during continuous venovenous hemodialysis or hemodiafiltration in adults and pediatric patients weighing at least 40 kg on October 19, 2026 (NDA 219455 original application); Fresenius Medical Care release (PR Newswire), October 21, 2026, 18:10 ET. The decision has its own page at /fda-decision/FMS-2026-10-21 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219455Orig1s000ltr.pdf; Fresenius Medical Care release (PR Newswire), October 21, 2026, 18:10 ET: https://www.prnewswire.com/news-releases/fresenius-medical-care-brings-kidney-care-innovation-to-critical-care-patients-with-us-launch-of-multifiltratepro-302916083.html"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/NVO-2026-10-23",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's October 23, 2026 approval of Awiqli (Novo Nordisk A/S), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved an expansion of the AWIQLI (insulin icodec-abae) indication to pediatric patients 10 years of age and older with type 2 diabetes mellitus on October 23, 2026 (BLA 761326 supplement 1); Novo Nordisk release (PR Newswire), October 23, 2026, 14:21 ET. The decision has its own page at /fda-decision/NVO-2026-10-23 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761326Orig1s001ltr.pdf; Novo Nordisk release (PR Newswire), October 23, 2026, 14:21 ET: https://www.prnewswire.com/news-releases/novos-awiqli-receives-fda-approval-as-the-first-and-only-once-weekly-insulin-for-children-10-years-of-age-and-older-with-type-2-diabetes-302918384.html"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/NVO-2026-11-20",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's November 20, 2026 approval of Sogroya (Novo Nordisk A/S), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved SOGROYA (somapacitan-beco) for pediatric patients aged 2.5 years and older with growth failure associated with Turner syndrome on November 20, 2026 (BLA 761156 supplement 16); Novo Nordisk release (PR Newswire), November 20, 2026, 11:47 ET. The decision has its own page at /fda-decision/NVO-2026-11-20 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761156Orig1s016,s017ltr.pdf; Novo Nordisk release (PR Newswire), November 20, 2026, 11:47 ET: https://www.prnewswire.com/news-releases/novos-sogroya-receives-fda-approval-as-the-first-and-only-once-weekly-long-acting-growth-hormone-for-children-with-turner-syndrome-ts-302947192.html"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/NVO-2026-12-02",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's December 2, 2026 approval of Ozempic tablets (Novo Nordisk A/S), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved a 25 mg maintenance dose of OZEMPIC (semaglutide) tablets for adults with type 2 diabetes on December 2, 2026 (NDA 213051 supplement 32); Novo Nordisk release (PR Newswire), December 2, 2026, 18:27 ET. The decision has its own page at /fda-decision/NVO-2026-12-02 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213051Orig1s032,%20213051Orig1s035ltr.pdf; Novo Nordisk release (PR Newswire), December 2, 2026, 18:27 ET: https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/SNY-2026-12-22",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's December 18, 2026 approval of Cablivi (Sanofi), so /decisions and the 2026 counts left it out.",
+   "now": "Added: the FDA approved an expanded CABLIVI (caplacizumab-yhdp) indication for adults with acquired thrombotic thrombocytopenic purpura, with immunosuppressive therapy, with or without plasma exchange on December 18, 2026 (BLA 761112 supplement 22); Sanofi release (PR Newswire), December 22, 2026, 08:00 ET. The decision has its own page at /fda-decision/SNY-2026-12-22 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761112Orig1s022ltr.pdf; Sanofi release (PR Newswire), December 22, 2026, 08:00 ET: https://www.prnewswire.com/news-releases/sanofis-cablivi-approved-in-the-us-for-attpittp-with-or-without-plasma-exchange-in-adults-302973110.html"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/ticker/VXRT",
+   "was": "Vaxart's oral COVID-19 vaccine Phase 2b topline was listed twice, once in a window ending June 30, 2027 and once in a window ending December 31, 2027.",
+   "now": "Listed once, in the first half of 2027. Vaxart's third quarter release of November 5, 2026 says “by mid-year 2027”.",
+   "source": "https://www.sec.gov/Archives/edgar/data/72444/000143774926035275/ex_1039446.htm"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/AZN-2025-01-16",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's January 16, 2025 approval of Calquence (AstraZeneca), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved CALQUENCE (acalabrutinib) with bendamustine and rituximab for adults with previously untreated mantle cell lymphoma who are ineligible for autologous hematopoietic stem cell transplantation on January 16, 2025 (NDA 210259 supplement 11 and NDA 216387 supplement 5); FDA notice, January 16, 2025. The decision has its own page at /fda-decision/AZN-2025-01-16 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/210259Orig1s011;216387Orig1s005ltr.pdf; FDA notice, January 16, 2025: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-acalabrutinib-bendamustine-and-rituximab-previously-untreated-mantle-cell-lymphoma; AstraZeneca release (Business Wire), January 17, 2025: https://www.businesswire.com/news/home/20250117223765/en/"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/BVNRY-2025-02-14",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's February 14, 2025 approval of Vimkunya (Bavarian Nordic A/S), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved VIMKUNYA (Chikungunya Vaccine, Recombinant) for the prevention of disease caused by chikungunya virus in people 12 years of age and older on February 14, 2025 (STN 125820/0, a CBER original BLA approval); Bavarian Nordic release (GlobeNewswire), February 14, 2025, 17:27 ET. The decision has its own page at /fda-decision/BVNRY-2025-02-14 and a row on /decisions.",
+   "source": "FDA CBER, 2025 biological license application approvals: https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals; Bavarian Nordic release (GlobeNewswire), February 14, 2025, 17:27 ET: https://www.globenewswire.com/news-release/2025/02/14/3026914/0/en/Bavarian-Nordic-Receives-U-S-FDA-Approval-of-Chikungunya-Vaccine-for-Persons-Aged-12-and-Older.html"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/OPHLY-2025-02-14",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's February 14, 2025 approval of Romvimza (Ono Pharmaceutical Co., Ltd.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved ROMVIMZA (vimseltinib) capsules for adults with symptomatic tenosynovial giant cell tumor for which surgical resection will potentially cause worsening functional limitation or severe morbidity on February 14, 2025 (NDA 219304 original application); Ono Pharmaceutical release (Business Wire), February 14, 2025. The decision has its own page at /fda-decision/OPHLY-2025-02-14 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219304Orig1s000ltr.pdf; Ono Pharmaceutical release (Business Wire), February 14, 2025: https://www.businesswire.com/news/home/20250214768549/en/"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/SCNX-2025-03-18",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 13, 2025 approval of Arbli (Scienture Holdings, Inc.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved ARBLI (losartan potassium) oral suspension, 10 mg/mL, for hypertension in adults and children over 6, stroke risk reduction in hypertension with left ventricular hypertrophy, and diabetic nephropathy in certain patients with type 2 diabetes on March 13, 2025 (NDA 218772 original application); Scienture Holdings release (SEC 8-K Exhibit 99.1), March 18, 2025. The decision has its own page at /fda-decision/SCNX-2025-03-18 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218772Orig1s000ltr.pdf; Scienture Holdings release (SEC 8-K Exhibit 99.1), March 18, 2025: https://www.sec.gov/Archives/edgar/data/1382574/000149315225011152/ex99-1.htm"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/FSNUY-2025-03-26",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 25, 2025 approval of Conexxence / Bomyntra (Fresenius SE & Co. KGaA), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved Conexxence (denosumab-bnht) and Bomyntra (denosumab-bnht) as biosimilars to Prolia and Xgeva on March 25, 2025 (BLA 761398 original application); Fresenius Kabi release, March 26, 2025. The decision has its own page at /fda-decision/FSNUY-2025-03-26 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761398Orig1s000ltr.pdf; Fresenius Kabi release, March 26, 2025: https://www.fresenius-kabi.com/news/fda-approval-for-denosumab-biosimilars"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/GEHC-2025-05-13",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's May 9, 2025 approval of Optison (GE HealthCare Technologies Inc.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved an expansion of the OPTISON (perflutren protein-type A microspheres) indication to include pediatric patients on May 9, 2025 (NDA 020899 supplement 25); GE HealthCare release, May 13, 2025. The decision has its own page at /fda-decision/GEHC-2025-05-13 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/020899Orig1s025ltr.pdf; GE HealthCare release, May 13, 2025: https://www.gehealthcare.com/about/newsroom/press-releases/ge-healthcare-announces-fda-approval-of-pediatric-indication-for-optison-ultrasound-enhancing-agent"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/GEHC-2025-06-24",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 23, 2025 approval of Vizamyl (GE HealthCare Technologies Inc.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a Vizamyl (flutemetamol F 18) label update that adds the selection of patients for amyloid beta-directed therapy, adds quantitative image analysis and removes the limitations of use on June 23, 2025 (NDA 203137 supplement 24); GE HealthCare release, June 24, 2025. The decision has its own page at /fda-decision/GEHC-2025-06-24 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203137Orig1s024ltr.pdf; GE HealthCare release, June 24, 2025: https://investor.gehealthcare.com/node/11231/pdf"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/HKMPY-2025-07-02",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's June 27, 2025 approval of Tyzavan (Hikma Pharmaceuticals PLC), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved TYZAVAN (vancomycin injection), a reformulated ready-to-infuse vancomycin, for septicemia, infective endocarditis and skin, bone and lower respiratory tract infections in adults and children 1 month and older on June 27, 2025 (NDA 211962 supplement 17); Hikma release, July 2, 2025. The decision has its own page at /fda-decision/HKMPY-2025-07-02 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211962Orig1s017ltr.pdf; Hikma release, July 2, 2025: https://www.hikma.com/news/hikma-receives-fda-approval-for-tyzavan-vancomycin-injection-usp-in-the-us/"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/AZN-2025-09-10",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's September 10, 2025 approval of Koselugo (AstraZeneca), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved KOSELUGO (selumetinib) granules and capsules for pediatric patients 1 year of age and older with neurofibromatosis type 1 who have symptomatic, inoperable plexiform neurofibromas on September 10, 2025 (NDA 213756 supplement 5); FDA notice, September 10, 2025. The decision has its own page at /fda-decision/AZN-2025-09-10 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/213756Orig1s005ltr.pdf; FDA notice, September 10, 2025: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-selumetinib-pediatric-patients-1-year-age-and-older-neurofibromatosis-type-1"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/AZN-2025-09-18",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's September 15, 2025 approval of Airsupra (AstraZeneca), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a label update for AIRSUPRA (albuterol and budesonide), an as-needed asthma inhaler, that adds the results of the BATURA trial against albuterol on September 15, 2025 (NDA 214070 supplement 1); AstraZeneca release (Business Wire), September 18, 2025. The decision has its own page at /fda-decision/AZN-2025-09-18 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/214070Orig1s001correctedltr.pdf; AstraZeneca release (Business Wire), September 18, 2025: https://www.businesswire.com/news/home/20250918003238/en"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/HKMPY-2025-09-29",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's September 26, 2025 approval of Enoby / Xtrenbo (Hikma Pharmaceuticals PLC), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved Enoby (denosumab-qbde) and Xtrenbo (denosumab-qbde) as biosimilars to Prolia and Xgeva on September 26, 2025 (BLA 761439 original application); Hikma and Gedeon Richter release, September 29, 2025. The decision has its own page at /fda-decision/HKMPY-2025-09-29 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761439Orig1s000ltr.pdf; Hikma and Gedeon Richter release, September 29, 2025: https://www.hikma.com/news/hikma-and-richter-receive-fda-approval-for-denosumab-biosimilars-enobytm-denosumab-qbde-and-xtrenbotm-denosumab-qbde-referencing-prolia-and-xgeva-respectively/"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/GRFS-2025-12-19",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's December 16, 2025 approval of Fesilty (Grifols SA), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved FESILTY (fibrinogen, human-chmt) for acute bleeding episodes in pediatric and adult patients with congenital fibrinogen deficiency on December 16, 2025 (STN 125833/0, a CBER original BLA approval); Grifols release, December 19, 2025. The decision has its own page at /fda-decision/GRFS-2025-12-19 and a row on /decisions.",
+   "source": "FDA CBER approval letter, December 16, 2025: https://www.fda.gov/media/190222/download; Grifols release, December 19, 2025: https://www.grifols.com/de/view-news/-/news/grifols-receives-us-fda-approval-for-new-fibrinogen-concentrate-fesiltytm-fibrinogen-human-chmt"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/fda-decision/SCPH-2025-03-06",
+   "was": "The decision archive (/decisions, from January 2025) had no entry for the FDA's March 6, 2025 approval of Furoscix (scPharmaceuticals Inc.), so /decisions and the 2025 counts left it out.",
+   "now": "Added: the FDA approved a supplemental application revising the FUROSCIX (furosemide injection) indication to add use in patients with chronic kidney disease, including the nephrotic syndrome on March 6, 2025 (NDA 209988 supplement 3); scPharmaceuticals release (GlobeNewswire), March 6, 2025. The decision has its own page at /fda-decision/SCPH-2025-03-06 and a row on /decisions.",
+   "source": "Drugs@FDA: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s003ltr.pdf; scPharmaceuticals release (GlobeNewswire), March 6, 2025: https://www.globenewswire.com/news-release/2025/03/06/3038597/0/en/scPharmaceuticals-Announces-FDA-Approval-of-Supplemental-New-Drug-Application-Expanding-the-FUROSCIX-Indication-to-Include-the-Treatment-of-Edema-in-Patients-with-Chronic-Kidney-Di.html; MannKind release, October 7, 2025: https://investors.mannkindcorp.com/node/20771"
   }
  ],
  "legacy": [

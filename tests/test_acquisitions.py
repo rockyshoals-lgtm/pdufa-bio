@@ -127,6 +127,13 @@ def page_checks(deals, plant=False):
         f.append(f"hub counts {m and m.groups()} are not the file's {want}")
     rows = dict(re.findall(r'<tr data-deal-row="([^"]+)">(.*?)</tr>', hub, re.S))
     by = {d["id"]: d for d in deals}
+    # a deal first announced after it closed says so, or its two days read as an error (Gilead / Tentarix, 2027-01-01)
+    for d in deals:
+        if d["status"] == "closed" and len(d["closed"]) == 10 and d["closed"] < d["announced"]:
+            y = max(B.FIRST_YEAR, int(d["announced"][:4]))
+            m = re.search(rf'id="{d["id"]}".*?</div>', read(str(y)), re.S)
+            if not m or "before it was announced" not in m.group(0):
+                f.append(f"{d['id']}: closed before its announcement and the card does not say so")
     need = {d["id"] for d in deals if d["status"] != "closed"} | \
         {d["id"] for d in sorted((d for d in deals if d["status"] == "closed"), key=B.last_day, reverse=True)[:B.RECENT_CLOSED]}
     if set(rows) != need:
