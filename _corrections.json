@@ -4340,6 +4340,13 @@
    "was": "The SLGL earnings page named the company Sol-Gel Technologies. The company changed its corporate name to Sol-Gel Therapeutics Ltd., and its shares began trading on Nasdaq under the new name on December 31, 2026.",
    "now": "It names the company Sol-Gel Therapeutics Ltd. The ticker stays SLGL, as the company's release says.",
    "source": "Sol-Gel Form 6-K, exhibit 99.1, December 30, 2026: https://www.sec.gov/Archives/edgar/data/1684693/000117891326005937/exhibit_99-1.htm"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/decisions",
+   "was": "The decisions archive, and its 2025 and 2026 pages, still carried a paragraph written in August 2026: that 307 records had their outcome inferred from the share price, and that the verified 2025 records were 24 CRLs and no approvals. Neither had been true since the records were sourced; the 2025 page lists 205 approvals and 32 CRLs.",
+   "now": "The paragraph says what the archive is: the decisions this site tracked and could source, with a Complete Response Letter added once the company or the FDA has made it public, so a share worked out from it describes our records and not the FDA.",
+   "source": "https://www.pdufa.bio/decisions/2025"
   }
  ],
  "legacy": [

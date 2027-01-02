@@ -175,3 +175,5 @@ Portfolio_Rescore_Apr18_Honest.docx
 portfolio_options_apr7.json
 t60_q2_portfolio_scores.json
 HINT_Q2_Portfolio_Analysis.docx
+# 2027-01-01: the success-rate table's download (inject_quotable.py); same 404 risk as the CSVs above
+!pdufa_site_src/clinical-trial-success-rates/*.csv
