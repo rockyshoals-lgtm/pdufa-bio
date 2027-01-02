@@ -518,6 +518,7 @@ def main():
             f'<p class="sub"><a href="/fda-approvals/companies">Every approval by company</a>, with its FDA letter &middot; '
             f'<a href="/fda-approvals/drugs">every approval by drug application</a>, with any released CRL &middot; '
             f'<a href="/fda-approvals/types">original approvals by NDA type</a>, Type 1 new molecular entity and the rest'
+            f' &middot; <a href="/fda-approvals/novel">every novel drug since 2009, by year</a>'
             + "".join(f' &middot; <a href="/fda-approvals/{yy}">{yy} in one page</a>'
                       for yy in sorted({r[0] for r in rows}, reverse=True)) + '</p>'
             f'<ul style="line-height:1.9">{lis}</ul>' + foot)

@@ -91,6 +91,8 @@ SITE_LINKS = [
     ("Biotech mergers", "/acquisitions"),
     # 2027-01-02: Phase 3 primary results announced in 2025, each with its company release or SEC filing
     ("Phase 3 results 2025", "/research/phase-3-results-2025"),
+    # 2027-01-02: every novel drug the FDA has approved since 2009, by year, from the FDA's own lists
+    ("Novel drugs since 2009", "/fda-approvals/novel"),
     # 2026-12-06 (David's Dec 2 search audit, A9): /llms.txt, the site's guide for AI assistants, was linked only from
     # /developers; a site-wide link lets crawlers and assistants find it from any page (the homepage also sends a
     # Link header to it, pdufa_site_src/vercel.json)
@@ -108,7 +110,7 @@ SITE_GROUPS = [
                   "/fda-this-month", "/earnings", "/acquisitions", "/learn/what-is-a-pdufa-date"]),
     ("Decisions", ["/decisions/2026", "/decisions/2025", "/pdufa-date-changes", "/fda-approval-letters",
                    "/fda-approval-rate"]),
-    ("Approvals", ["/fda-approvals", "/fda-approvals/companies", "/fda-approvals/drugs", "/fda-approvals/types",
+    ("Approvals", ["/fda-approvals", "/fda-approvals/novel", "/fda-approvals/companies", "/fda-approvals/drugs", "/fda-approvals/types",
                    "/research/fda-approval-weekdays", "/devices/decisions"]),
     ("CRLs", ["/crl", "/crl/facts", "/crl/companies", "/crl/review-clock", "/learn/what-is-a-crl"]),
     ("Trials", ["/readouts", "/readouts/oncology", "/research/phase-3-results-2025", "/conferences", "/clinical-trial-success-rates"]),
