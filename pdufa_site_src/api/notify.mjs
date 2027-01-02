@@ -25,7 +25,7 @@ export default async (req, res) => {
   // on the list. A function log is not a database; it rotates away. During a coming-soon
   // window, a silently-dropped signup is unrecoverable, so we fail LOUD and give the person
   // a route that actually works.
-  const FALLBACK = 'pro@pdufa.bio';
+  const FALLBACK = 'info@pdufa.bio';
 
   if (!kvReady()) {
     console.error('waitlist_no_store', { interest });   // no email in the log line
