@@ -304,6 +304,15 @@ def margin(r, ad):
     if r.get("dp") != "day" or not g:
         return None
     gap = (g - ad).days
+    import goal_wording as _gw
+    _eb = _gw.expected_by_day(r)
+    if _eb:
+        # 2027-01-02 (OMW): the company only said it expected a decision by this day
+        ph = f"the {mdy(g)} date {_eb['who']} expected a decision by"
+        if gap == 0:
+            return f"on {ph}"
+        n = abs(gap)
+        return f"{n} day{'s' if n != 1 else ''} {'before' if gap > 0 else 'after'} {ph}"
     if gap == 0:
         return f"on its {mdy(g)} PDUFA goal date"
     n = abs(gap)

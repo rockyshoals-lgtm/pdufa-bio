@@ -31,6 +31,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from site_windows import earliness_allowed, window_label  # noqa: E402
+import goal_wording as GW  # noqa: E402  (2027-01-02 OMW)
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -199,7 +200,7 @@ def decided_heading(doc):
     return re.sub(r'(<h1>[^<]{1,40}?) (?:PDUFA Date|FDA Decision Expected):( <span class="g">)', r'\1 FDA decision:\2', doc, count=1)
 
 
-def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=True, goal_window=""):
+def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=True, goal_window="", eb_who=""):
     """Rewrite the machine-written PENDING phrasing on an event page whose event has decided.
 
     The banner alone left every decided page still saying "is under FDA review", "FDA PDUFA
@@ -223,9 +224,18 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
     # would republish, as a key fact and in the FAQ, the very number the page elsewhere says we
     # cannot support -- so say what we actually know instead.
     show_goal = bool(goal) and not archive_only and goal_sourced
-    goal_kv = (f'<div class="kv"><span>FDA goal date</span><b>{goal}</b></div>'
+    # 2027-01-02 (coordinator's call): a day the company only said it expected a decision by is named as that,
+    # though the early-or-late figures use it as the goal date (goal_wording.expected_by_day)
+    goal_lab = f"Date {eb_who} expected a decision by" if eb_who else "FDA goal date"
+    goal_kv = (f'<div class="kv"><span>{goal_lab}</span><b>{goal}</b></div>'
                if show_goal else "")
-    if show_goal:
+    if show_goal and eb_who:
+        goal_sent = (f" {eb_who} expected the FDA to decide by {goal}; pdufa.bio's early-or-late figures use that day "
+                     f"as the goal date.")
+        # idempotent repair of a page decided before this wording existed
+        doc = doc.replace(f" The FDA goal date for this application was {goal}.", goal_sent)
+        doc = doc.replace(f'<div class="kv"><span>FDA goal date</span><b>{goal}</b></div>', goal_kv)
+    elif show_goal:
         goal_sent = f" The FDA goal date for this application was {goal}."
     elif goal and not archive_only and goal_window:
         # 2026-12-08 red team (RHHBY-gazyva): a sponsor-guided WINDOW ("a decision by December
@@ -256,6 +266,15 @@ def decided_language(doc, tk, drug, word, dcd, goal, archive_only, goal_sourced=
                  + goal_kv, doc)
     # 4. FAQ question + answer (HTML and JSON-LD carry the same strings)
     doc = doc.replace(f"When is the {tk} PDUFA date?", f"What did the FDA decide on {tk}'s {drug}?")
+    # 2027-01-02 (OMW): the pending FAQ shape apply_0102o_expected_by_day.py writes for an expected-by day
+    doc = re.sub(r"When is the FDA expected to decide on " + re.escape(tk) + r"'s ([^?<\"]+)\?",
+                 lambda m: f"What did the FDA decide on {tk}'s {m.group(1)}?", doc)
+    doc = re.sub(r"[A-Z][A-Za-z&.' -]{1,40} says the FDA is expected to decide on " + re.escape(tk) + r" \((.*?)\) (.*?) by "
+                 r"\d{4}-\d{2}-\d{2}; it has not called that day a PDUFA goal date\. Dates are company/FDA-sourced and can "
+                 r"slip\. Verify against primary filings\.",
+                 lambda m: (f"The FDA decided {tk}'s ({m.group(1)}) application for {m.group(2)} "
+                            f"{faq_on}: {word}.{goal_sent} Verify against the linked primary source."),
+                 doc)
     # company names nest parentheses (Takeda's ADS description) and drug names carry
     # "vs." -- both sides are lazy, anchored on the fixed template words around them
     doc = re.sub(r"The FDA PDUFA target date for " + re.escape(tk) + r" \((.*?)\) is \d{4}-\d{2}-\d{2} "
@@ -678,10 +697,14 @@ def main():
         # site_windows.earliness_allowed, so the renderers cannot disagree with the statistic.
         if not earliness_allowed(r):
             delta = None
+        _eb = GW.expected_by_day(r)
+        _ebp = f"the {pretty(goal)} date {_eb['who']} expected a decision by" if _eb else ""
         timing = ("" if delta is None else
-                  " on its goal date" if delta == 0 else
-                  f", {-delta} {_dw(-delta)} before its {pretty(goal)} goal date" if delta < 0 else
-                  f", {delta} {_dw(delta)} after its {pretty(goal)} goal date")
+                  (f" on {_ebp}" if _eb else " on its goal date") if delta == 0 else
+                  (f", {-delta} {_dw(-delta)} before {_ebp}" if _eb else
+                   f", {-delta} {_dw(-delta)} before its {pretty(goal)} goal date") if delta < 0 else
+                  (f", {delta} {_dw(delta)} after {_ebp}" if _eb else
+                   f", {delta} {_dw(delta)} after its {pretty(goal)} goal date"))
         ok = oc == "Approved"
         col = "#46d17f" if ok else "#ff8f6b"
         word = "Approved" if ok else ("Complete Response Letter" if oc == "CRL" else oc)
@@ -723,7 +746,7 @@ def main():
         # The pending template phrasing must go with the banner, every run (idempotent:
         # each rewrite matches only the pending form). Drug name for the FAQ question comes
         # from the h1's highlighted span, which is what the page itself calls the drug.
-        hm = re.search(r'<h1>[A-Z]{1,6} (?:PDUFA Date|FDA decision): <span class="g">(.+?)</span></h1>', new)
+        hm = re.search(r'<h1>[A-Z]{1,6} (?:PDUFA Date|FDA Decision Expected|FDA decision): <span class="g">(.+?)</span></h1>', new)
         page_drug = _html.unescape(hm.group(1)) if hm else str(r.get("name") or "")
         # 2026-09-20: goal_sourced is about the GOAL's provenance only. earliness_allowed now
         # also refuses a row whose ACTION date is an announcement day (TLX), and that row's goal
@@ -742,7 +765,8 @@ def main():
             if not (_gw and _src and f"by {_gw}" in _html.unescape(_src.group(1))):
                 _gw = ""
         new = decided_language(new, tk, page_drug, word, dcd, goal, archive_only,
-                               goal_sourced=goal_ok, goal_window=_gw)
+                               goal_sourced=goal_ok, goal_window=_gw,
+                               eb_who=(GW.expected_by_day(r) or {}).get("who", ""))
         if not archive_only:
             new = sib_note(r, new)
         if acted != dcd:

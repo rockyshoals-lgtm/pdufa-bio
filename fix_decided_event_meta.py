@@ -32,6 +32,8 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "pdufa_site_src")
+sys.path.insert(0, HERE)
+import goal_wording as GW  # noqa: E402  (2027-01-02 OMW)
 B, E = "<!--DECBAN:BEGIN-->", "<!--DECBAN:END-->"
 MON = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
        "November", "December"]
@@ -122,6 +124,9 @@ def describe(row, drug, word, dcd):
     ind = str(d.get("indication_short") or d.get("title_indication") or "").strip()
     goal = (row.get("d") if str(row.get("dp") or "day") == "day" and not d.get("goal_unsourced") else None)
     g = f" The PDUFA goal date was {pretty(goal)}." if goal else ""
+    _eb = GW.expected_by_day(row) if goal else None
+    if _eb:
+        g = f" {_eb['who']} had expected a decision by {pretty(goal)}."   # 2027-01-02 (OMW): the company's words
     f_ind = f" for {ind}" if ind else ""
     # 2026-12-07 red team: a supplement (record "NDA 219083 S-002") is not the drug's first approval; MYQORZO was
     # first approved for oHCM on 2025-12-19, so "MYQORZO was approved by the FDA on November 13, 2026 for
