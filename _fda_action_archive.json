@@ -1100,6 +1100,15 @@
   "record": "BL 125742/656",
   "source_url": "https://www.fda.gov/media/188439/download"
  },
+ "BVNRY-2025-02-14": {
+  "basis": "OMW 2027-01-02: FDA CBER record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-02-14",
+  "name": "Vimkunya (Chikungunya Vaccine, Recombinant)",
+  "oc": "Approved",
+  "record": "STN 125820/0, a CBER original BLA approval",
+  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals"
+ },
  "CAPR-2025-07-11": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
   "checked": "2026-11-18",
@@ -1264,6 +1273,33 @@
   "record": "NDA 219455 original application",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219455Orig1s000ltr.pdf"
  },
+ "FSNUY-2025-03-26": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-03-25",
+  "name": "Conexxence / Bomyntra (denosumab-bnht)",
+  "oc": "Approved",
+  "record": "BLA 761398 original application 1",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761398Orig1s000ltr.pdf"
+ },
+ "GEHC-2025-05-13": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-05-09",
+  "name": "Optison (perflutren protein-type A microspheres)",
+  "oc": "Approved",
+  "record": "NDA 020899 supplement 25",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/020899Orig1s025ltr.pdf"
+ },
+ "GEHC-2025-06-24": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-06-23",
+  "name": "Vizamyl (flutemetamol F 18)",
+  "oc": "Approved",
+  "record": "NDA 203137 supplement 24",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/203137Orig1s024ltr.pdf"
+ },
  "GILD-2025-06-18": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
   "checked": "2026-11-26",
@@ -1341,6 +1377,15 @@
   "oc": "Approved",
   "record": "NDA 218010 S-004",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/218010Orig1s004ltr.pdf"
+ },
+ "GRFS-2025-12-19": {
+  "basis": "OMW 2027-01-02: FDA CBER record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-12-16",
+  "name": "Fesilty (fibrinogen, human-chmt)",
+  "oc": "Approved",
+  "record": "STN 125833/0, a CBER original BLA approval",
+  "source_url": "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals"
  },
  "GSK-2025-02-18": {
   "basis": "held-page audit 2026-11-26: FDA record read directly",
@@ -1461,6 +1506,24 @@
    "TECVAYLI",
    "teclistamab-cqyv"
   ]
+ },
+ "HKMPY-2025-07-02": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-06-27",
+  "name": "Tyzavan (vancomycin injection)",
+  "oc": "Approved",
+  "record": "NDA 211962 supplement 17",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211962Orig1s017ltr.pdf"
+ },
+ "HKMPY-2025-09-29": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-09-26",
+  "name": "Enoby / Xtrenbo (denosumab-qbde)",
+  "oc": "Approved",
+  "record": "BLA 761439 original application 1",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/761439Orig1s000ltr.pdf"
  },
  "HRMY-2026-02-17": {
   "checked": "2026-10-03",
@@ -2607,6 +2670,15 @@
   "record": "BLA 761232 supplement 18",
   "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761232Orig1s018ltr.pdf"
  },
+ "OPHLY-2025-02-14": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-02-14",
+  "name": "Romvimza (vimseltinib)",
+  "oc": "Approved",
+  "record": "NDA 219304 original application",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/219304Orig1s000ltr.pdf"
+ },
  "OTLK-2025-08-28": {
   "basis": "red team 2026-11-18: FDA Complete Response Letter file read directly",
   "checked": "2026-11-18",
@@ -3099,6 +3171,24 @@
    "IMCIVREE",
    "setmelanotide"
   ]
+ },
+ "SCNX-2025-03-18": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-03-13",
+  "name": "Arbli (losartan potassium) oral suspension",
+  "oc": "Approved",
+  "record": "NDA 218772 original application",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/218772Orig1s000ltr.pdf"
+ },
+ "SCPH-2025-03-06": {
+  "basis": "OMW 2027-01-02: Drugs@FDA record read (apply_0102h_decisions.py)",
+  "checked": "2027-01-02",
+  "date": "2025-03-06",
+  "name": "Furoscix (furosemide injection)",
+  "oc": "Approved",
+  "record": "NDA 209988 supplement 3",
+  "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/209988Orig1s003ltr.pdf"
  },
  "SLNO-2025-03-26": {
   "basis": "decision-timing census 2026-11-26: FDA record read",
