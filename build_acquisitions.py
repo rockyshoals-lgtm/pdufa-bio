@@ -289,7 +289,7 @@ def pl(n, one, many):
 
 SCOPE = ("A deal is listed when it was announced, or was still open, on or after January 1, 2026, at least one side is "
          "publicly traded, and the business makes or supplies drugs, biologics, devices or diagnostics. Licenses, "
-         "minority stakes and rumors are not listed.")
+         "minority stakes, mergers with blank-check companies (SPACs) and rumors are not listed.")
 NOTES = ('<h2>How to read this list</h2><p class="sub">' + SCOPE + ' The list is built by hand from company releases and '
          'SEC filings and is not complete.</p><p class="sub">Terms are in our words with the companies\' own figures. '
          'Equity value, enterprise value and "up to" totals measure different things, so each figure says which it is. '
