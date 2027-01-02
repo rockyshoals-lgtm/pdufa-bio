@@ -1222,7 +1222,7 @@
    "kind": "acquisition",
    "buyer": "AstraZeneca",
    "buyer_short": "AstraZeneca",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: AZN",
    "buyer_ticker": "AZN",
    "target": "Modella AI",
    "target_short": "Modella AI",
@@ -1296,7 +1296,7 @@
    "ended_source": {},
    "after": "",
    "drugs": [],
-   "status_note": "Penumbra stockholders approved the deal on May 6, 2026. Both companies received a second request from the FTC on March 16, 2026.",
+   "status_note": "Penumbra stockholders approved the deal on May 6, 2026. Both companies received a second request from the FTC on March 16, 2026. The European Commission approved it on December 18, 2026 with conditions: Boston Scientific must sell its peripheral embolization coils business, and the deal can close only after the Commission approves that buyer.",
    "next_dates": [],
    "site": {
     "all_rows_of": [
@@ -1308,8 +1308,8 @@
     ],
     "terms": []
    },
-   "checked": "2027-01-01",
-   "read_notes": "Medical device: clot removal products. The January release expected completion in 2026; Boston Scientific's third quarter 10-Q moved it to early 2027. Penumbra stockholders approved on May 6, 2026. Both companies received an FTC second request on March 16, 2026. Cash and stock election forms were mailed December 22, 2026 (Penumbra 8-K: https://www.sec.gov/Archives/edgar/data/0001321732/000095010326019675/dp259019_8k.htm).",
+   "checked": "2027-01-02",
+   "read_notes": "Medical device: clot removal products. The January release expected completion in 2026; Boston Scientific's third quarter 10-Q moved it to early 2027. Penumbra stockholders approved on May 6, 2026. Both companies received an FTC second request on March 16, 2026. Cash and stock election forms were mailed December 22, 2026 (Penumbra 8-K: https://www.sec.gov/Archives/edgar/data/0001321732/000095010326019675/dp259019_8k.htm). EU decision: Commission release IP/26/2863, read in the copy at https://ieu-monitoring.com/editorial/eu-commission-conditionally-approves-boston-scientifics-acquisition-of-penumbra/1257009/ (\"Boston Scientific can only implement the acquisition of Penumbra following that approval.\").",
    "headline_usd_m": 14500,
    "headline_basis": "enterprise value"
   },
@@ -2048,7 +2048,7 @@
    "kind": "acquisition",
    "buyer": "Novartis",
    "buyer_short": "Novartis",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: NVS",
    "buyer_ticker": "NVS",
    "target": "Pikavation Therapeutics, Inc. (subsidiary of Synnovation Therapeutics, LLC)",
    "target_short": "Pikavation",
@@ -2260,7 +2260,7 @@
    "kind": "acquisition",
    "buyer": "Novartis",
    "buyer_short": "Novartis",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: NVS",
    "buyer_ticker": "NVS",
    "target": "Excellergy, Inc.",
    "target_short": "Excellergy",
@@ -2953,7 +2953,7 @@
    "kind": "acquisition",
    "buyer": "Eli Lilly and Company",
    "buyer_short": "Eli Lilly",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: LLY",
    "buyer_ticker": "LLY",
    "target": "CrossBridge Bio, Inc.",
    "target_short": "CrossBridge Bio",
@@ -4027,7 +4027,7 @@
    "kind": "acquisition",
    "buyer": "Eli Lilly and Company",
    "buyer_short": "Eli Lilly",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: LLY",
    "buyer_ticker": "LLY",
    "target": "Engage Biologics Inc. (Engage Bio)",
    "target_short": "Engage Bio",
@@ -4788,7 +4788,7 @@
    "kind": "acquisition",
    "buyer": "Eli Lilly and Company",
    "buyer_short": "Eli Lilly",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: LLY",
    "buyer_ticker": "LLY",
    "target": "4E Therapeutics",
    "target_short": "4E Therapeutics",
@@ -5310,7 +5310,7 @@
    "kind": "acquisition",
    "buyer": "Novartis",
    "buyer_short": "Novartis",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: NVS",
    "buyer_ticker": "NVS",
    "target": "Myricx Pharma Limited (Myricx Bio)",
    "target_short": "Myricx Bio",
@@ -7333,6 +7333,57 @@
    "read_notes": "The buying entity is Shionogi Inc., the US subsidiary. The closing date is the date of the completion release (Japan); no separate closing day was found."
   },
   {
+   "id": "hepion-gravitas-2026-10-06",
+   "kind": "acquisition",
+   "buyer": "Hepion Pharmaceuticals, Inc.",
+   "buyer_short": "Hepion Pharmaceuticals",
+   "buyer_listing": "OTCQB: HEPA",
+   "buyer_ticker": "HEPA",
+   "target": "Gravitas Life Sciences LLC",
+   "target_short": "Gravitas Life Sciences",
+   "target_listing": "private",
+   "target_ticker": "",
+   "announced": "2026-10-06",
+   "announced_source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/0001583771/000149315226046546/form8-k.htm",
+    "what": "Hepion 8-K, October 9, 2026",
+    "quote": "On October 6, 2026, Hepion Pharmaceuticals, Inc. (the “Company”) entered into a Membership Interest Purchase Agreement"
+   },
+   "status": "closed",
+   "terms": "Hepion gives Gravitas's sole member the right to $2,000,000 in cash and 25,000,000 Hepion shares. Signed and closed the same day.",
+   "terms_quote": "(i) $2,000,000 in cash and (ii) 25,000,000 shares of the Company’s common stock",
+   "expected_close": "",
+   "expected_close_source": {},
+   "closed": "2026-10-06",
+   "closed_text": "",
+   "closed_source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/0001583771/000149315226046546/form8-k.htm",
+    "what": "Hepion 8-K, October 9, 2026",
+    "quote": "On October 6, 2026, the Company completed the acquisition of all of the issued and outstanding membership interests of GLS"
+   },
+   "ended": "",
+   "ended_why": "",
+   "ended_source": {},
+   "after": "",
+   "drugs": [
+    "GV104 (nalmefene buccal film)"
+   ],
+   "status_note": "",
+   "next_dates": [],
+   "site": {
+    "all_rows_of": [],
+    "tickers": [
+     "HEPA"
+    ],
+    "terms": [
+     "GV104",
+     "nalmefene"
+    ]
+   },
+   "checked": "2027-01-02",
+   "read_notes": "The day is the agreement and closing day; the 8-K was filed October 9, 2026. An amended 8-K with the business description and accounts followed in December 2026."
+  },
+  {
    "id": "viatris-pacira-2026-10-08",
    "kind": "acquisition",
    "buyer": "Viatris Inc.",
@@ -7448,6 +7499,60 @@
    },
    "checked": "2027-01-01",
    "read_notes": "The December 29, 2026 filing in the lead is an 8-K/A for this same deal, not a new one."
+  },
+  {
+   "id": "labcorp-bioreference-clinical-2026-10-15",
+   "kind": "asset purchase",
+   "buyer": "Labcorp",
+   "buyer_short": "Labcorp",
+   "buyer_listing": "NYSE: LH",
+   "buyer_ticker": "LH",
+   "target": "BioReference Health, LLC (select assets; OPKO Health subsidiary)",
+   "target_short": "BioReference Health testing assets",
+   "target_listing": "Nasdaq: OPK (parent, OPKO Health)",
+   "target_ticker": "OPK",
+   "announced": "2026-10-15",
+   "announced_source": {
+    "url": "https://ir.labcorp.com/news-releases/news-release-details/labcorp-enters-agreement-opko-health-acquire-select-assets",
+    "what": "Labcorp release, October 15, 2026",
+    "quote": "they have entered into an agreement for Labcorp to acquire select assets of BioReference Health, LLC"
+   },
+   "status": "announced",
+   "terms": "Labcorp pays $722 million in cash at closing, adjusted for the business's revenue at closing, plus up to $150 million tied to revenue from the 4Kscore Test.",
+   "terms_quote": "The purchase price for the transaction is $722 million in cash at closing | up to an additional $150 million in an earnout based on revenue from the 4Kscore Test",
+   "expected_close": "",
+   "expected_close_source": {},
+   "closed": "",
+   "closed_text": "",
+   "closed_source": {},
+   "ended": "",
+   "ended_why": "",
+   "ended_source": {},
+   "after": "",
+   "drugs": [
+    "4Kscore Test (prostate cancer blood test)"
+   ],
+   "status_note": "Closing needs US antitrust (HSR) clearance. The agreement is dated October 14, 2026, per OPKO's third quarter 10-Q.",
+   "next_dates": [
+    {
+     "date": "2027-04-14",
+     "what": "If the deal has not closed by this day, either side may end the agreement, unless they extend it.",
+     "url": "https://www.sec.gov/Archives/edgar/data/944809/000119312526447364/opk-20260930.htm",
+     "quote": "terminate the agreement if the transaction has not closed by April 14, 2027, subject to extension by mutual agreement,"
+    }
+   ],
+   "site": {
+    "all_rows_of": [],
+    "tickers": [
+     "LH",
+     "OPK"
+    ],
+    "terms": [
+     "4Kscore"
+    ]
+   },
+   "checked": "2027-01-02",
+   "read_notes": "OPKO itself stays listed. An earlier sale of BioReference oncology testing assets to Labcorp closed September 15, 2025 and is a different deal. No closing found in a search on January 2, 2027."
   },
   {
    "id": "merck-kgaa-silence-2026-10-19",
@@ -7713,6 +7818,52 @@
    },
    "checked": "2027-01-01",
    "read_notes": "The company kept the name and the ticker BOLT in the release."
+  },
+  {
+   "id": "labcorp-millennium-health-2026-10-23",
+   "kind": "acquisition",
+   "buyer": "Labcorp",
+   "buyer_short": "Labcorp",
+   "buyer_listing": "NYSE: LH",
+   "buyer_ticker": "LH",
+   "target": "Millennium Health",
+   "target_short": "Millennium Health",
+   "target_listing": "private",
+   "target_ticker": "",
+   "announced": "2026-10-23",
+   "announced_source": {
+    "url": "https://www.labcorp.com/education-events/press-releases/labcorp-announces-definitive-agreement-acquire-millennium-health",
+    "what": "joint release, October 23, 2026",
+    "quote": "they have entered into a definitive agreement for Labcorp to acquire Millennium Health."
+   },
+   "status": "closed",
+   "terms": "The announcement gives no price. Millennium Health runs a laboratory for drug testing.",
+   "terms_quote": "Financial terms were not disclosed.",
+   "expected_close": "",
+   "expected_close_source": {},
+   "closed": "2026-11-04",
+   "closed_text": "",
+   "closed_source": {
+    "url": "https://ir.labcorp.com/news-releases/news-release-details/labcorp-completes-acquisition-millennium-health",
+    "what": "Labcorp release, November 4, 2026",
+    "quote": "today announces it has completed its acquisition of Millennium Health"
+   },
+   "ended": "",
+   "ended_why": "",
+   "ended_source": {},
+   "after": "",
+   "drugs": [],
+   "status_note": "",
+   "next_dates": [],
+   "site": {
+    "all_rows_of": [],
+    "tickers": [
+     "LH"
+    ],
+    "terms": []
+   },
+   "checked": "2027-01-02",
+   "read_notes": "Trade press (MedTech Dive) cites Labcorp's third quarter 10-Q for $245 million upfront and up to $130 million in milestones; the passage could not be opened (the stored copy is cut off), so the figures are not shown. Read it at https://www.sec.gov/Archives/edgar/data/920148/000092014826000222/lh-20260930.htm and add them."
   },
   {
    "id": "pelthos-castle-creek-2026-10-30",
@@ -8057,7 +8208,7 @@
    "kind": "acquisition",
    "buyer": "Eli Lilly and Company",
    "buyer_short": "Eli Lilly",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: LLY",
    "buyer_ticker": "LLY",
    "target": "Calytrix Bio",
    "target_short": "Calytrix Bio",
@@ -8205,7 +8356,7 @@
    "kind": "acquisition",
    "buyer": "Eli Lilly and Company",
    "buyer_short": "Eli Lilly",
-   "buyer_listing": "",
+   "buyer_listing": "NYSE: LLY",
    "buyer_ticker": "LLY",
    "target": "LoQus23 Therapeutics",
    "target_short": "LoQus23 Therapeutics",
@@ -8637,7 +8788,7 @@
    "kind": "acquisition",
    "buyer": "GSK plc",
    "buyer_short": "GSK",
-   "buyer_listing": "",
+   "buyer_listing": "LSE/NYSE: GSK",
    "buyer_ticker": "GSK",
    "target": "Clement Therapeutics, Inc.",
    "target_short": "Clement Therapeutics",
@@ -8880,6 +9031,60 @@
    },
    "checked": "2027-01-01",
    "read_notes": "This is the exercise of an option from a 2023 collaboration, done by buying a one-program subsidiary. Tentarix itself was not bought. The release names no drug."
+  },
+  {
+   "id": "intelligent-bio-smartox-2026-12-31",
+   "kind": "acquisition",
+   "buyer": "Intelligent Bio Solutions Inc.",
+   "buyer_short": "Intelligent Bio Solutions",
+   "buyer_listing": "Nasdaq: INBS",
+   "buyer_ticker": "INBS",
+   "target": "Smart Sales, LLC (SMARTOX)",
+   "target_short": "SMARTOX",
+   "target_listing": "private",
+   "target_ticker": "",
+   "announced": "2026-12-31",
+   "announced_source": {
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing.html",
+    "what": "Intelligent Bio Solutions release, December 31, 2026",
+    "quote": "entered into a definitive membership interest purchase agreement"
+   },
+   "status": "announced",
+   "terms": "Intelligent Bio Solutions pays $800,000 in cash, subject to customary adjustments. Of that, $80,000 is held in escrow for 18 months after closing.",
+   "terms_quote": "The purchase price is $800,000 in cash, payable on a cash-free, debt-free basis | Of the purchase price, $80,000 will be held in escrow for 18 months after the Closing",
+   "expected_close": "first quarter of 2027",
+   "expected_close_source": {
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing.html",
+    "quote": "expected to close in the first calendar quarter of 2027."
+   },
+   "closed": "",
+   "closed_text": "",
+   "closed_source": {},
+   "ended": "",
+   "ended_why": "",
+   "ended_source": {},
+   "after": "",
+   "drugs": [],
+   "status_note": "SMARTOX sells drug and alcohol tests. The agreement is dated December 30, 2026.",
+   "next_dates": [
+    {
+     "date": "2027-01-21",
+     "what": "If the deal has not closed by this day, either side may end the agreement.",
+     "url": "https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/form8-k.htm",
+     "quote": "if the Closing has not occurred by January 21, 2027"
+    }
+   ],
+   "site": {
+    "all_rows_of": [],
+    "tickers": [
+     "INBS"
+    ],
+    "terms": [
+     "SMARTOX"
+    ]
+   },
+   "checked": "2027-01-02",
+   "read_notes": "Terms from the 8-K: https://www.sec.gov/Archives/edgar/data/1725430/000149315226058971/form8-k.htm"
   }
  ]
 }
