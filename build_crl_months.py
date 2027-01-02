@@ -488,6 +488,28 @@ def desc_items(letters, ours, ann, ym=""):
     return [t for _, _, t in sorted(items)]
 
 
+def repeat_note(letters, ours):
+    """Which of the month's released letters are the same Complete Response Letters as tracked decisions just named.
+
+    2027-01-01: ChatGPT, answering "which drugs received complete response letters in December 2026" from this page,
+    counted Praxis twice (once as a tracked decision, once as a company in the FDA's release). A pair is stated only
+    when the decision page itself links that letter's PDF (link_crl_letters.py), never on a name alone."""
+    same = []
+    for _, t, _, href in sorted(ours):
+        p = os.path.join(SITE, href.strip("/"), "index.html")
+        doc = io.open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+        for l in letters:
+            if f"download.open.fda.gov/crl/{_q(l['fn'])}" in doc:
+                d = short_drug(page_drug(href))
+                same.append(f"{short_company(l['company'])}'s is the {d} letter ({t})" if d else
+                            f"{short_company(l['company'])}'s is the {t} letter")
+    same = list(dict.fromkeys(same))
+    if not same:
+        return ""
+    lst = same[0] if len(same) == 1 else ", ".join(same[:-1]) + " and " + same[-1]
+    return f" {lst} already named above, not {'a further one' if len(same) == 1 else 'further ones'}."
+
+
 def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), tracking=True):
     name = f"{MON[m - 1].capitalize()} {y}"
     n = len(letters)
@@ -543,7 +565,7 @@ def page(y, m, letters, ours, n_dec, upd, prev_, next_, ann=(), days=(), trackin
             if c and c not in cos:
                 cos.append(c)
         which.append(f"The FDA's own release holds {n} letter{'s' if n != 1 else ''} dated {name}, sent to "
-                     + ", ".join(cos) + ".")
+                     + ", ".join(cos) + "." + repeat_note(letters, ours))
     for r in sorted(ann, key=lambda r: r["announce_date"]):
         which.append(ann_sentence(r))
     if not which and not tracking:

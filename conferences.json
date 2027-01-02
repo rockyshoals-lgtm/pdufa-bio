@@ -37,8 +37,7 @@
    "end": "2026-09-28",
    "city": "San Diego, US",
    "focus": "Oncology - Pancreatic",
-   "source": "https://www.aacr.org/meeting/aacr-conference-on-pancreatic-cancer/",
-   "venue": "Hilton San Diego Bayfront"
+   "source": "https://www.aacr.org/about-the-aacr/newsroom/media-advisories/register-today-aacr-conference-on-pancreatic-cancer-september-25-28/"
   },
   {
    "code": "ASTRO",
@@ -2006,7 +2005,6 @@
    "city": "Barcelona, ES",
    "focus": "Oncology",
    "source": "https://www.esmo.org/meeting-calendar/esmo-congress-2027",
-   "venue": "Fira Barcelona Gran Via",
    "verified_on": "2026-12-28"
   },
   {
@@ -2073,6 +2071,7 @@
   },
   {
    "code": "ENA",
+   "label": "AACR-NCI-EORTC",
    "name": "AACR-NCI-EORTC International Conference on Molecular Targets and Cancer Therapeutics",
    "start": "2027-10-26",
    "end": "2027-10-30",
@@ -2194,7 +2193,6 @@
    "city": "Singapore, SG",
    "focus": "Oncology, Asia-Pacific",
    "source": "https://www.esmo.org/meeting-calendar/esmo-asia-congress-2027",
-   "venue": "Suntec Singapore Convention & Exhibition Centre",
    "verified_on": "2026-12-28"
   },
   {
