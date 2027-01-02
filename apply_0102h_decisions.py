@@ -310,7 +310,9 @@ def h1_text(e):
 def main():
     import build_decision_page as bdp
     px = json.load(open(os.path.join(HERE, "_chart_pxcache.json")))
-    assert len({(e["t"], e["day"]) for e in D}) == len(D) == 10
+    # 2027-01-02: nine of the ten are carried by PR 1097 (BiopharmCatalyst check thread); only SCPH stays here.
+    D[:] = [e for e in D if e["t"] == "SCPH"]
+    assert len({(e["t"], e["day"]) for e in D}) == len(D) == 1
     for e in D:   # build_breadcrumbs.py falls back to the slug for an h1 over 110 characters
         assert len(h1_text(e)) <= 110, (e["t"], e["day"], len(h1_text(e)))
     specs = []
