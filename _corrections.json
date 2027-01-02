@@ -4347,6 +4347,13 @@
    "was": "The decisions archive, and its 2025 and 2026 pages, still carried a paragraph written in August 2026: that 307 records had their outcome inferred from the share price, and that the verified 2025 records were 24 CRLs and no approvals. Neither had been true since the records were sourced; the 2025 page lists 205 approvals and 32 CRLs.",
    "now": "The paragraph says what the archive is: the decisions this site tracked and could source, with a Complete Response Letter added once the company or the FDA has made it public, so a share worked out from it describes our records and not the FDA.",
    "source": "https://www.pdufa.bio/decisions/2025"
+  },
+  {
+   "date": "2027-01-02",
+   "page": "/ticker/VXRT",
+   "was": "Vaxart's oral COVID-19 vaccine Phase 2b topline was listed twice, once in a window ending June 30, 2027 and once in a window ending December 31, 2027.",
+   "now": "Listed once, in the first half of 2027. Vaxart's third quarter release of November 5, 2026 says “by mid-year 2027”.",
+   "source": "https://www.sec.gov/Archives/edgar/data/72444/000143774926035275/ex_1039446.htm"
   }
  ],
  "legacy": [
