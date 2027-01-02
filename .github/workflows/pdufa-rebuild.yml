@@ -722,7 +722,9 @@ jobs:
         timeout-minutes: 12
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
-        run: python readout_miner.py --source edgar --edgar-days 30 --edgar-docs 200
+        # 2027-01-02: the SEC_USER_AGENT secret is empty, so until PR 1118 every run since early Oct 2026 read 0 SEC
+        # filings here. 95 days re-covers that gap (filings back to late Sep); the doc cap still bounds the work.
+        run: python readout_miner.py --source edgar --edgar-days 95 --edgar-docs 200
 
       # 2026-12-06: each open PDUFA sponsor's cash, investments and single-quarter operating cash flow from its latest
       # 10-Q/10-K, read from SEC XBRL company facts into _sponsor_cash.json. Advisory: if SEC cannot be read the last
@@ -1910,6 +1912,7 @@ jobs:
           git add _bing_page_demand.json 2>/dev/null || true   # bing_page_demand.py
           git add catalysts_out/conference_presenters_mined.csv 2>/dev/null || true
           git add -f readout_miner.csv 2>/dev/null || true
+          git add -f readout_miner_watchlist.csv 2>/dev/null || true   # half-year / bare-year guidance, kept for review
           # Self-heal: a tracked file this run changed but did not stage is a cache that will be rebuilt from scratch
           # next run (how the ChEMBL cache cost 15 minutes a day). Name each one so it gets added above.
           unstaged=$(git diff --name-only)
