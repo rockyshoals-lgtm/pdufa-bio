@@ -166,6 +166,18 @@ def row_event(e, today, cutoff, runup_note, stamp):
     # /calendar/pdufa.ics leaves out a year-only goal; the hubs and /readouts still list it under its year.
     if dp not in ("day", "month", "quarter"):
         return None
+    # 2027-01-01 (OMW): a decided PDUFA row whose sponsor stated no goal date (goal_unsourced) is dated by its
+    # announcement day, so its one calendar day was the release's (NVS Khondaya on Dec 15, though the FDA approved it
+    # on Dec 14). It moves to the FDA's own action day where an FDA letter or record gives one, as /calendar/pdufa.ics
+    # does (build_pdufa_ics.decision_day); a sourced goal date stays where it is. The UID is the row id, not the date.
+    d_uid = d   # a row with no id keeps its old UID (ticker + stored date) when its day moves
+    _d0 = e.get("_d") or {}
+    _fad0 = str(_d0.get("fda_action_date") or "")[:10]
+    if (e.get("type") == "PDUFA" and dp == "day" and str(e.get("st") or "").lower() == "decided"
+            and _d0.get("goal_unsourced") and not _d0.get("decision_date_unsourced")
+            and re.match(r"^\d{4}-\d{2}-\d{2}$", _fad0) and _fad0 != str(d)[:10]
+            and str(d)[:10] == str(_d0.get("announcement_date") or e.get("dcd") or "")[:10]):
+        d = _fad0
     try:
         s, end = window(d, dp)
     except Exception:
@@ -253,7 +265,7 @@ def row_event(e, today, cutoff, runup_note, stamp):
             desc.insert(-1, f"Primary source: {raw_url}")
 
     return ["BEGIN:VEVENT",
-          f"UID:{esc(e.get('id') or (tick + d))}@pdufa.bio",
+          f"UID:{esc(e.get('id') or (tick + d_uid))}@pdufa.bio",
           f"DTSTAMP:{stamp}",
           f"DTSTART;VALUE=DATE:{s.strftime('%Y%m%d')}",
           f"DTEND;VALUE=DATE:{end.strftime('%Y%m%d')}",
