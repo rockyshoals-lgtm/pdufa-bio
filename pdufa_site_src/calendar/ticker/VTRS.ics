@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-7e161f2b6fdf94f3da8c@pdufa.bio
 DTSTAMP:20261017T042951Z
+SEQUENCE:0
+LAST-MODIFIED:20261017T042951Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:IRD/VTRS FDA decision (Approved): Phentolamine ophthalmic solution 
@@ -48,16 +50,18 @@ DESCRIPTION:Phentolamine ophthalmic solution 0.75%\, Opus Genetics\, Inc. (
  eatment-of-presbyopia\npdufa.bio: https://www.pdufa.bio/fda-decision/IRD-2
  026-10-16\nAll-day\, on the US Eastern date. Facts only\, not investment a
  dvice.
-LAST-MODIFIED:20261017T042951Z
 URL:https://www.pdufa.bio/fda-decision/IRD-2026-10-16
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-f35f3adcdf44184f79d5@pdufa.bio
-DTSTAMP:20261223T040630Z
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:VTRS FDA decision (Approved): MR-107A-02 (fast-acting meloxicam)
+SUMMARY:VTRS FDA decision announced (Approved): MR-107A-02 (fast-acting mel
+ oxicam)
 DESCRIPTION:MR-107A-02 (fast-acting meloxicam)\, Viatris Inc. (VTRS).\nFDA 
  decision: Approved. Announced on December 22\, 2026\; the FDA's action day
   is not in a public FDA record. The PDUFA goal date was December 27\, 2026
@@ -69,7 +73,6 @@ DESCRIPTION:MR-107A-02 (fast-acting meloxicam)\, Viatris Inc. (VTRS).\nFDA
  6000037/exhibit991-2q26earningsrel.htm\npdufa.bio: https://www.pdufa.bio/f
  da-decision/VTRS-2026-12-22\nAll-day\, on the US Eastern date. Facts only\
  , not investment advice.
-LAST-MODIFIED:20261223T040630Z
 URL:https://www.pdufa.bio/fda-decision/VTRS-2026-12-22
 TRANSP:TRANSPARENT
 END:VEVENT

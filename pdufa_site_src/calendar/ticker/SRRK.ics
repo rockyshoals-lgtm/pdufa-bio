@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-7b3b80c12cf169f55b3a@pdufa.bio
 DTSTAMP:20260911T155854Z
+SEQUENCE:0
+LAST-MODIFIED:20260911T155854Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:SRRK FDA decision (Approved): ISEMBYLD (apitegromab-mstn) - (SAPPHI
@@ -45,7 +47,6 @@ DESCRIPTION:ISEMBYLD (apitegromab-mstn) - (SAPPHIRE)\, Scholar Rock Holding
  /data/1727196/000110465926107273/tm2625362d1_ex99-1.htm\npdufa.bio: https:
  //www.pdufa.bio/fda-decision/SRRK-2026-09-11\nAll-day\, on the US Eastern 
  date. Facts only\, not investment advice.
-LAST-MODIFIED:20260911T155854Z
 URL:https://www.pdufa.bio/fda-decision/SRRK-2026-09-11
 TRANSP:TRANSPARENT
 END:VEVENT

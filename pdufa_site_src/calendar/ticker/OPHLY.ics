@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-ff9b0c815f5ba7cdd2ce@pdufa.bio
 DTSTAMP:20261228T015124Z
+SEQUENCE:0
+LAST-MODIFIED:20261228T015124Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:OPHLY FDA decision (Approved): VELEXBRU (tirabrutinib) - primary ce
@@ -49,7 +51,6 @@ DESCRIPTION:VELEXBRU (tirabrutinib) - primary central nervous system lympho
  r-Tirabrutinib-in-Patients-with-Relapsed-or-Refractory-PCNSL\npdufa.bio: h
  ttps://www.pdufa.bio/fda-decision/OPHLY-2026-12-03\nAll-day\, on the US Ea
  stern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261228T015124Z
 URL:https://www.pdufa.bio/fda-decision/OPHLY-2026-12-03
 TRANSP:TRANSPARENT
 END:VEVENT

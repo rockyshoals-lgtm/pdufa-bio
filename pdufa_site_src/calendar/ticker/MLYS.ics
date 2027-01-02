@@ -32,9 +32,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-548a2f23299867dbd386@pdufa.bio
-DTSTAMP:20261222T053658Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:MLYS FDA decision (Approved): Lorundrostat
 DESCRIPTION:Lorundrostat\, Mineralys Therapeutics\, Inc. (MLYS).\nFDA decis
  ion: Approved. The FDA acted on December 18\, 2026\; announced December 21
@@ -46,7 +48,6 @@ DESCRIPTION:Lorundrostat\, Mineralys Therapeutics\, Inc. (MLYS).\nFDA decis
  -third-quarter-2026-financial-results-and-provides-corporate-update.html\n
  pdufa.bio: https://www.pdufa.bio/fda-decision/MLYS-2026-12-18\nAll-day\, o
  n the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261222T053658Z
 URL:https://www.pdufa.bio/fda-decision/MLYS-2026-12-18
 TRANSP:TRANSPARENT
 END:VEVENT

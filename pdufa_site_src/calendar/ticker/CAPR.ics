@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-4dc23e107e133686ad82@pdufa.bio
 DTSTAMP:20261125T215134Z
+SEQUENCE:0
+LAST-MODIFIED:20261125T215134Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:CAPR FDA decision (CRL): Deramiocel (CAP-1002) - (HOPE-3)
@@ -45,7 +47,6 @@ DESCRIPTION:Deramiocel (CAP-1002) - (HOPE-3)\, Capricor Therapeutics Inc. (
  n-outstanding-research-award-in-pediatric-cardiology.html\npdufa.bio: http
  s://www.pdufa.bio/fda-decision/CAPR-2026-11-20\nAll-day\, on the US Easter
  n date. Facts only\, not investment advice.
-LAST-MODIFIED:20261125T215134Z
 URL:https://www.pdufa.bio/fda-decision/CAPR-2026-11-20
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -32,10 +32,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-06af54a17e9486f17c6a@pdufa.bio
-DTSTAMP:20261211T234704Z
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:VNDA FDA decision (CRL): Quimilza (imsidolimab)
+SUMMARY:VNDA FDA decision announced (CRL): Quimilza (imsidolimab)
 DESCRIPTION:Quimilza (imsidolimab)\, Vanda Pharmaceuticals Inc. (VNDA).\nFD
  A decision: CRL. Announced on December 11\, 2026\; the FDA's action day is
   not in a public FDA record. The PDUFA goal date was December 12\, 2026.\n
@@ -46,13 +48,14 @@ DESCRIPTION:Quimilza (imsidolimab)\, Vanda Pharmaceuticals Inc. (VNDA).\nFD
  sec.gov/Archives/edgar/data/1347178/000162828026053308/vnda8-k852026exhibi
  t991.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/VNDA-2026-12-11\nA
  ll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261211T234704Z
 URL:https://www.pdufa.bio/fda-decision/VNDA-2026-12-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_vnda_2027-09-15@pdufa.bio
-DTSTAMP:20260711T152327Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20271001
 SUMMARY:~VNDA Readout: Tradipitant

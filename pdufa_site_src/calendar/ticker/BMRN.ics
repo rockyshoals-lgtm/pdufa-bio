@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-d4512a767fdf76effbf2@pdufa.bio
 DTSTAMP:20261215T181653Z
+SEQUENCE:0
+LAST-MODIFIED:20261215T181653Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:BMRN FDA decision (Approved): POMBILITI (cipaglucosidase alfa-atga)
@@ -47,13 +49,14 @@ DESCRIPTION:POMBILITI (cipaglucosidase alfa-atga) + OPFOLDA (miglustat) - a
  e-302964904.html\npdufa.bio: https://www.pdufa.bio/fda-decision/BMRN-2026-
  12-11\nAll-day\, on the US Eastern date. Facts only\, not investment advic
  e.
-LAST-MODIFIED:20261215T181653Z
 URL:https://www.pdufa.bio/fda-decision/BMRN-2026-12-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-693032d685409edcb575@pdufa.bio
 DTSTAMP:20270101T130224Z
+SEQUENCE:0
+LAST-MODIFIED:20270101T130224Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:BMRN PDUFA: VOXZOGO (vosoritide) - full approval\, children with ac
@@ -65,13 +68,14 @@ DESCRIPTION:VOXZOGO (vosoritide) - full approval\, children with achondropl
  rchives/edgar/data/1048477/000104847726000021/earningsrelease-2nov26ex991.
  htm\npdufa.bio: https://www.pdufa.bio/pdufa/BMRN-voxzogo-achondroplasia\nA
  ll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20270101T130224Z
 URL:https://www.pdufa.bio/pdufa/BMRN-voxzogo-achondroplasia
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-47bed356684657e33514@pdufa.bio
 DTSTAMP:20270101T130224Z
+SEQUENCE:0
+LAST-MODIFIED:20270101T130224Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:BMRN PDUFA: VOXZOGO (vosoritide) - hypochondroplasia (sNDA)
@@ -82,7 +86,6 @@ DESCRIPTION:VOXZOGO (vosoritide) - hypochondroplasia (sNDA)\, Biomarin Phar
  1/earningsrelease-2nov26ex991.htm\npdufa.bio: https://www.pdufa.bio/pdufa/
  BMRN-voxzogo-hypochondroplasia\nAll-day\, on the US Eastern date. Facts on
  ly\, not investment advice.
-LAST-MODIFIED:20270101T130224Z
 URL:https://www.pdufa.bio/pdufa/BMRN-voxzogo-hypochondroplasia
 TRANSP:TRANSPARENT
 END:VEVENT

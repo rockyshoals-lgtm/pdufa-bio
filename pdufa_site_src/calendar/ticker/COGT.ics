@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-a557c374f4e8883d26c3@pdufa.bio
 DTSTAMP:20261125T041025Z
+SEQUENCE:0
+LAST-MODIFIED:20261125T041025Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:COGT FDA decision (Approved): Bezuclastinib + sunitinib - (PEAK)
@@ -44,13 +46,14 @@ DESCRIPTION:Bezuclastinib + sunitinib - (PEAK)\, Cogent Biosciences (COGT).
  www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm
  \npdufa.bio: https://www.pdufa.bio/fda-decision/COGT-2026-11-24\nAll-day\,
   on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261125T041025Z
 URL:https://www.pdufa.bio/fda-decision/COGT-2026-11-24
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_cogt_2026-12-15@pdufa.bio
-DTSTAMP:20261214T195108Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:COGT Readout: bezuclastinib SUMMIT sub-study First clinical results
@@ -66,6 +69,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-0715f8fa9b9795553c8a@pdufa.bio
 DTSTAMP:20270101T130224Z
+SEQUENCE:0
+LAST-MODIFIED:20270101T130224Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:COGT PDUFA: Bezuclastinib (CGT9486) - (SUMMIT)
@@ -76,13 +81,14 @@ DESCRIPTION:Bezuclastinib (CGT9486) - (SUMMIT)\, Cogent Biosciences (COGT).
  6/d159866d8k.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COGT-bezuclastini
  b-summit\nAll-day\, on the US Eastern date. Facts only\, not investment ad
  vice.
-LAST-MODIFIED:20270101T130224Z
 URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-summit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-0eddb389f35d296593ce@pdufa.bio
 DTSTAMP:20270101T130224Z
+SEQUENCE:0
+LAST-MODIFIED:20270101T130224Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270630
 SUMMARY:COGT PDUFA: Bezuclastinib - advanced systemic mastocytosis (AdvSM)
@@ -93,7 +99,6 @@ DESCRIPTION:Bezuclastinib - advanced systemic mastocytosis (AdvSM)\, Cogent
  19312526449926/cogt-ex99_1.htm\npdufa.bio: https://www.pdufa.bio/pdufa/COG
  T-bezuclastinib-advsm\nAll-day\, on the US Eastern date. Facts only\, not 
  investment advice.
-LAST-MODIFIED:20270101T130224Z
 URL:https://www.pdufa.bio/pdufa/COGT-bezuclastinib-advsm
 TRANSP:TRANSPARENT
 END:VEVENT

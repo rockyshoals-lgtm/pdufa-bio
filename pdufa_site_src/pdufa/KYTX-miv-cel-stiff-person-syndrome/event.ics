@@ -6,6 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-e728107736f6e718edd4@pdufa.bio
 DTSTAMP:20270101T130224Z
+SEQUENCE:0
+LAST-MODIFIED:20270101T130224Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:KYTX PDUFA: miv-cel (mivocabtagene autoleucel) - stiff person syndr
@@ -18,7 +20,6 @@ DESCRIPTION:miv-cel (mivocabtagene autoleucel) - stiff person syndrome (BLA
  y-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html\npdufa.bio: http
  s://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome\nAll-day\, on t
  he US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20270101T130224Z
 URL:https://www.pdufa.bio/pdufa/KYTX-miv-cel-stiff-person-syndrome
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-30658554f33b08cbc898@pdufa.bio
 DTSTAMP:20261225T204255Z
+SEQUENCE:0
+LAST-MODIFIED:20261225T204255Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:RDY FDA decision (Approved): AVT03 (SYBDENSI and FIDONCY\, denosuma
@@ -44,7 +46,6 @@ DESCRIPTION:AVT03 (SYBDENSI and FIDONCY\, denosumab-bcfi) - interchangeable
  gov/drugsatfda_docs/appletter/2026/761471Orig1s000ltr.pdf\npdufa.bio: http
  s://www.pdufa.bio/fda-decision/RDY-2026-12-04\nAll-day\, on the US Eastern
   date. Facts only\, not investment advice.
-LAST-MODIFIED:20261225T204255Z
 URL:https://www.pdufa.bio/fda-decision/RDY-2026-12-04
 TRANSP:TRANSPARENT
 END:VEVENT

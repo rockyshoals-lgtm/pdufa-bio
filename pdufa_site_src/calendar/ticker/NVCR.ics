@@ -32,11 +32,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-2935fc7b6cfbd6bcd8a5@pdufa.bio
-DTSTAMP:20261112T051035Z
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
-SUMMARY:NVCR FDA decision (Not approvable letter): TTFields therapy (Optune
- ) - brain metastases from NSCLC
+SUMMARY:NVCR FDA decision announced (Not approvable letter): TTFields thera
+ py (Optune) - brain metastases from NSCLC
 DESCRIPTION:TTFields therapy (Optune) - brain metastases from NSCLC\, NovoC
  ure Limited (NVCR).\nFDA decision: Not approvable letter. Announced on Nov
  ember 9\, 2026\; the FDA's action day is not in a public FDA record. The P
@@ -46,13 +48,14 @@ DESCRIPTION:TTFields therapy (Optune) - brain metastases from NSCLC\, NovoC
  26000043/nvcr-20260331xpr.htm\npdufa.bio: https://www.pdufa.bio/fda-decisi
  on/NVCR-2026-11-09\nAll-day\, on the US Eastern date. Facts only\, not inv
  estment advice.
-LAST-MODIFIED:20261112T051035Z
 URL:https://www.pdufa.bio/fda-decision/NVCR-2026-11-09
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_nvcr_2027-08-15@pdufa.bio
-DTSTAMP:20260711T152327Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270901
 SUMMARY:~NVCR Readout: TTFields

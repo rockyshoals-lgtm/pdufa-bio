@@ -32,9 +32,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-64c0d18f28246a9e88e6@pdufa.bio
-DTSTAMP:20261224T011816Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:TAK FDA decision (Approved): ENTYVIO IV (vedolizumab) - pediatric u
  lcerative colitis and Crohn's disease
 DESCRIPTION:ENTYVIO IV (vedolizumab) - pediatric ulcerative colitis and Cro
@@ -42,17 +44,20 @@ DESCRIPTION:ENTYVIO IV (vedolizumab) - pediatric ulcerative colitis and Cro
  . The FDA acted on December 18\, 2026\; announced December 21\, 2026. The 
  PDUFA goal date was Q1 2027.\nSource for the decision: https://takeda.com/
  newsroom/newsreleases/2026/entyvio-approved-pediatric-ulcerative-colitis-c
- rohns\nSource for the date: https://www.takeda.com/newsroom/newsreleases/2
- 026/application-intravenous-entyvio-pediatric/\npdufa.bio: https://www.pdu
- fa.bio/fda-decision/TAK-2026-12-21\nAll-day\, on the US Eastern date. Fact
- s only\, not investment advice.
-LAST-MODIFIED:20261224T011816Z
+ rohns\nSource for the FDA's action day: https://www.accessdata.fda.gov/dru
+ gsatfda_docs/appletter/2026/125476Orig1s067\;761133Orig1s015ltr.pdf\nSourc
+ e for the date: https://www.takeda.com/newsroom/newsreleases/2026/applicat
+ ion-intravenous-entyvio-pediatric/\npdufa.bio: https://www.pdufa.bio/fda-d
+ ecision/TAK-2026-12-21\nAll-day\, on the US Eastern date. Facts only\, not
+  investment advice.
 URL:https://www.pdufa.bio/fda-decision/TAK-2026-12-21
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_tak_2026-12-15@pdufa.bio
-DTSTAMP:20261211T060417Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:TAK Readout: elritercept (TAK-226) Phase 2 ascending dose study (NC
@@ -68,6 +73,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-91fb37899011644fad49@pdufa.bio
 DTSTAMP:20261226T040339Z
+SEQUENCE:0
+LAST-MODIFIED:20261226T040339Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270401
 SUMMARY:~TAK PDUFA: Zasocitinib (TAK-279) - moderate-to-severe plaque psori
@@ -81,7 +88,6 @@ DESCRIPTION:Zasocitinib (TAK-279) - moderate-to-severe plaque psoriasis (ND
  view-zasocitinib-psoriasis/\npdufa.bio: https://www.pdufa.bio/pdufa/TAK-za
  socitinib-psoriasis\nAll-day\, on the US Eastern date. Facts only\, not in
  vestment advice.
-LAST-MODIFIED:20261226T040339Z
 URL:https://www.pdufa.bio/pdufa/TAK-zasocitinib-psoriasis
 TRANSP:TRANSPARENT
 END:VEVENT

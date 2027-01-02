@@ -1,7 +1,7 @@
 {
  "_note": "Pages people already reach in Bing search, by impressions. Bing holds nearly the whole site and Google does not, so a page Bing shows often and Google has not indexed has proven demand. build_google_request_list.py offers those after the goal-date pages until as_of is 45 days old. Refreshed by bing_page_demand.py on each rebuild (Bing Webmaster API, GetPageStats); first read by hand from Bing Webmaster Tools.",
- "as_of": "2027-01-01",
- "window": "2026-10-03 to 2027-01-01",
+ "as_of": "2027-01-02",
+ "window": "2026-10-04 to 2027-01-02",
  "source": "Bing Webmaster API, GetPageStats",
  "pages": [
   {

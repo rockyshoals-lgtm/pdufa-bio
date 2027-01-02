@@ -32,7 +32,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:readout_argx_2026-12-31@pdufa.bio
-DTSTAMP:20261202T090001Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ARGX Readout: Empasiprubart Phase 3 EMPASSION Phase 3 topline
@@ -47,6 +49,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-cf6c22220d8f683ea7e9@pdufa.bio
 DTSTAMP:20261224T063316Z
+SEQUENCE:0
+LAST-MODIFIED:20261224T063316Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270301
 SUMMARY:~ARGX PDUFA: Efgartigimod (VYVGART and VYVGART Hytrulo) - pediatric
@@ -61,7 +65,6 @@ DESCRIPTION:Efgartigimod (VYVGART and VYVGART Hytrulo) - pediatric generali
  des-business-update.html\npdufa.bio: https://www.pdufa.bio/pdufa/ARGX-efga
  rtigimod-pediatric-gmg\nAll-day\, on the US Eastern date. Facts only\, not
   investment advice.
-LAST-MODIFIED:20261224T063316Z
 URL:https://www.pdufa.bio/pdufa/ARGX-efgartigimod-pediatric-gmg
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -32,11 +32,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-7121b51494c7b0182dfd@pdufa.bio
-DTSTAMP:20261220T001719Z
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:CAMRF FDA decision (CRL): CAM2029 (octreotide) - acromegaly (NDA re
- submission)
+SUMMARY:CAMRF FDA decision announced (CRL): CAM2029 (octreotide) - acromega
+ ly (NDA resubmission)
 DESCRIPTION:CAM2029 (octreotide) - acromegaly (NDA resubmission)\, Camurus 
  AB (CAMRF).\nFDA decision: CRL. Announced on December 18\, 2026\; the FDA'
  s action day is not in a public FDA record. The PDUFA goal date was Decemb
@@ -47,7 +49,6 @@ DESCRIPTION:CAM2029 (octreotide) - acromegaly (NDA resubmission)\, Camurus
  mission-for-cam2029-in-acromegaly-accepted-for-review-by-the-us-fda/\npduf
  a.bio: https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18\nAll-day\, on t
  he US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261220T001719Z
 URL:https://www.pdufa.bio/fda-decision/CAMRF-2026-12-18
 TRANSP:TRANSPARENT
 END:VEVENT

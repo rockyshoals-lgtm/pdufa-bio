@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-3a161d5698b68cc7a893@pdufa.bio
 DTSTAMP:20261102T015454Z
+SEQUENCE:0
+LAST-MODIFIED:20261102T015454Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:INO FDA decision (Approved): VOCERYQ (INO-3107) - recurrent respira
@@ -46,7 +48,6 @@ DESCRIPTION:VOCERYQ (INO-3107) - recurrent respiratory papillomatosis\, Ino
  726/000105572626000019/ino-33126x8kex991.htm\npdufa.bio: https://www.pdufa
  .bio/fda-decision/INO-2026-10-30\nAll-day\, on the US Eastern date. Facts 
  only\, not investment advice.
-LAST-MODIFIED:20261102T015454Z
 URL:https://www.pdufa.bio/fda-decision/INO-2026-10-30
 TRANSP:TRANSPARENT
 END:VEVENT

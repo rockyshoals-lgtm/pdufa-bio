@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-2722ddd4769fbf857503@pdufa.bio
 DTSTAMP:20260911T155854Z
+SEQUENCE:0
+LAST-MODIFIED:20260911T155854Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:PHAR FDA decision (Approved): Joenja (leniolisib) - paediatric APDS
@@ -45,13 +47,14 @@ DESCRIPTION:Joenja (leniolisib) - paediatric APDS\, Pharming Group N.V. (PH
  .sec.gov/Archives/edgar/data/1828316/000182831626000037/fdaapprovespharmin
  gsjoenja.htm\npdufa.bio: https://www.pdufa.bio/fda-decision/PHAR-2026-09-1
  1\nAll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20260911T155854Z
 URL:https://www.pdufa.bio/fda-decision/PHAR-2026-09-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_phar_2026-11-30@pdufa.bio
-DTSTAMP:20261201T044435Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:PHAR Readout: leniolisib (Joenja) Phase II trial in CVID Phase II t
@@ -67,6 +70,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-70b0e74c688fc46db0e6@pdufa.bio
 DTSTAMP:20270101T130224Z
+SEQUENCE:0
+LAST-MODIFIED:20270101T130224Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:PHAR PDUFA: Joenja (leniolisib) lower doses - APDS\, ages 4+ from 1
@@ -79,7 +84,6 @@ DESCRIPTION:Joenja (leniolisib) lower doses - APDS\, ages 4+ from 13 kg (sN
  6/000182831626000041/pharmingannouncesusfdaacce.htm\npdufa.bio: https://ww
  w.pdufa.bio/pdufa/PHAR-joenja\nAll-day\, on the US Eastern date. Facts onl
  y\, not investment advice.
-LAST-MODIFIED:20270101T130224Z
 URL:https://www.pdufa.bio/pdufa/PHAR-joenja
 TRANSP:TRANSPARENT
 END:VEVENT

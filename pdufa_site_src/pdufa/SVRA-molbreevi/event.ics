@@ -6,6 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-53a3f14cd35a752339ca@pdufa.bio
 DTSTAMP:20261123T015740Z
+SEQUENCE:0
+LAST-MODIFIED:20261123T015740Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SVRA PDUFA: MOLBREEVI (molgramostim inhalation) - (IMPALA-2)
@@ -16,7 +18,6 @@ DESCRIPTION:MOLBREEVI (molgramostim inhalation) - (IMPALA-2)\, Savara (SVRA
  w.sec.gov/Archives/edgar/data/1160308/000119312526219371/svra-20260331.htm
  \npdufa.bio: https://www.pdufa.bio/pdufa/SVRA-molbreevi\nAll-day\, on the 
  US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261123T015740Z
 URL:https://www.pdufa.bio/pdufa/SVRA-molbreevi
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -6,6 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-7bc62ee998ccf0d715ee@pdufa.bio
 DTSTAMP:20261224T000148Z
+SEQUENCE:0
+LAST-MODIFIED:20261224T000148Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270401
 SUMMARY:~BHVN PDUFA: VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA re
@@ -18,7 +20,6 @@ DESCRIPTION:VYGLXIA (troriluzole) - spinocerebellar ataxia (NDA resubmissio
  chives/edgar/data/1935979/000193597926000083/bhvn-20261022.htm\npdufa.bio:
   https://www.pdufa.bio/pdufa/BHVN-vyglxia-troriluzole-sca\nAll-day\, on th
  e US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261224T000148Z
 URL:https://www.pdufa.bio/pdufa/BHVN-vyglxia-troriluzole-sca
 TRANSP:TRANSPARENT
 END:VEVENT

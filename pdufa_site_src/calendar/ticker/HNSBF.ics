@@ -32,11 +32,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-4afd1c67d6c5afe4bbd6@pdufa.bio
-DTSTAMP:20261220T001719Z
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:HNSBF FDA decision (CRL): Imlifidase - kidney transplant desensitiz
- ation (BLA)
+SUMMARY:HNSBF FDA decision announced (CRL): Imlifidase - kidney transplant 
+ desensitization (BLA)
 DESCRIPTION:Imlifidase - kidney transplant desensitization (BLA)\, Hansa Bi
  opharma AB (HNSBF).\nFDA decision: CRL. Announced on December 18\, 2026\; 
  the FDA's action day is not in a public FDA record. The PDUFA goal date wa
@@ -49,7 +51,6 @@ DESCRIPTION:Imlifidase - kidney transplant desensitization (BLA)\, Hansa Bi
  dec-imlifidase-pr-eng-final.pdf\npdufa.bio: https://www.pdufa.bio/fda-deci
  sion/HNSBF-2026-12-18\nAll-day\, on the US Eastern date. Facts only\, not 
  investment advice.
-LAST-MODIFIED:20261220T001719Z
 URL:https://www.pdufa.bio/fda-decision/HNSBF-2026-12-18
 TRANSP:TRANSPARENT
 END:VEVENT

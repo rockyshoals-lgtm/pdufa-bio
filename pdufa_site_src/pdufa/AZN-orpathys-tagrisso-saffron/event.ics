@@ -6,6 +6,8 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pdufa-33338e9379013df5f6df@pdufa.bio
 DTSTAMP:20261213T212010Z
+SEQUENCE:0
+LAST-MODIFIED:20261213T212010Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270701
 SUMMARY:~AZN PDUFA: Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFF
@@ -21,7 +23,6 @@ DESCRIPTION:Orpathys (savolitinib) + Tagrisso (osimertinib) - (SAFFRON)\, A
  on-tagrisso.html\npdufa.bio: https://www.pdufa.bio/pdufa/AZN-orpathys-tagr
  isso-saffron\nAll-day\, on the US Eastern date. Facts only\, not investmen
  t advice.
-LAST-MODIFIED:20261213T212010Z
 URL:https://www.pdufa.bio/pdufa/AZN-orpathys-tagrisso-saffron
 TRANSP:TRANSPARENT
 END:VEVENT

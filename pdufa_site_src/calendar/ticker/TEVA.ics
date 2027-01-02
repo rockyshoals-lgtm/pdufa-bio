@@ -32,9 +32,11 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-80dfb113c6ec9f91aefa@pdufa.bio
-DTSTAMP:20261117T055006Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
 SUMMARY:TEVA FDA decision (Approved): IGALMI (dexmedetomidine sublingual fi
  lm) - (SERENITY At-Home)
 DESCRIPTION:IGALMI (dexmedetomidine sublingual film) - (SERENITY At-Home)\,
@@ -44,17 +46,20 @@ DESCRIPTION:IGALMI (dexmedetomidine sublingual film) - (SERENITY At-Home)\,
  m.com/news-and-events/press-releases/press-release-details/2026/U-S--FDA-A
  pproves-IGALMI-as-First-At-Home-Acute-Treatment-for-Agitation-Associated-w
  ith-Schizophrenia-Schizoaffective-Disorder-or-Bipolar-I-or-II-Disorder-in-
- Adults/default.aspx\nSource for the date: https://www.sec.gov/Archives/edg
- ar/data/1720893/000110465926061773/tm2614679d1_ex99-1.htm\npdufa.bio: http
- s://www.pdufa.bio/fda-decision/TEVA-2026-11-16\nAll-day\, on the US Easter
- n date. Facts only\, not investment advice.
-LAST-MODIFIED:20261117T055006Z
+ Adults/default.aspx\nSource for the FDA's action day: https://www.accessda
+ ta.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215390
+ \nSource for the date: https://www.sec.gov/Archives/edgar/data/1720893/000
+ 110465926061773/tm2614679d1_ex99-1.htm\npdufa.bio: https://www.pdufa.bio/f
+ da-decision/TEVA-2026-11-16\nAll-day\, on the US Eastern date. Facts only\
+ , not investment advice.
 URL:https://www.pdufa.bio/fda-decision/TEVA-2026-11-16
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-82b2e4606e2ef3d4a380@pdufa.bio
 DTSTAMP:20261226T040339Z
+SEQUENCE:0
+LAST-MODIFIED:20261226T040339Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270401
 SUMMARY:~TEVA PDUFA: Ecopipam - pediatric Tourette syndrome (NDA)
@@ -66,13 +71,14 @@ DESCRIPTION:Ecopipam - pediatric Tourette syndrome (NDA)\, Teva Pharmaceuti
  benewswire.com/news-release/2026/08/19/3347619/0/en/index.html\npdufa.bio:
   https://www.pdufa.bio/pdufa/TEVA-ecopipam-tourette\nAll-day\, on the US E
  astern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261226T040339Z
 URL:https://www.pdufa.bio/pdufa/TEVA-ecopipam-tourette
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_btai_2027-07-15@pdufa.bio
-DTSTAMP:20260711T152327Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270801
 SUMMARY:~TEVA Readout: Sublingual film containing dexmedetomidine

@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-9786c8842f00678bffc9@pdufa.bio
 DTSTAMP:20261020T053845Z
+SEQUENCE:0
+LAST-MODIFIED:20261020T053845Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:GSK FDA decision (Approved): Jemperli (dostarlimab-gxly) - locally 
@@ -46,13 +48,14 @@ DESCRIPTION:Jemperli (dostarlimab-gxly) - locally advanced rectal cancer\,
  ly-accepted-for-priority-review-by-the-us-fda/\npdufa.bio: https://www.pdu
  fa.bio/fda-decision/GSK-2026-10-19\nAll-day\, on the US Eastern date. Fact
  s only\, not investment advice.
-LAST-MODIFIED:20261020T053845Z
 URL:https://www.pdufa.bio/fda-decision/GSK-2026-10-19
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-f84924d78fb8359c75ec@pdufa.bio
 DTSTAMP:20261021T123310Z
+SEQUENCE:0
+LAST-MODIFIED:20261021T123310Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:GSK FDA decision (Approved): Hibsago (bepirovirsen) - chronic hepat
@@ -65,13 +68,14 @@ DESCRIPTION:Hibsago (bepirovirsen) - chronic hepatitis B\, GSK plc (GSK).\n
  data/874015/000114036126029960/ef20078953_ex99-1.htm\npdufa.bio: https://w
  ww.pdufa.bio/fda-decision/GSK-2026-10-20\nAll-day\, on the US Eastern date
  . Facts only\, not investment advice.
-LAST-MODIFIED:20261021T123310Z
 URL:https://www.pdufa.bio/fda-decision/GSK-2026-10-20
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-e15ece4d02bd1adbfec1@pdufa.bio
 DTSTAMP:20261117T210237Z
+SEQUENCE:0
+LAST-MODIFIED:20261117T210237Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:GSK FDA decision (Approved): Neladalkib (NVL-655) - (ALKOVE-1)
@@ -84,13 +88,14 @@ DESCRIPTION:Neladalkib (NVL-655) - (ALKOVE-1)\, GSK plc (GSK).\nFDA decisio
  dates\,-Strengthening-Foundation-for-Global-Leadership-in-ROS1-and-ALK-pos
  itive-NSCLC\npdufa.bio: https://www.pdufa.bio/fda-decision/GSK-2026-11-17\
  nAll-day\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20261117T210237Z
 URL:https://www.pdufa.bio/fda-decision/GSK-2026-11-17
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pdufa-5bf59c00141cff55203f@pdufa.bio
 DTSTAMP:20270101T130224Z
+SEQUENCE:0
+LAST-MODIFIED:20270101T130224Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:GSK PDUFA: Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adul
@@ -103,7 +108,6 @@ DESCRIPTION:Jideytro (zidesamtinib) - ROS1-positive NSCLC\, all adults (sND
  399/000165495426010189/a0741f.htm\npdufa.bio: https://www.pdufa.bio/pdufa/
  GSK-jideytro\nAll-day\, on the US Eastern date. Facts only\, not investmen
  t advice.
-LAST-MODIFIED:20270101T130224Z
 URL:https://www.pdufa.bio/pdufa/GSK-jideytro
 TRANSP:TRANSPARENT
 END:VEVENT

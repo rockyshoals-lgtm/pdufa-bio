@@ -33,6 +33,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-7e161f2b6fdf94f3da8c@pdufa.bio
 DTSTAMP:20261017T042951Z
+SEQUENCE:0
+LAST-MODIFIED:20261017T042951Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:IRD/VTRS FDA decision (Approved): Phentolamine ophthalmic solution 
@@ -48,13 +50,14 @@ DESCRIPTION:Phentolamine ophthalmic solution 0.75%\, Opus Genetics\, Inc. (
  eatment-of-presbyopia\npdufa.bio: https://www.pdufa.bio/fda-decision/IRD-2
  026-10-16\nAll-day\, on the US Eastern date. Facts only\, not investment a
  dvice.
-LAST-MODIFIED:20261017T042951Z
 URL:https://www.pdufa.bio/fda-decision/IRD-2026-10-16
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_ird_2027-06-30@pdufa.bio
-DTSTAMP:20261117T195731Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270401
 SUMMARY:~IRD Readout: OPGx-BEST1 Phase 1/2 BIRD-1\, Cohort 2 Topline incl. 

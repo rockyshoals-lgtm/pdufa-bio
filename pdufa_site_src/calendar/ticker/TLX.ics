@@ -32,26 +32,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pdufa-b718f8a767c17cf6c6ce@pdufa.bio
-DTSTAMP:20260920T210009Z
-DTSTART;VALUE=DATE:20260914
-DTEND;VALUE=DATE:20260915
+DTSTAMP:20270102T041248Z
+SEQUENCE:1
+LAST-MODIFIED:20270102T041248Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
 SUMMARY:TLX FDA decision (Approved): Pixclara (floretyrosine F 18\; TLX101-
  Px)
 DESCRIPTION:Pixclara (floretyrosine F 18\; TLX101-Px)\, Telix Pharmaceutica
  ls Limited (TLX).\nFDA decision: Approved. The FDA acted on September 11\,
   2026\; announced September 14\, 2026. The PDUFA goal date was September 1
  1\, 2026.\nSource for the decision: https://www.sec.gov/Archives/edgar/dat
- a/2007191/000162828026061892/pixclaraapprovalvfinal.htm\nSource for the da
- te: https://telixpharma.com/news-views/fda-accepts-nda-for-tlx101-px-pixcl
- ara/\npdufa.bio: https://www.pdufa.bio/fda-decision/TLX-2026-09-14\nAll-da
- y\, on the US Eastern date. Facts only\, not investment advice.
-LAST-MODIFIED:20260920T210009Z
+ a/2007191/000162828026061892/pixclaraapprovalvfinal.htm\nSource for the FD
+ A's action day: https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2
+ 026/218592Orig1s000ltr.pdf\nSource for the date: https://telixpharma.com/n
+ ews-views/fda-accepts-nda-for-tlx101-px-pixclara/\npdufa.bio: https://www.
+ pdufa.bio/fda-decision/TLX-2026-09-14\nAll-day\, on the US Eastern date. F
+ acts only\, not investment advice.
 URL:https://www.pdufa.bio/fda-decision/TLX-2026-09-14
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:readout_tlx_2027-12-15@pdufa.bio
-DTSTAMP:20260711T152327Z
+DTSTAMP:20270102T053152Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T053152Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20280101
 SUMMARY:~TLX Readout: 177Lu-TLX591
