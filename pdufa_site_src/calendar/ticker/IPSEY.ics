@@ -4,12 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:IPSEY catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for IPSEY: FDA PDUFA goal date
- s and their outcomes\, readouts\, conference presentations and advisory co
- mmittees. Refreshed daily. All-day on the US Eastern date\; an entry spann
- ing a month or quarter is known only to that window. Each entry links its 
- source. Facts only\, not investment advice. https://www.pdufa.bio/ticker/I
- PSEY
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Ipsen (IPSEY): FDA PDUFA g
+ oal dates and their outcomes\, readouts\, conference presentations and adv
+ isory committees. Refreshed daily. All-day on the US Eastern date\; an ent
+ ry spanning a month or quarter is known only to that window. Each entry li
+ nks its source. Facts only\, not investment advice. https://www.pdufa.bio/
+ ticker/IPSEY
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H

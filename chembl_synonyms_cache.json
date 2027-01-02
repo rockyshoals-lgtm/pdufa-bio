@@ -8171,5 +8171,102 @@
  "intranasal-foralumab": {
   "name": "intranasal foralumab",
   "synonyms": []
+ },
+ "abbv-1354": {
+  "name": "ABBV-1354",
+  "synonyms": []
+ },
+ "abbv-166": {
+  "name": "ABBV-166",
+  "synonyms": []
+ },
+ "abbv-2002": {
+  "name": "ABBV-2002",
+  "synonyms": []
+ },
+ "abbv-319": {
+  "name": "ABBV-319",
+  "synonyms": []
+ },
+ "abbv-514": {
+  "name": "ABBV-514",
+  "synonyms": []
+ },
+ "abbv-619": {
+  "name": "ABBV-619",
+  "synonyms": []
+ },
+ "abbv-932": {
+  "name": "ABBV-932",
+  "synonyms": []
+ },
+ "abbv-rgx-314": {
+  "name": "ABBV-RGX-314",
+  "synonyms": []
+ },
+ "abo-801": {
+  "name": "ABO-801",
+  "synonyms": []
+ },
+ "agent-797": {
+  "name": "agenT-797",
+  "synonyms": []
+ },
+ "airsupra": {
+  "name": "Airsupra",
+  "synonyms": []
+ },
+ "alixorexton": {
+  "name": "alixorexton",
+  "synonyms": []
+ },
+ "alks-7290": {
+  "name": "ALKS 7290",
+  "synonyms": []
+ },
+ "an9025": {
+  "name": "AN9025",
+  "synonyms": []
+ },
+ "azd1163": {
+  "name": "AZD1163",
+  "synonyms": []
+ },
+ "baxdrostat": {
+  "name": "baxdrostat",
+  "synonyms": [
+   "CIN-107",
+   "RO-6836191",
+   "Ro6836191"
+  ]
+ },
+ "com701-maia-ovarian": {
+  "name": "COM701 MAIA-ovarian",
+  "synonyms": []
+ },
+ "conexxence": {
+  "name": "Conexxence",
+  "synonyms": []
+ },
+ "depemokimab": {
+  "name": "depemokimab",
+  "synonyms": [
+   "AQ-82742999",
+   "AQ82742999",
+   "GSK-3511294",
+   "GSK3511294"
+  ]
+ },
+ "dmr-001": {
+  "name": "DMR-001",
+  "synonyms": []
+ },
+ "dnase-i": {
+  "name": "DNase I",
+  "synonyms": []
+ },
+ "eb613": {
+  "name": "EB613",
+  "synonyms": []
  }
 }

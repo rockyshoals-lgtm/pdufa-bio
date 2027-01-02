@@ -64,6 +64,24 @@ URL:https://www.pdufa.bio/ticker/ABBV
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_abbv_2026-10-22-intrepid@pdufa.bio
+DTSTAMP:20270102T104000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:ABBV Readout: lutikizumab Phase 3 INTREPID topline (hidradenitis su
+ ppurativa)
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: M
+ et primary endpoint. Primary source: https://news.abbvie.com/2026-10-22-Ab
+ bVie-Announces-Topline-Results-from-the-Phase-3-INTREPID-Trial-Showing-Lut
+ ikizumab-Significantly-Improved-Signs-and-Symptoms-of-Disease-in-Patients-
+ with-Hidradenitis-Suppurativa Source: pdufa.bio. Informational only\, not 
+ investment advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_abbv_2026-12-01@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0
@@ -182,6 +200,24 @@ DESCRIPTION:Confirmed date. Status: Scheduled date passed\, no company resu
  s/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-acro
  ss-its-next-generation-blood-cancer-portfolio-302959116.html Source: pdufa
  .bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ABBV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_abbv_2026-12-14-stepuphs@pdufa.bio
+DTSTAMP:20270102T104000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ABBV Readout: upadacitinib (RINVOQ) Phase 3 Step-Up HS Period 1 top
+ line (hidradenitis suppurativa)
+DESCRIPTION:Confirmed date. Area: Dermatology. Status: Reported. Outcome: M
+ et primary endpoint. Primary source: https://www.prnewswire.com/news-relea
+ ses/abbvies-upadacitinib-rinvoq-succeeds-at-week-16-in-phase-3-study-of-pa
+ tients-with-moderate-to-severe-hidradenitis-suppurativa-where-limited-trea
+ tment-options-exist-302966149.html Source: pdufa.bio. Informational only\,
+  not investment advice.
 URL:https://www.pdufa.bio/ticker/ABBV
 TRANSP:TRANSPARENT
 END:VEVENT

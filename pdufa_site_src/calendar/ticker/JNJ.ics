@@ -31,6 +31,25 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_jnj_2026-11-07-iconicpsa1@pdufa.bio
+DTSTAMP:20270102T104000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:JNJ Readout: icotrokinra (ICOTYDE) Phase 3 ICONIC-PsA 1 results (ps
+ oriatic arthritis)
+DESCRIPTION:Confirmed date. Area: Immunology. Status: Reported. Outcome: Me
+ t primary endpoint with the 200 mg dose\; the 400 mg dose missed it. Prima
+ ry source: https://www.jnj.com/media-center/press-releases/johnson-johnson
+ -announces-icotyde-icotrokinra-delivers-significant-improvement-in-psoriat
+ ic-arthritis-disease-activity-among-biologic-naive-patients-with-once-dail
+ y-targeted-oral-peptide Source: pdufa.bio. Informational only\, not invest
+ ment advice.
+URL:https://www.pdufa.bio/ticker/JNJ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_jnj_2026-11-30@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

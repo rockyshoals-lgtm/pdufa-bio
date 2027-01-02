@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:XBIO catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Xenetic Biosciences\, Inc.
+  (XBIO): FDA PDUFA goal dates and their outcomes\, readouts\, conference p
+ resentations and advisory committees. Refreshed daily. All-day on the US E
+ astern date\; an entry spanning a month or quarter is known only to that w
+ indow. Each entry links its source. Facts only\, not investment advice. ht
+ tps://www.pdufa.bio/ticker/XBIO
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_xbio_2027-06-30-dnase-cart@pdufa.bio
+DTSTAMP:20270102T100000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~XBIO Readout: DNase I with CD19 CAR-T\, initial efficacy data\, in
+ vestigator-initiated Phase 1 (large B-cell lymphoma)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Hematology. Status: Guided. Primary sour
+ ce: https://www.sec.gov/Archives/edgar/data/1534525/000168316826008650/xen
+ etic_ex9901.htm Source: pdufa.bio. Informational only\, not investment adv
+ ice.
+URL:https://www.pdufa.bio/ticker/XBIO
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

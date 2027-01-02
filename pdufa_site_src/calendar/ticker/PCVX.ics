@@ -63,4 +63,22 @@ DESCRIPTION:Confirmed date. Status: Reported. Primary source: https://www.g
 URL:https://www.pdufa.bio/ticker/PCVX
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:readout_pcvx_2027-06-30-vax31-infant-opa@pdufa.bio
+DTSTAMP:20270102T100000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:~PCVX Readout: VAX-31 Phase 2 infant study functional antibody and 
+ booster results (pneumococcal disease)
+DESCRIPTION:Guidance is to the quarter only\; this entry spans the quarter 
+ rather than claiming a day. Area: Infectious. Status: Guided. Primary sour
+ ce: https://www.globenewswire.com/news-release/2026/12/01/3412718/0/en/vax
+ cyte-announces-positive-topline-safety-tolerability-and-post-dose-3-igg-re
+ sults-from-vax-31-infant-phase-2-dose-finding-study.html Source: pdufa.bio
+ . Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PCVX
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

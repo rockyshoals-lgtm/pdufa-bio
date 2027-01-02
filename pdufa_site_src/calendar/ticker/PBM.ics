@@ -4,11 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:PBM catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for PBM: FDA PDUFA goal dates 
- and their outcomes\, readouts\, conference presentations and advisory comm
- ittees. Refreshed daily. All-day on the US Eastern date\; an entry spannin
- g a month or quarter is known only to that window. Each entry links its so
- urce. Facts only\, not investment advice. https://www.pdufa.bio/ticker/PBM
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Psyence Biomedical Ltd. (P
+ BM): FDA PDUFA goal dates and their outcomes\, readouts\, conference prese
+ ntations and advisory committees. Refreshed daily. All-day on the US Easte
+ rn date\; an entry spanning a month or quarter is known only to that windo
+ w. Each entry links its source. Facts only\, not investment advice. https:
+ //www.pdufa.bio/ticker/PBM
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H

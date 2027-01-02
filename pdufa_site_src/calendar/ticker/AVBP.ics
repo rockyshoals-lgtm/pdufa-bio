@@ -30,4 +30,20 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_avbp_2026-10-06-furvent@pdufa.bio
+DTSTAMP:20270102T090000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:AVBP Readout: firmonertinib pivotal Phase 3 FURVENT topline (EGFR e
+ xon 20 insertion NSCLC)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Outcome: Did 
+ not meet primary endpoint. Primary source: https://www.sec.gov/Archives/ed
+ gar/data/1868279/000110465926113898/tm2627092d1_ex99-1.htm Source: pdufa.b
+ io. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/AVBP
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

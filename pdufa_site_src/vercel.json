@@ -3200,6 +3200,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/albuterol-and-budesonide",
+   "destination": "/drug/airsupra",
+   "permanent": true
+  },
+  {
    "source": "/drug/alisertib-monotherapy",
    "destination": "/drug/alisertib",
    "permanent": true
@@ -3272,6 +3277,11 @@
   {
    "source": "/drug/apomorphine-hydrochloride",
    "destination": "/drug/onapgo",
+   "permanent": true
+  },
+  {
+   "source": "/drug/apraclonidine",
+   "destination": "/drug/brytly",
    "permanent": true
   },
   {
@@ -3367,11 +3377,6 @@
   {
    "source": "/drug/barzolvolimab-phase",
    "destination": "/drug/barzolvolimab",
-   "permanent": true
-  },
-  {
-   "source": "/drug/baxdrostat",
-   "destination": "/drug/baxfendy",
    "permanent": true
   },
   {
@@ -3500,6 +3505,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/caplacizumab-yhdp",
+   "destination": "/drug/cablivi",
+   "permanent": true
+  },
+  {
    "source": "/drug/casdatifan-arc-20",
    "destination": "/drug/casdatifan",
    "permanent": true
@@ -3612,11 +3622,6 @@
   {
    "source": "/drug/denosumab-mobz",
    "destination": "/drug/oziltus",
-   "permanent": true
-  },
-  {
-   "source": "/drug/depemokimab",
-   "destination": "/drug/exdensur",
    "permanent": true
   },
   {
@@ -3840,6 +3845,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/freeze-dried-plasma",
+   "destination": "/drug/ezplaz",
+   "permanent": true
+  },
+  {
    "source": "/drug/fremanezumab-vfrm",
    "destination": "/drug/ajovy",
    "permanent": true
@@ -3922,6 +3932,11 @@
   {
    "source": "/drug/ibudilast",
    "destination": "/drug/mn-166",
+   "permanent": true
+  },
+  {
+   "source": "/drug/icalcaprant",
+   "destination": "/drug/abbv-1354",
    "permanent": true
   },
   {
@@ -4132,6 +4147,11 @@
   {
    "source": "/drug/lonvo-z",
    "destination": "/drug/lonvoguran-ziclumeran",
+   "permanent": true
+  },
+  {
+   "source": "/drug/losartan-potassium",
+   "destination": "/drug/arbli",
    "permanent": true
   },
   {
@@ -4416,17 +4436,12 @@
   },
   {
    "source": "/drug/oral-semaglutide",
-   "destination": "/drug/rybelsus",
+   "destination": "/drug/ozempic-tablets",
    "permanent": true
   },
   {
    "source": "/drug/orexin-2-agonist",
    "destination": "/drug/bp-205",
-   "permanent": true
-  },
-  {
-   "source": "/drug/orforglipron",
-   "destination": "/drug/foundayo",
    "permanent": true
   },
   {
@@ -4720,6 +4735,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/sodium-citrate",
+   "destination": "/drug/cienby",
+   "permanent": true
+  },
+  {
    "source": "/drug/solriamfetol-engage",
    "destination": "/drug/solriamfetol",
    "permanent": true
@@ -4772,6 +4792,11 @@
   {
    "source": "/drug/srk-439-phase",
    "destination": "/drug/srk-439",
+   "permanent": true
+  },
+  {
+   "source": "/drug/sura-vec",
+   "destination": "/drug/abbv-rgx-314",
    "permanent": true
   },
   {
@@ -4905,6 +4930,11 @@
    "permanent": true
   },
   {
+   "source": "/drug/vancomycin-injection",
+   "destination": "/drug/tyzavan",
+   "permanent": true
+  },
+  {
    "source": "/drug/varicella-vaccine",
    "destination": "/drug/gsk-116",
    "permanent": true
@@ -4932,6 +4962,11 @@
   {
    "source": "/drug/verekitug-venture",
    "destination": "/drug/verekitug",
+   "permanent": true
+  },
+  {
+   "source": "/drug/vimseltinib",
+   "destination": "/drug/romvimza",
    "permanent": true
   },
   {
@@ -4987,6 +5022,11 @@
   {
    "source": "/drug/ziftomenib-komet-017",
    "destination": "/drug/ziftomenib",
+   "permanent": true
+  },
+  {
+   "source": "/drug/zilucoplan",
+   "destination": "/drug/zilbrysq",
    "permanent": true
   },
   {
@@ -5157,11 +5197,6 @@
   {
    "source": "/drug/donidalorsen",
    "destination": "/ticker/IONS",
-   "permanent": true
-  },
-  {
-   "source": "/drug/elranatamab",
-   "destination": "/ticker/PFE",
    "permanent": true
   },
   {

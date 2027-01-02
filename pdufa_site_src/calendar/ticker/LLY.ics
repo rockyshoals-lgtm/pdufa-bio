@@ -93,6 +93,60 @@ URL:https://www.pdufa.bio/fda-decision/LLY-2026-12-11
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_lly_2026-10-19-shine2@pdufa.bio
+DTSTAMP:20270102T104000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:LLY Readout: mirikizumab (Omvoh) Phase 3 SHINE-2 one-year results (
+ pediatric ulcerative colitis)
+DESCRIPTION:Confirmed date. Area: Gastroenterology. Status: Reported. Outco
+ me: Met primary endpoint. Primary source: https://www.prnewswire.com/news-
+ releases/lillys-omvoh-mirikizumab-mrkz-meets-primary-endpoint-of-clinical-
+ remission-and-is-the-first-il-23p19-inhibitor-to-report-one-year-phase-3-r
+ esults-in-pediatric-ulcerative-colitis-302911320.html Source: pdufa.bio. I
+ nformational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-10-28-transcendt2d2@pdufa.bio
+DTSTAMP:20270102T104000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:LLY Readout: retatrutide vs Ozempic 2 mg Phase 3 TRANSCEND-T2D-2 to
+ pline (type 2 diabetes)
+DESCRIPTION:Confirmed date. Area: Metabolic. Status: Reported. Outcome: Met
+  primary endpoint. Primary source: https://www.prnewswire.com/news-release
+ s/lillys-retatrutide-delivered-greater-a1c-reduction-and-more-than-double-
+ the-weight-loss-of-ozempics-highest-approved-dose-in-head-to-head-trial-30
+ 2921328.html Source: pdufa.bio. Informational only\, not investment advice
+ .
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:readout_lly_2026-11-09-attainosa@pdufa.bio
+DTSTAMP:20270102T104000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:LLY Readout: orforglipron (Foundayo) Phase 3 ATTAIN-OSA results (ob
+ structive sleep apnea)
+DESCRIPTION:Confirmed date. Area: Respiratory. Status: Reported. Outcome: M
+ et primary endpoint. Primary source: https://www.prnewswire.com/news-relea
+ ses/lillys-foundayo-orforglipron-significantly-reduced-obstructive-sleep-a
+ pnea-severity-reinforcing-its-potential-to-improve-health-beyond-weight-lo
+ ss-302932877.html Source: pdufa.bio. Informational only\, not investment a
+ dvice.
+URL:https://www.pdufa.bio/ticker/LLY
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_lly_2026-12-07@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

@@ -4285,3 +4285,113 @@ time_et,commit,row_id,ticker,name,field,old,new,status_was,status_now
 2027-01-02 01:02 ET,d1152e370379b377d2835fb3a19b4c3d12144673,readout_abvx_2027-12-31,ABVX,obefazimod Phase 2b ENHANCE-CD induction trial topline results,url,https://ir.abivax.com/news-releases/news-release-details/abivax-presents-business-updates-and-first-half-2026-financial,https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm,Guided,Guided
 2027-01-02 01:02 ET,d1152e370379b377d2835fb3a19b4c3d12144673,readout_abvx_2027-12-31,ABVX,obefazimod Phase 2b ENHANCE-CD induction trial topline results,source_url,https://ir.abivax.com/news-releases/news-release-details/abivax-presents-business-updates-and-first-half-2026-financial,https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/a6-kpressreleaseq32026fina.htm,Guided,Guided
 2027-01-02 01:02 ET,d1152e370379b377d2835fb3a19b4c3d12144673,readout_stok_2027-09-30-emperor,STOK,zorevunersen (STK-001) Phase 3 EMPEROR data readout (Dravet syndrome),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2026-10-22-intrepid,ABBV,lutikizumab Phase 3 INTREPID topline (hidradenitis suppurativa),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2026-12-14-stepuphs,ABBV,upadacitinib (RINVOQ) Phase 3 Step-Up HS Period 1 topline (hidradenitis suppurativa),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-abbv1354,ABBV,ABBV-1354 (icalcaprant) Phase 2 data (major depressive disorder),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-abbv166-psa,ABBV,ABBV-166 (lutikizumab plus Skyrizi) Phase 2 data (psoriatic arthritis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-abbv2002,ABBV,ABBV-2002 Phase 2 data (migraine prevention),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-abbv319,ABBV,ABBV-319 Phase 1 data (lupus and Sjogren’s disease),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-abbv514,ABBV,ABBV-514 Phase 1 data (solid tumors),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-abbv619,ABBV,ABBV-619 Phase 1 data (rheumatoid arthritis and lupus),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-abbv932-gad,ABBV,ABBV-932 Phase 2 data (generalized anxiety disorder),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-elahere-psoc,ABBV,Elahere plus bevacizumab Phase 3 data (second-line ovarian cancer maintenance),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-rgx314-sc,ABBV,ABBV-RGX-314 (sura-vec) Phase 2 suprachoroidal data (wet AMD),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-rinvoq-sle,ABBV,Rinvoq (upadacitinib) Phase 3 data (systemic lupus erythematosus),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-stepuphs,ABBV,upadacitinib (RINVOQ) Phase 3 Step-Up HS additional data (hidradenitis suppurativa),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-surzetoclax,ABBV,surzetoclax Phase 1 data (multiple myeloma),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-temab-crc,ABBV,Temab-A combinations Phase 2 data (first- and second-line colorectal cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-temab-crc3l,ABBV,Temab-A plus bevacizumab Phase 3 data (third-line or later colorectal cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-temab-egfr,ABBV,Temab-A combination Phase 2 data (second-line EGFR-mutant lung cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-temab-gea,ABBV,Temab-A combination Phase 2 data (first-line gastroesophageal adenocarcinoma),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abbv_2027-12-31-temab-nsclc1l,ABBV,Temab-A combinations Phase 2 data (first-line non-small cell lung cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_abeo_2028-12-31-abo801,ABEO,ABO-801 Phase 3 topline results (eosinophilic esophagitis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_alks_2026-12-16-vibrance3,ALKS,alixorexton Phase 2 Vibrance-3 topline (idiopathic hypersomnia),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_alks_2027-12-31-alixorexton,ALKS,"alixorexton Phase 3 BRILLIANCE topline results, first of three studies (narcolepsy)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_alks_2027-12-31-alks7290,ALKS,ALKS 7290 Phase 2 data (adult ADHD),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_alxo_2027-12-31-alx2004,ALXO,ALX2004 Phase 1 updated dose-escalation and optimization results (EGFR-expressing solid tumors),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_anl_2027-06-30-an0025,ANL,AN0025 Phase 2 ARTEMIS topline results (rectal cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_anl_2027-06-30-an9025,ANL,AN9025 Phase 1a initial dose-escalation data (RAS-mutant solid tumors),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_antx_2027-12-31-epetraborole-pv,ANTX,epetraborole (oral) Phase 2 EBO-PV-201 Part 1 data (polycythemia vera),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_argx_2026-10-08-fb102,ARGX,FB102 Phase 2 FB102-301 topline (celiac disease),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_atyr_2027-06-30-efzofitimod-ssc,ATYR,efzofitimod Phase 2 EFZO-CONNECT full results (systemic sclerosis-related lung disease),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_avbp_2026-10-06-furvent,AVBP,firmonertinib pivotal Phase 3 FURVENT topline (EGFR exon 20 insertion NSCLC),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-06-30-saphnelo-daisy,AZN,Saphnelo (anifrolumab) Phase 3 DAISY data (systemic sclerosis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-06-30-saphnelo-iris,AZN,Saphnelo (anifrolumab) Phase 3 IRIS data (lupus nephritis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-06-30-zenith-hp,AZN,zibotentan/dapagliflozin Phase 3 ZENITH High Proteinuria data (chronic kidney disease),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-12-31-airsupra-acadia,AZN,"Airsupra Phase 3b ACADIA data (asthma, ages 12 to 17)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-12-31-airsupra-baiyun,AZN,"Airsupra Phase 3 BAIYUN data (asthma in adults, China)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-12-31-azd1163,AZN,AZD1163 Phase 2b LaunchPAD-RA data (rheumatoid arthritis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-12-31-baxpa,AZN,baxdrostat Phase 3 BaxPA data (primary aldosteronism),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-12-31-opemalirsen,AZN,opemalirsen (AZD2373) Phase 2b APPRECIATE data (APOL1-mediated kidney disease),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-12-31-reazure-naive,AZN,laroprovstat/rosuvastatin Phase 3 reAZURE-NAIVE data (high LDL cholesterol),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-12-31-tilia,AZN,tozorakimab Phase 3 TILIA data (severe viral lung infection),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_azn_2027-12-31-umbriel,AZN,tozorakimab Phase 2 UMBRIEL data (uncontrolled asthma),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_bcyc_2027-12-31-zelenectide,BCYC,zelenectide pevedotin Phase 2 Duravelo-2 survival data (metastatic urothelial cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_bmy_2026-10-12-aloftipf,BMY,admilparant Phase 3 ALOFT-IPF topline (idiopathic pulmonary fibrosis),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_bmy_2026-11-25-poetyksle1,BMY,deucravacitinib (Sotyktu) Phase 3 POETYK SLE-1 topline (systemic lupus erythematosus),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_bmy_2026-11-25-poetyksle2,BMY,deucravacitinib (Sotyktu) Phase 3 POETYK SLE-2 topline (systemic lupus erythematosus),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_bntx_2026-10-13-aheadmerit,BNTX,BNT113 + pembrolizumab Phase 2/3 AHEAD-MERIT first dual primary endpoint (PFS) (HPV16-positive head and neck cancer),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_bntx_2026-10-26-dynastybreast02,BNTX,trastuzumab pamirtecan (BNT323/DB-1303) Phase 3 DYNASTY-Breast02 topline (HR+/HER2-low breast cancer),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_cgen_2027-03-31-com701,CGEN,COM701 MAIA-ovarian results (platinum-sensitive ovarian cancer maintenance),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_dmac_2027-03-31-dm199,DMAC,rinvecalinase alfa (DM199) Phase 2/3 ReMEDy2 interim analysis outcome (acute ischemic stroke),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_dmra_2027-12-31-dmr001,DMRA,DMR-001 Phase 1/1b CLARITY-101 first proof-of-concept dataset (CALR-mutant ET and myelofibrosis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_eikn_2027-12-31-eik1006,EIKN,EIK1006 Phase 1/2 initial clinical data (metastatic prostate cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_entx_2028-12-31-eb613,ENTX,EB613 Phase 3 topline results (postmenopausal osteoporosis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_etra_2027-06-30-ela822,ETRA,ELA822 Phase 1 healthy-volunteer data,row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_etra_2027-12-31-ipsoprubart,ETRA,ipsoprubart (ELA026) Phase 1 initial data (T/NK cell malignancies),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_gmab_2026-10-23-rainfol02,GMAB,rinatabart sesutecan (Rina-S) Phase 3 RAINFOL-02 topline (platinum-resistant ovarian cancer),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_gsk_2026-11-25-ocean,GSK,depemokimab (Exdensur) phase III OCEAN vs mepolizumab (EGPA),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_gsk_2027-12-31-ozureprubart,GSK,ozureprubart Phase IIb prestIgE monotherapy data (food allergy),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_guts_2026-10-16-remain1,GUTS,Revita REMAIN-1 Pivotal Cohort six-month co-primary endpoint (weight maintenance after GLP-1),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_hrmy_2027-12-31-wakix-tempo,HRMY,WAKIX (pitolisant) Phase 3 TEMPO topline data (Prader-Willi syndrome),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_hura_2027-06-30-ifx2-deep,HURA,"IFx-2.0 with pembrolizumab, further preliminary results (deep-seated Merkel cell carcinoma)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_hura_2027-06-30-tbs2025,HURA,TBS-2025 Phase 1b preliminary data (NPM1-mutated acute myeloid leukemia),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_ifrx_2028-12-31-izicopan-aav,IFRX,izicopan Phase 2 AAV trials first data readout,row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_immx_2027-12-31-nxc201,IMMX,NXC-201 NEXICART-2 final readout (relapsed or refractory AL amyloidosis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_imvt_2027-12-31-imvt1402-mg,IMVT,IMVT-1402 topline data (generalized myasthenia gravis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_inkt_2027-12-31-agent797,INKT,agenT-797 Phase 2 randomized data (acute respiratory distress syndrome),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_ipsey_2027-12-31-navtemadlin,IPSEY,navtemadlin Phase III POIESIS top-line data (myelofibrosis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_iron_2026-10-19-apollo,IRON,bitopertin pivotal Phase 3 APOLLO topline (erythropoietic protoporphyria),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_ivvd_2027-12-31-vyd2311-flintlock,IVVD,VYD2311 Phase 2 FLINTLOCK initial data (long COVID),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_jnj_2026-11-07-iconicpsa1,JNJ,icotrokinra (ICOTYDE) Phase 3 ICONIC-PsA 1 results (psoriatic arthritis),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_lly_2026-10-19-shine2,LLY,mirikizumab (Omvoh) Phase 3 SHINE-2 one-year results (pediatric ulcerative colitis),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_lly_2026-10-28-transcendt2d2,LLY,retatrutide vs Ozempic 2 mg Phase 3 TRANSCEND-T2D-2 topline (type 2 diabetes),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_lly_2026-11-09-attainosa,LLY,orforglipron (Foundayo) Phase 3 ATTAIN-OSA results (obstructive sleep apnea),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_lsta_2027-06-30-mar001-mech,LSTA,MAR001 Phase 2 mechanistic study topline data (lipid metabolism),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_lsta_2027-12-31,LSTA,MAR002 Phase 2 acromegaly (IGF-1 at week 10),company,"LISATA THERAPEUTICS, INC.","Lisata Therapeutics, Inc.",Guided,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_lsta_2027-12-31-mar002-interim,LSTA,MAR002 Phase 2 TROUGH-2 interim data (acromegaly),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_mane_2026-10-19-study304,MANE,VDPHL01 Phase 3 Study '304' Part A topline (male pattern hair loss),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_mdwd_2027-12-31-escharex-pu,MDWD,"EscharEx preliminary data, investigator-initiated trial (pressure ulcers)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_mgx_2027-12-31-mgx001,MGX,MGX-001 Phase 1/2 INTEGR8 initial clinical data (hemophilia A),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_moln_2027-12-31-mp0533-adapt,MOLN,"MP0533 initial frontline combination results, ADAPT trial (acute myeloid leukemia)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_mrk_2026-11-20-trofuse015,MRK,sacituzumab tirumotecan (sac-TMT) Phase 3 TroFuse-015 overall survival (third-line or later gastroesophageal adenocarcinoma),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_mrk_2026-12-15-atlasuc,MRK,tulisokibart Phase 3 ATLAS-UC Study 1 (induction and maintenance) topline (ulcerative colitis),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_mrk_2026-12-16-coralreefcombo,MRK,enlicitide (LIPFENDRA) + rosuvastatin Phase 3 CORALreef Combination topline (hypercholesterolemia),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_mtri_2027-12-31-mt001,MTRI,MT-001 Phase 1 initial data (migraine prevention),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_nktx_2027-06-30-nkx019,NKTX,NKX019 Ntrust-2 follow-up data (myositis and systemic sclerosis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_nvs_2027-12-31-edi048,NVS,EDI048 Phase 2 CRYPTONITE data (cryptosporidiosis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_nvs_2027-12-31-luxar02,NVS,luxdegalutamide plus Pluvicto Phase 2 LuxAR-02 data (metastatic prostate cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_opk_2027-06-30-mdx2001,OPK,MDX2001 Phase 1/2a initial data (advanced solid tumors),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_opk_2027-06-30-mdx2004,OPK,MDX2004 Phase 1/2 initial data (advanced tumors),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_opth_2028-12-31-opti101,OPTH,OPTI-101 Phase 2b topline data (major depressive disorder),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_pbm_2027-12-31-npx5,PBM,NPX-5 (psilocybin) Phase 2b topline data (adjustment disorder in palliative cancer care),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_pcvx_2027-06-30-vax31-infant-opa,PCVX,VAX-31 Phase 2 infant study functional antibody and booster results (pneumococcal disease),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_pfe_2026-10-27-magnetismm32,PFE,elranatamab (ELREXFIO) Phase 3 MagnetisMM-32 topline (relapsed or refractory multiple myeloma),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_rhhby_2027-12-31-inavo122,RHHBY,Itovebi plus Phesgo Phase 3 INAVO122 results (HER2-positive breast cancer),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_rna_2027-12-31-atr1072,RNA,ATR 1072 Phase 1/2 Corventis initial proof-of-concept data (PRKAG2 syndrome),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_rxrx_2027-12-31-rec4539,RXRX,REC-4539 Phase 1 monotherapy dose-escalation data (solid tumors),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_rxrx_2027-12-31-rec4881,RXRX,REC-4881 additional Phase 2 data (familial adenomatous polyposis),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_slte_2027-12-31-slte1009,SLTE,"SLTE-1009 Phase 1 topline data, healthy volunteers (migraine prevention program)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_srpt_2027-03-31-elevidys-cohort8,SRPT,"ELEVIDYS ENDEAVOR Cohort 8, 12-week safety data (non-ambulatory Duchenne)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_srpt_2027-12-31-srp1005,SRPT,SRP-1005 Phase 1 INSIGHTT proof-of-biology data (Huntington’s disease),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_tars_2028-12-31-comfort,TARS,"IRX-101 Phase 3 Comfort topline results (ocular antiseptic, intravitreal injections)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_tars_2029-12-31-northstar,TARS,gildeuretinol Phase 3 Northstar topline results (Stargardt disease),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_tlsa_2026-11-02-informms,TLSA,intranasal foralumab Phase 2a INFORM-MS topline (non-active secondary progressive MS),row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_tlx_2027-12-31-bipass,TLX,BiPASS Phase 3 PSMA PET with MRI data (prostate cancer detection),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_tlx_2027-12-31-tlx090,TLX,TLX090-Tx Phase 1 Part A data (metastatic bone pain),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_trln_2027-12-31-tln121,TRLN,TLN-121 Phase 1 additional data (non-Hodgkin lymphoma),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_trln_2027-12-31-tln372,TRLN,TLN-372 Phase 1 data (KRAS-mutant solid tumors),row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_valn_2026-11-09-s4v03,VALN,S4V2 Shigella vaccine Phase 2 S4V03 controlled human infection trial,row,,entered,,Reported
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_vxrt_2027-12-31-oral,VXRT,oral COVID-19 vaccine (VXA-CoV2-3.3) Phase 2b COVID-19 trial (sentinel cohort plus main…,row,,left,Guided,
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_xbio_2027-06-30-dnase-cart,XBIO,"DNase I with CD19 CAR-T, initial efficacy data, investigator-initiated Phase 1 (large B-cell lymphoma)",row,,entered,,Guided
+2027-01-02 03:30 ET,dca863184fe82e2afbd2f3ad7a05cf46cb1dee91,readout_xlo_2027-12-31-xtx501,XLO,XTX501 initial Phase 1 data (metastatic non-small cell lung cancer),row,,entered,,Guided

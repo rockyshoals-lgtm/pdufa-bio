@@ -53,6 +53,22 @@ URL:https://www.pdufa.bio/fda-decision/PFE-2026-10-26
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:readout_pfe_2026-10-27-magnetismm32@pdufa.bio
+DTSTAMP:20270102T104000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:PFE Readout: elranatamab (ELREXFIO) Phase 3 MagnetisMM-32 topline (
+ relapsed or refractory multiple myeloma)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Outcome: Met 
+ primary endpoint. Primary source: https://www.pfizer.com/news/press-releas
+ e/press-release-detail/pfizers-elrexfio-outperforms-standard-regimens-and-
+ meets Source: pdufa.bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/PFE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_pfe_2027-03-31@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

@@ -31,6 +31,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_gmab_2026-10-23-rainfol02@pdufa.bio
+DTSTAMP:20270102T090000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:GMAB Readout: rinatabart sesutecan (Rina-S) Phase 3 RAINFOL-02 topl
+ ine (platinum-resistant ovarian cancer)
+DESCRIPTION:Confirmed date. Area: Oncology. Status: Reported. Outcome: Met 
+ primary endpoint. Primary source: https://www.sec.gov/Archives/edgar/data/
+ 1434265/000143426526000138/gmab_20261023xex99d1.htm Source: pdufa.bio. Inf
+ ormational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/GMAB
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_gmab_2026-12-12@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

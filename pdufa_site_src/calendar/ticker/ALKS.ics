@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//pdufa.bio//ticker catalysts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ALKS catalysts (pdufa.bio)
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Alkermes plc (ALKS): FDA P
+ DUFA goal dates and their outcomes\, readouts\, conference presentations a
+ nd advisory committees. Refreshed daily. All-day on the US Eastern date\; 
+ an entry spanning a month or quarter is known only to that window. Each en
+ try links its source. Facts only\, not investment advice. https://www.pduf
+ a.bio/ticker/ALKS
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_alks_2026-12-16-vibrance3@pdufa.bio
+DTSTAMP:20270102T090000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:ALKS Readout: alixorexton Phase 2 Vibrance-3 topline (idiopathic hy
+ persomnia)
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Outcome: Met prima
+ ry endpoint. Primary source: https://www.sec.gov/Archives/edgar/data/15202
+ 62/000119312526498464/alks-ex99_1.htm Source: pdufa.bio. Informational onl
+ y\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ALKS
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

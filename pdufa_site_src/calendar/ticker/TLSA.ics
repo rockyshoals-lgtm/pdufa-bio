@@ -31,6 +31,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_tlsa_2026-11-02-informms@pdufa.bio
+DTSTAMP:20270102T090000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:TLSA Readout: intranasal foralumab Phase 2a INFORM-MS topline (non-
+ active secondary progressive MS)
+DESCRIPTION:Confirmed date. Area: CNS. Status: Reported. Outcome: Met dual 
+ primary endpoints (PET endpoint met in the 50 ug arm\, not the 100 ug arm)
+ . Primary source: https://www.sec.gov/Archives/edgar/data/1723069/00012139
+ 0026114650/ea031046501ex99-1.htm Source: pdufa.bio. Informational only\, n
+ ot investment advice.
+URL:https://www.pdufa.bio/ticker/TLSA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_tlsa_2027-03-31-ad@pdufa.bio
 DTSTAMP:20270102T061028Z
 SEQUENCE:0

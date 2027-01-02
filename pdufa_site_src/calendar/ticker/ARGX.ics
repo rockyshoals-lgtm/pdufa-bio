@@ -31,6 +31,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:readout_argx_2026-10-08-fb102@pdufa.bio
+DTSTAMP:20270102T090000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:ARGX Readout: FB102 Phase 2 FB102-301 topline (celiac disease)
+DESCRIPTION:Confirmed date. Area: Gastroenterology. Status: Reported. Outco
+ me: Met primary endpoint. Primary source: https://www.sec.gov/Archives/edg
+ ar/data/1697862/000110465926114491/tm2627263d1_ex99-1.htm Source: pdufa.bi
+ o. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/ARGX
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:readout_argx_2026-12-31@pdufa.bio
 DTSTAMP:20270102T053152Z
 SEQUENCE:0

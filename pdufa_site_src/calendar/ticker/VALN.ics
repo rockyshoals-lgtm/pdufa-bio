@@ -4,12 +4,12 @@ PRODID:-//pdufa.bio//ticker catalysts//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:VALN catalysts (pdufa.bio)
-X-WR-CALDESC:Dated catalysts pdufa.bio holds for VALN: FDA PDUFA goal dates
-  and their outcomes\, readouts\, conference presentations and advisory com
- mittees. Refreshed daily. All-day on the US Eastern date\; an entry spanni
- ng a month or quarter is known only to that window. Each entry links its s
- ource. Facts only\, not investment advice. https://www.pdufa.bio/ticker/VA
- LN
+X-WR-CALDESC:Dated catalysts pdufa.bio holds for Valneva SE (VALN): FDA PDU
+ FA goal dates and their outcomes\, readouts\, conference presentations and
+  advisory committees. Refreshed daily. All-day on the US Eastern date\; an
+  entry spanning a month or quarter is known only to that window. Each entr
+ y links its source. Facts only\, not investment advice. https://www.pdufa.
+ bio/ticker/VALN
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -30,4 +30,20 @@ DTSTART:20071104T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:readout_valn_2026-11-09-s4v03@pdufa.bio
+DTSTAMP:20270102T090000Z
+SEQUENCE:0
+LAST-MODIFIED:20270102T085353Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:VALN Readout: S4V2 Shigella vaccine Phase 2 S4V03 controlled human 
+ infection trial
+DESCRIPTION:Confirmed date. Area: Infectious. Status: Reported. Outcome: Me
+ t primary endpoint. Primary source: https://www.sec.gov/Archives/edgar/dat
+ a/1836564/000162828026073616/a2026_11x09xs4v2xinfant-ch.htm Source: pdufa.
+ bio. Informational only\, not investment advice.
+URL:https://www.pdufa.bio/ticker/VALN
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
