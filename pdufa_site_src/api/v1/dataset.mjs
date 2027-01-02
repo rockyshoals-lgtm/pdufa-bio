@@ -60941,46 +60941,6 @@ export default [
   }
  },
  {
-  "id": "readout_hrmy_2027-12-31-tempo",
-  "t": "HRMY",
-  "company": "Harmony Biosciences Holdings, Inc.",
-  "d": "2027-12-31",
-  "dp": "year",
-  "name": "WAKIX (pitolisant) Phase 3 TEMPO topline data (Prader-Willi syndrome)",
-  "type": "Readout",
-  "ta": "CNS",
-  "cap": "",
-  "st": "Guided",
-  "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm",
-  "ua": "2027-01-02T09:30:00Z",
-  "_d": {
-   "nct_id": null,
-   "indication": "Prader-Willi syndrome (PWS)",
-   "market_cap_usd": null,
-   "program": "WAKIX (pitolisant)",
-   "trial": "TEMPO (Phase 3)",
-   "guided_precision": "year",
-   "guided_window": "2027",
-   "guided_label": "mid-2027",
-   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
-   "guided_filed": "2026-11-04",
-   "guidance_text": "Topline data expected in mid-2027 and anticipated PDUFA date in 2028",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm",
-   "source": "company guidance (SEC filing)",
-   "readout_described": "topline data",
-   "date_quote": "Topline data expected in mid-2027 and anticipated PDUFA date in 2028",
-   "red_team": "2027-01-02: found by an OMW forward pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The quote is a bullet under the release's heading \u201cWAKIX (pitolisant): Phase 3 trial in Prader-Willi syndrome (PWS) (TEMPO)\u201d (\u201cPLYMOUTH MEETING, Pa., November 4, 2026\u201d); the next bullet says completion of TEMPO fulfils the last requirement agreed with the FDA for WAKIX pediatric exclusivity. \u201cMid-2027\u201d is stored as the year 2027, as the site stores every mid-year window. The \u201canticipated PDUFA date in 2028\u201d is not an FDA goal date and is not listed. Harmony's Dec 16, 2026 Neurelis deck (8-K exhibit 99.2) does not mention TEMPO; EDGAR full-text search for Prader-Willi with pitolisant, Nov 5, 2026 to Jan 4, 2027: no Harmony filing. Distinct from the pitolisant HD Phase 3 row (narcolepsy, IH).",
-   "date_history": [
-    {
-     "date": "2027-12-31",
-     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-11-04)"
-    }
-   ],
-   "ta_basis": "indication named in company source: Prader-Willi syndrome (PWS)",
-   "listing": "Nasdaq: HRMY (Harmony 8-K exhibit 99.1, November 4, 2026: \u201cHarmony Biosciences Holdings, Inc. (Nasdaq: HRMY)\u201d)"
-  }
- },
- {
   "id": "readout_entx_2028-12-31-eb613",
   "t": "ENTX",
   "company": "Entera Bio Ltd.",

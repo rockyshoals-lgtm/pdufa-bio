@@ -16,7 +16,7 @@ Added (guided, company windows):
    treatment of Stargardt disease, with topline results expected in 2029." Year 2029 (the site holds 17 rows in
    2029, stored the same way). Gildeuretinol came with Alkeus (closed Sep 4, 2026, acquisitions.json). EDGAR full
    text "gildeuretinol" Nov 4, 2026 to Jan 4, 2027: no hits.
-2. readout_hrmy_2027-12-31-tempo (Harmony Biosciences, Nasdaq: HRMY). WAKIX (pitolisant) Phase 3 TEMPO,
+2. NOT ADDED (PR 1097 carries the same trial as readout_hrmy_2027-12-31-wakix-tempo): readout_hrmy_2027-12-31-tempo (Harmony Biosciences, Nasdaq: HRMY). WAKIX (pitolisant) Phase 3 TEMPO,
    Prader-Willi syndrome. 8-K exhibit 99.1 (PLYMOUTH MEETING, Pa., November 4, 2026), bullet under the heading
    "WAKIX (pitolisant): Phase 3 trial in Prader-Willi syndrome (PWS) (TEMPO)":
    https://www.sec.gov/Archives/edgar/data/1802665/000110465926122377/hrmy-ex99d1.htm
@@ -122,20 +122,6 @@ ROWS = [
         "of Alkeus Pharmaceuticals (closed Sep 4, 2026, acquisitions.json) and that enrollment is ongoing. EDGAR "
         "full-text search for gildeuretinol, Nov 4, 2026 to Jan 4, 2027: no hits, so no newer timing.",
         "Nasdaq: TARS (Tarsus 8-K exhibit 99.1, November 3, 2026: \u201cNASDAQ: TARS\u201d)", "gildeuretinol"),
-    row("readout_hrmy_2027-12-31-tempo", "HRMY", "Harmony Biosciences Holdings, Inc.", "2027-12-31", "year", "2027",
-        "mid-2027", "WAKIX (pitolisant) Phase 3 TEMPO topline data (Prader-Willi syndrome)", "CNS", HRMY_URL,
-        "8-K exhibit 99.1 (third quarter 2026 results)", "2026-11-04",
-        "Topline data expected in mid-2027 and anticipated PDUFA date in 2028",
-        "topline data", "Prader-Willi syndrome (PWS)", "WAKIX (pitolisant)", "TEMPO (Phase 3)",
-        "The quote is a bullet under the release's heading \u201cWAKIX (pitolisant): Phase 3 trial in Prader-Willi "
-        "syndrome (PWS) (TEMPO)\u201d (\u201cPLYMOUTH MEETING, Pa., November 4, 2026\u201d); the next bullet says "
-        "completion of TEMPO fulfils the last requirement agreed with the FDA for WAKIX pediatric exclusivity. "
-        "\u201cMid-2027\u201d is stored as the year 2027, as the site stores every mid-year window. The \u201canticipated "
-        "PDUFA date in 2028\u201d is not an FDA goal date and is not listed. Harmony's Dec 16, 2026 Neurelis deck "
-        "(8-K exhibit 99.2) does not mention TEMPO; EDGAR full-text search for Prader-Willi with pitolisant, Nov 5, "
-        "2026 to Jan 4, 2027: no Harmony filing. Distinct from the pitolisant HD Phase 3 row (narcolepsy, IH).",
-        "Nasdaq: HRMY (Harmony 8-K exhibit 99.1, November 4, 2026: \u201cHarmony Biosciences Holdings, Inc. "
-        "(Nasdaq: HRMY)\u201d)", "tempo"),
     row("readout_entx_2028-12-31-eb613", "ENTX", "Entera Bio Ltd.", "2028-12-31", "half", "2028-H2",
         "second half of 2028", "EB613 Phase 3 topline results (postmenopausal osteoporosis)", "Musculoskeletal",
         ENTX_URL, "8-K exhibit 99.1 (third quarter 2026 results)", "2026-11-06",
