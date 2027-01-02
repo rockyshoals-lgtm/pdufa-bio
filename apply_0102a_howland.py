@@ -44,7 +44,7 @@ except Exception:  # noqa: BLE001
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CORR = os.path.join(HERE, "_corrections.json")
-DAY = "2027-01-01"
+DAY = "2026-11-21"   # _corrections.json: "date" is when the fix went live (red team, Jan 1, 2027)
 
 VRTX_URL = "https://www.sec.gov/Archives/edgar/data/875320/000087532026000256/ex-991_q22026.htm"
 COGT_URL = "https://www.sec.gov/Archives/edgar/data/1622229/000119312526341315/cogt-ex99_1.htm"
@@ -54,9 +54,8 @@ ENTRIES = [
      "was": ("The Vertex povetacicept row on /calendar gave the application as \"Lupus nephritis, IgA nephropathy\", "
              "until November 21, 2026. The FDA application covers IgA nephropathy only."),
      "now": ("The row reads \"Povetacicept (ALPN-303): IgA nephropathy\"; since the goal date moved to no later "
-             "than February 28, 2027 it sits on /calendar/2027/february. The fix went live on November 21, 2026 and is "
-             "recorded here on January 1, 2027, after an outside briefing that cites pdufa.bio had pointed out the "
-             "error on November 12, 16 and 19, 2026."),
+             "than February 28, 2027 it sits on /calendar/2027/february. The fix went live on November 21, 2026; this "
+             "entry was added on January 1, 2027, when a later check found the fix had no entry."),
      "source": ("Vertex second quarter 2026 results (SEC Form 8-K, Exhibit 99.1): \"The U.S. FDA accepted the BLA "
                 "submission for accelerated approval of povetacicept for adults with IgAN\": " + VRTX_URL)},
     {"date": DAY, "page": "/calendar/2026/december",
@@ -65,7 +64,8 @@ ENTRIES = [
              "bezuclastinib application in nonadvanced systemic mastocytosis; GIST was the separate November 30, 2026 "
              "application."),
      "now": ("The row reads \"Bezuclastinib: Nonadvanced systemic mastocytosis (SUMMIT)\". The fix went live on "
-             "November 21, 2026 and is recorded here on January 1, 2027. The goal date has since moved to March 30, "
+             "November 21, 2026; this entry was added on January 1, 2027, when a later check found the fix had no "
+             "entry. The goal date has since moved to March 30, "
              "2027 (Cogent 8-K, December 30, 2026), so the row now sits on /calendar/2027/march."),
      "source": ("Cogent Biosciences release of August 10, 2026 (SEC Form 8-K, Exhibit 99.1): \"PDUFA date of November "
                 "30, 2026\" for GIST and \"PDUFA date of December 30, 2026\" for NonAdvSM: " + COGT_URL)},
