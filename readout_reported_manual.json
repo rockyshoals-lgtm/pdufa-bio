@@ -3302,19 +3302,6 @@
    "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
   },
   {
-   "id": "readout_amgn_2026-11-03-chronicj",
-   "t": "AMGN",
-   "drug": "teprotumumab (TEPEZZA)",
-   "reported_date": "2026-11-03",
-   "outcome": "positive",
-   "summary": "Amgen Inc. reported this readout on 2026-11-03: “AMGEN REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS” (Amgen release, “THOUSAND OAKS, Calif. (Nov. 3, 2026)”, no time printed). Per the company, “Chronic-J, a Phase 3 study of TEPEZZA in Japanese patients with chronic thyroid eye disease (TED) met both primary endpoints, with a safety profile consistent with the established profile.” The release says the results will be shared with the scientific community and regulatory authorities. It is the first disclosure of the result found (EDGAR full-text search, 2026).",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
-   "guided_window": "",
-   "trial": "Chronic-J (Phase 3, Japan)",
-   "indication": "Chronic thyroid eye disease (TED) in Japanese patients",
-   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
-  },
-  {
    "id": "readout_rcus_2026-11-23-prism1",
    "t": "RCUS",
    "drug": "quemliclustat + gemcitabine/nab-paclitaxel",
@@ -3339,6 +3326,19 @@
    "trial": "TibuSHIELD (Phase 2, NCT06993610)",
    "indication": "Moderate-to-severe hidradenitis suppurativa",
    "note": "OMW 2027-01-02: passed registry window; the company's 7:00 AM ET release, before the open"
+  },
+  {
+   "id": "readout_amgn_2026-11-03-chronicj",
+   "t": "AMGN",
+   "drug": "teprotumumab (TEPEZZA)",
+   "reported_date": "2026-11-03",
+   "outcome": "positive",
+   "summary": "Amgen Inc reported this readout on 2026-11-03: “AMGEN REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS” (Amgen release, “THOUSAND OAKS, Calif. (Nov. 3, 2026)”, no time printed). Per the company, “Chronic-J, a Phase 3 study of TEPEZZA in Japanese patients with chronic thyroid eye disease (TED) met both primary endpoints, with a safety profile consistent with the established profile.” The release says the results will be shared with the scientific community and regulatory authorities. It is the first disclosure of the result found (EDGAR full-text search, 2026).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+   "guided_window": "",
+   "trial": "Chronic-J (Phase 3, Japan)",
+   "indication": "Chronic thyroid eye disease (TED) in Japanese patients",
+   "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
   }
  ]
 }

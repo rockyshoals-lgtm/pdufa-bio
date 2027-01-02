@@ -111,7 +111,7 @@ NEW = [
                "pharmacodynamic (PD) results showed robust target engagement of TSLP and downregulation of biomarkers "
                "related to immune activation including Th1, Th2, and Th17.”"),
          oc=("Did not achieve primary endpoint (company's words)", "primary endpoint not met"), after=False),
-    dict(id="readout_amgn_2026-11-03-chronicj", t="AMGN", company="Amgen Inc.", d="2026-11-03",
+    dict(id="readout_amgn_2026-11-03-chronicj", t="AMGN", company="Amgen Inc", d="2026-11-03",
          name="teprotumumab (TEPEZZA) Phase 3 Chronic-J results (chronic thyroid eye disease, Japan)",
          ta="Ophthalmology", program="teprotumumab (TEPEZZA)", trial="Chronic-J (Phase 3, Japan)",
          indication="Chronic thyroid eye disease (TED) in Japanese patients",

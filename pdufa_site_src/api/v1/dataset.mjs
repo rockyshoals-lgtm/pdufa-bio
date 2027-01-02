@@ -65137,7 +65137,7 @@ export default [
  {
   "id": "readout_amgn_2026-11-03-chronicj",
   "t": "AMGN",
-  "company": "Amgen Inc.",
+  "company": "Amgen Inc",
   "d": "2026-11-03",
   "dp": "day",
   "name": "teprotumumab (TEPEZZA) Phase 3 Chronic-J results (chronic thyroid eye disease, Japan)",
@@ -65156,7 +65156,7 @@ export default [
    "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
    "source": "company release (SEC filing, 8-K exhibit 99.1, Q3 2026 results)",
    "readout_described": "topline / primary endpoint results",
-   "review": "Amgen Inc. reported this readout on 2026-11-03: \u201cAMGEN REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS\u201d (Amgen release, \u201cTHOUSAND OAKS, Calif. (Nov. 3, 2026)\u201d, no time printed). Per the company, \u201cChronic-J, a Phase 3 study of TEPEZZA in Japanese patients with chronic thyroid eye disease (TED) met both primary endpoints, with a safety profile consistent with the established profile.\u201d The release says the results will be shared with the scientific community and regulatory authorities. It is the first disclosure of the result found (EDGAR full-text search, 2026).",
+   "review": "Amgen Inc reported this readout on 2026-11-03: \u201cAMGEN REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS\u201d (Amgen release, \u201cTHOUSAND OAKS, Calif. (Nov. 3, 2026)\u201d, no time printed). Per the company, \u201cChronic-J, a Phase 3 study of TEPEZZA in Japanese patients with chronic thyroid eye disease (TED) met both primary endpoints, with a safety profile consistent with the established profile.\u201d The release says the results will be shared with the scientific community and regulatory authorities. It is the first disclosure of the result found (EDGAR full-text search, 2026).",
    "reported_source_url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
    "date_history": [
     {
