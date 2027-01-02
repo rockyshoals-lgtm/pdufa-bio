@@ -64501,5 +64501,525 @@ export default [
    "red_team": "2027-01-02: found by an OMW pass over EDGAR full-text search (8-K and 6-K, Oct 1 to Dec 31, 2026) and company press-release lists; release re-opened by a red-team pass: headline, quote, trial name, phase and NCT (where stated) checked word for word; no earlier release of the result found; the ticker still trades on a US exchange and is not a target in acquisitions.json; no partner row for the trial."
   },
   "oc": "Positive results (company's words)"
+ },
+ {
+  "id": "readout_sny_2027-12-31-riliprubart",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "riliprubart Phase 3 data (CIDP)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "chronic inflammatory demyelinating polyneuropathy (CIDP)",
+   "market_cap_usd": null,
+   "program": "riliprubart",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2027 ... riliprubart ... chronic inflammatory demyelinating polyneuropathy ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2027 ... riliprubart ... chronic inflammatory demyelinating polyneuropathy ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. The next row of the block is a US and EU regulatory submission for riliprubart, also 2027.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: chronic inflammatory demyelinating polyneuropathy (CIDP)",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2027-12-31-fitusiran",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "fitusiran Phase 3 data, 12 years and older (hemophilia A/B)",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "hemophilia A or B (12 years and older)",
+   "market_cap_usd": null,
+   "program": "fitusiran",
+   "trial": "Phase 3, 12 years+ (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2027 ... fitusiran ... hemophilia A/B ... phase 3 data (12 years+)",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data (12 years+)",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2027 ... fitusiran ... hemophilia A/B ... phase 3 data (12 years+)",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. The next row is an EU and Japan regulatory submission for fitusiran, also 2027.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: hemophilia A or B (12 years and older)",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2027-12-31-brivekimig",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "brivekimig Phase 2 data (hidradenitis suppurativa)",
+  "type": "Readout",
+  "ta": "Dermatology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "hidradenitis suppurativa",
+   "market_cap_usd": null,
+   "program": "brivekimig",
+   "trial": "Phase 2 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2027 ... brivekimig ... hidradenitis suppurativa ... phase 2 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 2 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2027 ... brivekimig ... hidradenitis suppurativa ... phase 2 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. ",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: hidradenitis suppurativa",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2027-12-31-lunsekimig",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "lunsekimig Phase 2 data (high-risk asthma)",
+  "type": "Readout",
+  "ta": "Respiratory",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "asthma, high risk",
+   "market_cap_usd": null,
+   "program": "lunsekimig",
+   "trial": "Phase 2 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2027 ... lunsekimig ... asthma, high risk ... phase 2 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 2 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2027 ... lunsekimig ... asthma, high risk ... phase 2 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. ",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: asthma, high risk",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2027-12-31-sp0202",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "SP0202 pneumococcal vaccine Phase 3 data",
+  "type": "Readout",
+  "ta": "Infectious",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "pneumococcal disease",
+   "market_cap_usd": null,
+   "program": "SP0202 (vaccine)",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2027 ... SP0202 ... pneumococcal disease ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2027 ... SP0202 ... pneumococcal disease ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. The 2028 block lists a US and EU regulatory submission for SP0202.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: pneumococcal disease",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2027-12-31-sp0218",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "SP0218 yellow fever vaccine Phase 3 data",
+  "type": "Readout",
+  "ta": "Infectious",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "yellow fever",
+   "market_cap_usd": null,
+   "program": "SP0218 (vaccine)",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2027",
+   "guided_label": "in 2027",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2027 ... SP0218 ... yellow fever ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2027 ... SP0218 ... yellow fever ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. The next row is an EU regulatory submission for SP0218 (2027); the 2028 block lists a US submission.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: yellow fever",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2028-12-31-duvakitug",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "duvakitug Phase 3 data (ulcerative colitis)",
+  "type": "Readout",
+  "ta": "Gastroenterology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "ulcerative colitis",
+   "market_cap_usd": null,
+   "program": "duvakitug",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2028 ... duvakitug ... ulcerative colitis ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2028 ... duvakitug ... ulcerative colitis ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. Partner Teva (NYSE: TEVA) has no duvakitug row on the site; its Nov 3, 2026 release names duvakitug only for a 2025 milestone payment, with no timing.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: ulcerative colitis",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2028-12-31-wayrilz-igg4",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "Wayrilz (rilzabrutinib) Phase 3 data (IgG4-related disease)",
+  "type": "Readout",
+  "ta": "Immunology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "IgG4-related disease",
+   "market_cap_usd": null,
+   "program": "Wayrilz (rilzabrutinib)",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2028 ... Wayrilz ... IgG4-related disease ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2028 ... Wayrilz ... IgG4-related disease ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. The next row is a US and EU regulatory submission (2028).",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: IgG4-related disease",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2028-12-31-wayrilz-waiha",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "Wayrilz (rilzabrutinib) Phase 3 data (warm autoimmune hemolytic anemia)",
+  "type": "Readout",
+  "ta": "Hematology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "warm autoimmune hemolytic anemia (wAIHA)",
+   "market_cap_usd": null,
+   "program": "Wayrilz (rilzabrutinib)",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2028 ... Wayrilz ... warm autoimmune hemolytic anemia ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2028 ... Wayrilz ... warm autoimmune hemolytic anemia ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. The medicine cell is empty on this row; it sits under the Wayrilz IgG4-related disease rows of the 2028 block. The next row is a US and EU regulatory submission (2028).",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: warm autoimmune hemolytic anemia (wAIHA)",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2028-12-31-sarclisa-smm",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "Sarclisa (isatuximab) Phase 3 data (smouldering multiple myeloma)",
+  "type": "Readout",
+  "ta": "Oncology",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "smouldering multiple myeloma",
+   "market_cap_usd": null,
+   "program": "Sarclisa (isatuximab)",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2028 ... Sarclisa ... smouldering MM ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2028 ... Sarclisa ... smouldering MM ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. ",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: smouldering multiple myeloma",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2028-12-31-frexalimab-rms",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "frexalimab Phase 3 data (relapsing multiple sclerosis)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "relapsing multiple sclerosis",
+   "market_cap_usd": null,
+   "program": "frexalimab",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2028 ... frexalimab ... relapsing multiple sclerosis (MS) ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2028 ... frexalimab ... relapsing multiple sclerosis (MS) ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. ",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: relapsing multiple sclerosis",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_sny_2028-12-31-frexalimab-spms",
+  "t": "SNY",
+  "company": "Sanofi",
+  "d": "2028-12-31",
+  "dp": "year",
+  "name": "frexalimab Phase 3 data (secondary progressive multiple sclerosis)",
+  "type": "Readout",
+  "ta": "CNS",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "secondary progressive multiple sclerosis",
+   "market_cap_usd": null,
+   "program": "frexalimab",
+   "trial": "Phase 3 (trial not named in the table)",
+   "guided_precision": "year",
+   "guided_window": "2028",
+   "guided_label": "in 2028",
+   "guided_form": "6-K (third quarter 2026 results release)",
+   "guided_filed": "2026-10-30",
+   "guidance_text": "Anticipated major upcoming pipeline milestones ... 2028 ... frexalimab ... secondary progressive MS ... phase 3 data",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/pressreleaseq32026english.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "phase 3 data",
+   "date_quote": "Anticipated major upcoming pipeline milestones ... 2028 ... frexalimab ... secondary progressive MS ... phase 3 data",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). Table \u201cAnticipated major upcoming pipeline milestones\u201d in the release dated \u201cOctober 30, 2026\u201d, read twice (the second time cell by cell in source order): the year is printed once at the top of its block and the medicine once at the top of its rows, with empty cells below. The row states the medicine, indication, phase and year only; the table names no trial. EDGAR full-text search Oct 31, 2026 to Jan 4, 2027 for the medicine names found no newer Sanofi filing. The medicine cell is empty on this row; it sits under the frexalimab relapsing MS rows of the 2028 block.",
+   "date_history": [
+    {
+     "date": "2028-12-31",
+     "note": "created 2027-01-02 from the company's own statement (6-K (third quarter 2026 results release) 2026-10-30)"
+    }
+   ],
+   "ta_basis": "indication named in company source: secondary progressive multiple sclerosis",
+   "listing": "Nasdaq: SNY (ADS; EDGAR company record ticker SNY, CIK 1121404)"
+  }
+ },
+ {
+  "id": "readout_knsa_2027-12-31-pastorale",
+  "t": "KNSA",
+  "company": "Kiniksa Pharmaceuticals International, plc",
+  "d": "2027-12-31",
+  "dp": "year",
+  "name": "KPL-387 Phase 3 PASTORALE data (recurrent pericarditis)",
+  "type": "Readout",
+  "ta": "Cardiovascular",
+  "cap": "",
+  "st": "Guided",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000037/knsa-ex99d1.htm",
+  "ua": "2027-01-02T10:00:00Z",
+  "_d": {
+   "nct_id": null,
+   "indication": "recurrent pericarditis",
+   "market_cap_usd": null,
+   "program": "KPL-387 (monthly subcutaneous anti-IL-1R1 antibody)",
+   "trial": "PASTORALE (pivotal Phase 3, randomized withdrawal)",
+   "guided_precision": "half",
+   "guided_window": "2027-H2",
+   "guided_label": "2H 2027",
+   "guided_form": "8-K exhibit 99.1 (third quarter 2026 results)",
+   "guided_filed": "2026-10-27",
+   "guidance_text": "KPL-387 pivotal Phase 3 data expected in 2H 2027",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1730430/000173043026000037/knsa-ex99d1.htm",
+   "source": "company guidance (SEC filing)",
+   "readout_described": "pivotal Phase 3 data",
+   "date_quote": "KPL-387 pivotal Phase 3 data expected in 2H 2027",
+   "red_team": "2027-01-02: found by an OMW window pass (EDGAR full-text search, 8-K and 6-K, Sep 1, 2026 to Jan 4, 2027); quote, program, timing and date copied from the company's own statement, re-read by a red-team pass; the ticker still trades (no Form 25 or 15, not a target in acquisitions.json). The quote is a subheadline of the release dated October 27, 2026 (London). The body says \u201cKiniksa is enrolling and dosing patients in the Phase 3 pivotal trial of KPL-387 in recurrent pericarditis, PASTORALE\u201d, and the forward-looking statements list \u201cour expectation to have data from our pivotal Phase 3 trial of KPL-387 in recurrent pericarditis in the second half of 2027\u201d. EDGAR full-text search for KPL-387, Oct 28, 2026 to Jan 4, 2027: no hits, so no newer timing.",
+   "date_history": [
+    {
+     "date": "2027-12-31",
+     "note": "created 2027-01-02 from the company's own statement (8-K exhibit 99.1 (third quarter 2026 results) 2026-10-27)"
+    }
+   ],
+   "ta_basis": "indication named in company source: recurrent pericarditis",
+   "listing": "Nasdaq: KNSA (Kiniksa 8-K exhibit 99.1, October 27, 2026: \u201cKiniksa Pharmaceuticals International, plc (Nasdaq: KNSA)\u201d)"
+  }
  }
 ];
