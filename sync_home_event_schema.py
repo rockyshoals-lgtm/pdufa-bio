@@ -108,6 +108,14 @@ def drug_label(r):
 
 def _caveat(r):
     try:
+        import goal_wording as _gw
+        _x = _gw.expected_by(r)
+        if _x:
+            # 2027-01-02 (OMW): the company only expects a decision by this day; it names no PDUFA goal date
+            return f"{_x['who']} expects an FDA decision by this day; it has not called it a PDUFA goal date"
+    except Exception:  # noqa: BLE001
+        pass
+    try:
         from inject_sponsor_caveat import date_caveat
         return date_caveat(r)
     except Exception:  # noqa: BLE001
