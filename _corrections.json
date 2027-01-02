@@ -4287,6 +4287,20 @@
   },
   {
    "date": "2027-01-01",
+   "page": "/conference/ENA",
+   "was": "The page and the conference hub called the October 26 to 30, 2027 meeting in Chicago \"ENA 2027\". ENA is EORTC's name for its own symposium (ENA 2026 was in Barcelona); the 2027 meeting is the AACR-NCI-EORTC International Conference on Molecular Targets and Cancer Therapeutics, which the American Association for Cancer Research runs under that name.",
+   "now": "The 2027 edition is labelled AACR-NCI-EORTC 2027. Its dates and city were right and are unchanged.",
+   "source": "https://www.aacr.org/meeting/aacr-nci-eortc-international-conference-molecular-targets-and-cancer-therapeutics/"
+  },
+  {
+   "date": "2027-01-01",
+   "page": "/fda-approval-decisions-this-week",
+   "was": "The weekly page said no tracked company had reported a clinical readout in the week of December 28. Oculis had reported topline results from PREDICT-1, its dry eye trial of licaminlimab, on December 31, and the result was already on our readout pages. The weekly list read only one of the two ways our data marks a reported readout.",
+   "now": "The list reads both, and shows the Oculis readout with its date.",
+   "source": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html"
+  },
+  {
+   "date": "2027-01-01",
    "page": "/fda-decisions-today",
    "was": "/fda-decisions-today dated each recent FDA decision by the day the company announced it, with no \"announced\" label, where the FDA's own record gives an earlier action day. It listed the Praxis relutrigine Complete Response Letter (PRAX) under December 15, 2026, the Takeda Entyvio approval (TAK) under December 21, 2026 and the Novartis Khondaya approval (NVS) under December 15, 2026.",
    "now": "Each decision is listed under the FDA's own action day, with the company's announcement day in brackets where it differs: PRAX December 14, 2026 (announced December 15), TAK December 18, 2026 (announced December 21), NVS December 14, 2026 (announced December 15). \"Decided today\" and \"this week\" count by the FDA's day. A decision dated only by the company's announcement still reads \"announced\".",

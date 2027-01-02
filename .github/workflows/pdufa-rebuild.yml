@@ -255,7 +255,7 @@ jobs:
       # folded, notes at the end). Every calendar writer below expects date order, so put the page back first;
       # shape_calendar.py runs again just before the phone pass.
       - name: Put /calendar back in date order for its writers
-        run: python shape_calendar.py --undo
+        run: python inject_date_sources.py --strip && python shape_calendar.py --undo   # the source tables go back on after the shaping
 
       # Reconcile the calendar against the slate BEFORE marking outcomes, so a catalyst added here
       # is marked in the same run. REPL had a confirmed date, an adcomm page and a slate row, and
@@ -1437,6 +1437,13 @@ jobs:
 
       - name: "Calendar: open months first, decided months folded, notes last (design change 7)"
         run: python shape_calendar.py
+
+      # 2027-01-01 (search round): the company or FDA source beside each upcoming goal date, on /calendar, the year pages
+      # and the month pages. After the shaping (it places the /calendar table) and before the phone pass, which gives
+      # every table its scroll box. A row without a source sentence that states its date is left out, and
+      # tests/test_date_sources.py fails on it.
+      - name: "Calendar pages: the source of each upcoming goal date"
+        run: python inject_date_sources.py
 
       - name: "Phone and tablet layout (tables scroll in place, closed menu hidden, no zoom-on-focus)"
         run: python inject_mobile_polish.py
