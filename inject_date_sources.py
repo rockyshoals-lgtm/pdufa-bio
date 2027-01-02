@@ -44,7 +44,11 @@ MON = ["January", "February", "March", "April", "May", "June", "July", "August",
 # A source sentence lifted from slides or a bullet list has no full stops to cut at: where its own clause starts. Each
 # start is checked against the stored sentence, so it can only shorten it.
 CLAUSE = {"/pdufa/CGEM-zipalertinib": "Zipalertinib NDA for relapsed", "/pdufa/PHVS-deucrictibant-ir": "FDA PDUFA goal",
-          "/pdufa/ARQT-zoryve": "FDA accepted sNDA for ZORYVE cream 0.05%"}
+          "/pdufa/ARQT-zoryve": "FDA accepted sNDA for ZORYVE cream 0.05%",
+          # red team Jan 1, 2027: the stored sentence joins a headline and a separate line with " - " (BridgeBio), or
+          # drops the source's quotation marks and trademark sign (Apnimed); start at the words the source prints.
+          "/pdufa/BBIO-encaleret": "PDUFA target action date of",
+          "/pdufa/APMD-ad109": "assigned a PDUFA target action date of"}
 # the company as it writes itself, where the dataset's vendor spelling differs
 COMPANY = {"INSMED": "Insmed", "Biomarin Pharmaceutical": "BioMarin", "Merck &": "Merck", "Shionogi &": "Shionogi",
            "Bristol-Myers Squibb": "Bristol Myers Squibb", "COMPASS Pathways": "Compass Pathways",
