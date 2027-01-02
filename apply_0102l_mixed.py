@@ -187,13 +187,14 @@ NEW = [
          quote=("this did not translate into major adverse cardiovascular events (MACE) risk reduction versus "
                 "placebo"),
          lead="Per the company, ziltivekimab showed target engagement, but",
-         when=("Novo Nordisk company announcement No 45 / 2026, Bagsværd, 31 July 2026, published 11:21 UTC, which is "
+         when=("Novo Nordisk company announcement No 45 / 2026, Bagsværd, 31 July 2026; novonordisk.com gives 11:21 UTC, which is "
                "7:21 AM ET, before the US market open"),
          tail=(" The announcement gives a hazard ratio of 0.99 (95% confidence interval 0.88 to 1.11) in more than "
                "6,300 people with ASCVD, CKD and inflammation (hsCRP of 2 mg/L or more) treated with once-monthly "
                "ziltivekimab 15 mg or placebo. Novo Nordisk's Q3 2026 report (company announcement No 65 / 2026, "
                "Form 6-K, November 4, 2026) states \u201cZiltivekimab phase 3 trials ZEUS and HERMES did not meet "
-               "the primary endpoint\u201d."),
+               "the primary endpoint\u201d. ClinicalTrials.gov NCT05021835 lists time to first 3-point MACE as ZEUS's "
+               "primary outcome."),
          oc=("Did not meet primary endpoint", "primary endpoint not met"), after=False, partner=None,
          extra_src=U_NVO_Q3),
     dict(id="readout_dftx_2026-08-12-voyage", t="DFTX", company="Definium Therapeutics, Inc.", d="2026-08-12",

@@ -3341,19 +3341,6 @@
    "note": "OMW 2027-01-02: 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
   },
   {
-   "id": "readout_rfl_2026-09-30-transportnpc",
-   "t": "RFL",
-   "drug": "remibetadex (formerly Trappsol® Cyclo™, intravenous hydroxypropyl-β-cyclodextrin)",
-   "reported_date": "2026-09-30",
-   "outcome": "primary endpoint not met",
-   "summary": "Rafael Holdings, Inc. reported this readout on 2026-09-30: “Rafael Holdings Announces Topline Results from the Pivotal Phase 3 TransportNPC™ Study of Trappsol® Cyclo™ in Niemann-Pick Disease Type C (NPC)” (Rafael release, dateline Newark, NJ, September 30, 2026, no time printed). Per the company, Trappsol® Cyclo™ “was well tolerated and demonstrated a directionally favorable treatment effect on the primary endpoint, although the result did not achieve statistical significance.” The study enrolled 94 patients; its primary endpoint is the 4-domain NPC Clinical Severity Scale (4DNPCSS) at Week 96. Rafael's December 28, 2026 release says the company reported these top-line results on September 30, 2026 and names the drug remibetadex, previously identified as intravenous hydroxypropyl-β-cyclodextrin (Trappsol® Cyclo™).",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026104876/ea030712501ex99-1.htm",
-   "guided_window": "",
-   "trial": "TransportNPC (pivotal Phase 3, CTD-TCNPC-301)",
-   "indication": "Niemann-Pick disease type C (NPC)",
-   "note": "OMW 2027-01-02: 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
-  },
-  {
    "id": "readout_nvs_2026-09-04-lpahorizon",
    "t": "NVS",
    "drug": "pelacarsen (licensed from Ionis)",
@@ -3391,19 +3378,6 @@
    "guided_window": "",
    "trial": "HARBOR (global Phase 3, NCT06411288)",
    "indication": "Myotonic dystrophy type 1 (DM1)",
-   "note": "OMW 2027-01-02: 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
-  },
-  {
-   "id": "readout_nvo_2026-07-31-zeus",
-   "t": "NVO",
-   "drug": "ziltivekimab",
-   "reported_date": "2026-07-31",
-   "outcome": "primary endpoint not met",
-   "summary": "Novo Nordisk A/S reported this readout on 2026-07-31: “Novo Nordisk provides update on the ZEUS phase 3 trial in people with ASCVD, CKD and inflammation” (Novo Nordisk company announcement No 45 / 2026, Bagsværd, 31 July 2026, published 11:21 UTC, which is 7:21 AM ET, before the US market open). Per the company, ziltivekimab showed target engagement, but “this did not translate into major adverse cardiovascular events (MACE) risk reduction versus placebo”. The announcement gives a hazard ratio of 0.99 (95% confidence interval 0.88 to 1.11) in more than 6,300 people with ASCVD, CKD and inflammation (hsCRP of 2 mg/L or more) treated with once-monthly ziltivekimab 15 mg or placebo. Novo Nordisk's Q3 2026 report (company announcement No 65 / 2026, Form 6-K, November 4, 2026) states “Ziltivekimab phase 3 trials ZEUS and HERMES did not meet the primary endpoint”.",
-   "source_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005109/f6k_073126.htm",
-   "guided_window": "",
-   "trial": "ZEUS (Phase 3 event-driven cardiovascular outcomes trial)",
-   "indication": "Atherosclerotic cardiovascular disease with chronic kidney disease and inflammation",
    "note": "OMW 2027-01-02: 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
   },
   {
@@ -3458,6 +3432,32 @@
    "trial": "Chronic-J (Phase 3, Japan)",
    "indication": "Chronic thyroid eye disease (TED) in Japanese patients",
    "note": "OMW 2027-01-02: Oct-Dec 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
+  },
+  {
+   "id": "readout_rfl_2026-09-30-transportnpc",
+   "t": "RFL",
+   "drug": "remibetadex (formerly Trappsol® Cyclo™, intravenous hydroxypropyl-β-cyclodextrin)",
+   "reported_date": "2026-09-30",
+   "outcome": "primary endpoint not met",
+   "summary": "Rafael Holdings, Inc. reported this readout on 2026-09-30: “Rafael Holdings Announces Topline Results from the Pivotal Phase 3 TransportNPC™ Study of Trappsol® Cyclo™ in Niemann-Pick Disease Type C (NPC)” (Rafael release, dateline Newark, NJ, September 30, 2026; the release lists a time of 8:30 a.m. ET). Per the company, Trappsol® Cyclo™ “was well tolerated and demonstrated a directionally favorable treatment effect on the primary endpoint, although the result did not achieve statistical significance.” The study enrolled 94 patients; its primary endpoint is the 4-domain NPC Clinical Severity Scale (4DNPCSS) at Week 96. Rafael's December 28, 2026 release says the company reported these top-line results on September 30, 2026 and names the drug remibetadex, previously identified as intravenous hydroxypropyl-β-cyclodextrin (Trappsol® Cyclo™).",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1713863/000121390026104876/ea030712501ex99-1.htm",
+   "guided_window": "",
+   "trial": "TransportNPC (pivotal Phase 3, CTD-TCNPC-301)",
+   "indication": "Niemann-Pick disease type C (NPC)",
+   "note": "OMW 2027-01-02: 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
+  },
+  {
+   "id": "readout_nvo_2026-07-31-zeus",
+   "t": "NVO",
+   "drug": "ziltivekimab",
+   "reported_date": "2026-07-31",
+   "outcome": "primary endpoint not met",
+   "summary": "Novo Nordisk A/S reported this readout on 2026-07-31: “Novo Nordisk provides update on the ZEUS phase 3 trial in people with ASCVD, CKD and inflammation” (Novo Nordisk company announcement No 45 / 2026, Bagsværd, 31 July 2026; novonordisk.com gives 11:21 UTC, which is 7:21 AM ET, before the US market open). Per the company, ziltivekimab showed target engagement, but “this did not translate into major adverse cardiovascular events (MACE) risk reduction versus placebo”. The announcement gives a hazard ratio of 0.99 (95% confidence interval 0.88 to 1.11) in more than 6,300 people with ASCVD, CKD and inflammation (hsCRP of 2 mg/L or more) treated with once-monthly ziltivekimab 15 mg or placebo. Novo Nordisk's Q3 2026 report (company announcement No 65 / 2026, Form 6-K, November 4, 2026) states “Ziltivekimab phase 3 trials ZEUS and HERMES did not meet the primary endpoint”. ClinicalTrials.gov NCT05021835 lists time to first 3-point MACE as ZEUS's primary outcome.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326005109/f6k_073126.htm",
+   "guided_window": "",
+   "trial": "ZEUS (Phase 3 event-driven cardiovascular outcomes trial)",
+   "indication": "Atherosclerotic cardiovascular disease with chronic kidney disease and inflammation",
+   "note": "OMW 2027-01-02: 2026 result the site never listed (EDGAR pass); red-teamed against the company's own statement"
   }
  ]
 }

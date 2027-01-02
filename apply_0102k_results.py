@@ -94,7 +94,7 @@ NEW = [
          quote=("was well tolerated and demonstrated a directionally favorable treatment effect on the primary "
                 "endpoint, although the result did not achieve statistical significance."),
          lead="Per the company, Trappsol® Cyclo™",
-         when="Rafael release, dateline Newark, NJ, September 30, 2026, no time printed",
+         when="Rafael release, dateline Newark, NJ, September 30, 2026; the release lists a time of 8:30 a.m. ET",
          tail=(" The study enrolled 94 patients; its primary endpoint is the 4-domain NPC Clinical Severity Scale "
                "(4DNPCSS) at Week 96. Rafael's December 28, 2026 release says the company reported these top-line "
                "results on September 30, 2026 and names the drug remibetadex, previously identified as intravenous "
