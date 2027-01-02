@@ -456,18 +456,26 @@
    }
   },
   "pdufa_cogt_2027-06-29": {
-   "checked": "2026-12-30",
+   "checked": "2027-01-01",
    "verdict": "CONFIRMED",
-   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
+   "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
    "by": "manual",
-   "note": "Re-read 2026-12-30 (UTC). Cogent Nov 5, 2026 8-K EX-99.1 still carries the AdvSM goal date; no SEC filing from Nov 18 to Dec 30 names bezuclastinib.",
-   "sig": "832bf8f4771625c9",
+   "note": "Re-read 2027-01-02 ~04:20 UTC (Jan 1, 11:20 PM ET). Cogent 8-K filed Dec 30, 2026: \"The PDUFA target action date is now March 30, 2027.\" The extension is for the NonAdvSM NDA only; the filing does not mention AdvSM. The AdvSM goal of June 29, 2027 stands on the Nov 5, 2026 8-K EX-99.1.",
+   "sig": "9e0be837a353ef29",
    "prior": {
-    "checked": "2026-11-17",
+    "checked": "2026-12-30",
     "verdict": "CONFIRMED",
     "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
-    "by": "red team 2026-11-17",
-    "note": "Q3 2026 release (8-K EX-99.1, Nov 5 2026) contains 'AdvSM PDUFA target action date June 29, 2027' and 'Potential FDA approval of bezuclastinib in AdvSM - PDUFA date of June 29, 2027'. NDA acceptance r"
+    "by": "manual",
+    "note": "Re-read 2026-12-30 (UTC). Cogent Nov 5, 2026 8-K EX-99.1 still carries the AdvSM goal date; no SEC filing from Nov 18 to Dec 30 names bezuclastinib.",
+    "sig": "832bf8f4771625c9",
+    "prior": {
+     "checked": "2026-11-17",
+     "verdict": "CONFIRMED",
+     "source": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm",
+     "by": "red team 2026-11-17",
+     "note": "Q3 2026 release (8-K EX-99.1, Nov 5 2026) contains 'AdvSM PDUFA target action date June 29, 2027' and 'Potential FDA approval of bezuclastinib in AdvSM - PDUFA date of June 29, 2027'. NDA acceptance r"
+    }
    }
   },
   "pdufa_bmy_2027-03-11": {
@@ -12726,12 +12734,20 @@
    "sig": "1cb0dc15637f2111"
   },
   "pdufa_camrf_cam2029_resub": {
-   "checked": "2026-12-28",
+   "checked": "2027-01-01",
    "verdict": "CONFIRMED",
    "source": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
    "by": "manual",
-   "note": "Re-read 2026-12-28 (UTC). Camurus 23 December 2026: \"The FDA will assign a new PDUFA target action date on acceptance of the resubmission.\" No date yet; row stays a sort key.",
-   "sig": "c104abb4ded4fe0c"
+   "note": "Re-read 2027-01-02 ~04:25 UTC (Jan 1, 11:25 PM ET). Camurus press-release list: newest items are the Dec 30, 2026 share-count notice and the Dec 23 resubmission release (\"The FDA will assign a new PDUFA target action date on acceptance of the resubmission.\"). No acceptance or goal date yet; row stays a sort key.",
+   "sig": "89c5161230cbcb73",
+   "prior": {
+    "checked": "2026-12-28",
+    "verdict": "CONFIRMED",
+    "source": "https://www.camurus.com/media/press-releases/2026/camurus-resubmits-nda-to-the-fda-for-cam2029-in-acromegaly-in-the-us/",
+    "by": "manual",
+    "note": "Re-read 2026-12-28 (UTC). Camurus 23 December 2026: \"The FDA will assign a new PDUFA target action date on acceptance of the resubmission.\" No date yet; row stays a sort key.",
+    "sig": "c104abb4ded4fe0c"
+   }
   },
   "pdufa_iron_bitopertin_resub": {
    "checked": "2026-12-28",
